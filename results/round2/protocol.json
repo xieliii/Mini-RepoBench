@@ -1,0 +1,378 @@
+{
+  "arm_order": [
+    "general-v1c",
+    "general-edit-gate",
+    "general-v2c",
+    "coder-v2a",
+    "coder-map",
+    "coder-v2b",
+    "coder-reflect",
+    "coder-v2c"
+  ],
+  "arms": {
+    "coder-map": {
+      "features": "map_only",
+      "group": "B",
+      "harness": "v2",
+      "limits": {
+        "max_output": 640,
+        "max_steps": 24,
+        "token_budget": 96000
+      },
+      "model": "coder"
+    },
+    "coder-reflect": {
+      "features": "reflection_only",
+      "group": "C",
+      "harness": "v2",
+      "limits": {
+        "max_output": 640,
+        "max_steps": 24,
+        "token_budget": 96000
+      },
+      "model": "coder"
+    },
+    "coder-v2a": {
+      "features": null,
+      "group": "A",
+      "harness": "v2",
+      "limits": {
+        "max_output": 640,
+        "max_steps": 24,
+        "token_budget": 96000
+      },
+      "model": "coder"
+    },
+    "coder-v2b": {
+      "features": null,
+      "group": "B",
+      "harness": "v2",
+      "limits": {
+        "max_output": 640,
+        "max_steps": 24,
+        "token_budget": 96000
+      },
+      "model": "coder"
+    },
+    "coder-v2c": {
+      "features": null,
+      "group": "C",
+      "harness": "v2",
+      "limits": {
+        "max_output": 640,
+        "max_steps": 24,
+        "token_budget": 96000
+      },
+      "model": "coder"
+    },
+    "general-edit-gate": {
+      "features": "edit_gate",
+      "group": "C",
+      "harness": "v2",
+      "limits": {
+        "max_output": 640,
+        "max_steps": 24,
+        "token_budget": 96000
+      },
+      "model": "general"
+    },
+    "general-v1c": {
+      "features": null,
+      "group": "C",
+      "harness": "v1",
+      "limits": {
+        "max_output": 640,
+        "max_steps": 24,
+        "token_budget": 96000
+      },
+      "model": "general"
+    },
+    "general-v2c": {
+      "features": null,
+      "group": "C",
+      "harness": "v2",
+      "limits": {
+        "max_output": 640,
+        "max_steps": 24,
+        "token_budget": 96000
+      },
+      "model": "general"
+    }
+  },
+  "case_digest": "8529a084038dd09353d1e397be21959cc39cb0d2f4c563d2cc2252e8b7ff50dc",
+  "cases": [
+    "click-01",
+    "click-02",
+    "click-03",
+    "click-04",
+    "click-05",
+    "click-06",
+    "click-07",
+    "click-08",
+    "click-09",
+    "click-10",
+    "click-11",
+    "click-12",
+    "click-13",
+    "jinja-01",
+    "jinja-02",
+    "jinja-03",
+    "jinja-04",
+    "jinja-05",
+    "jinja-06",
+    "jinja-07",
+    "jinja-08",
+    "jinja-09",
+    "jinja-10",
+    "jinja-11",
+    "jinja-12"
+  ],
+  "cpu": "Apple M5 Pro",
+  "decoding": "greedy",
+  "design": "Fixed corpus order. Fresh case context and parent; greedy local model. No outcome-based replacement. Source-state grading at cutoff. Frozen bridge arms estimate ordered, conditional mechanism increments.",
+  "device": "arm64",
+  "limits": {
+    "max_output": 640,
+    "max_steps": 24,
+    "token_budget": 96000
+  },
+  "metrics": {
+    "cost": "all trials, including cutoffs; cumulative input+output tokens; solver wall time",
+    "nonempty_patch": "nonempty final source patch / 25",
+    "resolved": "both external public and hidden suites green / 25",
+    "source_edit_success": "applied source edit actions / parsed source edit attempts",
+    "valid_patch": "nonempty final source patch with green independent public judge / 25"
+  },
+  "mlx_lm_version": "0.30.7",
+  "mlx_version": "0.32.5",
+  "models": {
+    "coder": {
+      "files": {
+        "added_tokens.json": {
+          "bytes": 605,
+          "git_blob": "482ced4679301bf287ebb310bdd1790eb4514232",
+          "sha256": "58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b"
+        },
+        "config.json": {
+          "bytes": 867,
+          "git_blob": "07a9c5242c43377760925ef4770a2da9435325dd",
+          "sha256": "7a2e85de5e0e115e6aaea7cb71091c5833aa29786fc748ef1d7e607e3a3a18f2"
+        },
+        "merges.txt": {
+          "bytes": 1671853,
+          "git_blob": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+          "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+        },
+        "model-00001-of-00002.safetensors": {
+          "bytes": 5353840273,
+          "sha256": "784b0c89d3e006f49cb8547aba1f2f4e99b365ab4380cf202655ca04c87d7ac3"
+        },
+        "model-00002-of-00002.safetensors": {
+          "bytes": 2955653960,
+          "sha256": "a1b7516f1926070177601698661494dfc68c2de1d98e7c43ba910a0d1d7dfbbe"
+        },
+        "model.safetensors.index.json": {
+          "bytes": 107336,
+          "git_blob": "7b762296a5ee48da56f5585b9c0e23ecf5c42cb8",
+          "sha256": "635d985ebf00b6a25daba71b7eba4d5ec8be7902c15104a79312fe947f44b121"
+        },
+        "special_tokens_map.json": {
+          "bytes": 613,
+          "git_blob": "ac23c0aaa2434523c494330aeb79c58395378103",
+          "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd"
+        },
+        "tokenizer.json": {
+          "bytes": 7031673,
+          "git_blob": "d24314ef7f0afd1b678c2e24c767e19f24f86b0e",
+          "sha256": "a8506e7111b80c6d8635951a02eab0f4e1a8e4e5772da83846579e97b16f61bf"
+        },
+        "tokenizer_config.json": {
+          "bytes": 7306,
+          "git_blob": "8adf747ccaf85ff9587338cee6ed6be027b98210",
+          "sha256": "7e88129d9769a0b14b1587a7d5e829fe93ac0e1511636471fdfc0811951418e6"
+        },
+        "vocab.json": {
+          "bytes": 2776833,
+          "git_blob": "4783fe10ac3adce15ac8f358ef5462739852c569",
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        }
+      },
+      "repo": "mlx-community/Qwen2.5-Coder-14B-Instruct-4bit",
+      "revision": "29efdbab55a161237ab1e432a3abaf6c7ae2b477",
+      "upstream_model": "Qwen/Qwen2.5-Coder-14B-Instruct"
+    },
+    "general": {
+      "files": {
+        "added_tokens.json": {
+          "bytes": 605,
+          "git_blob": "482ced4679301bf287ebb310bdd1790eb4514232",
+          "sha256": "58b54bbe36fc752f79a24a271ef66a0a0830054b4dfad94bde757d851968060b"
+        },
+        "config.json": {
+          "bytes": 787,
+          "git_blob": "f9dd0a512675c68d5d8d18f7e44d9f29141af60d",
+          "sha256": "1661a349986919d13820d3981623776138d50783d13e247cdc5b075a22b62698"
+        },
+        "merges.txt": {
+          "bytes": 1671853,
+          "git_blob": "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+          "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+        },
+        "model.safetensors": {
+          "bytes": 4284346255,
+          "sha256": "86110f368236b53cf4c2336f991a85703b17bcc60bb75f292b4002ec0219f071"
+        },
+        "model.safetensors.index.json": {
+          "bytes": 51711,
+          "git_blob": "669ba50dd3bc0e1ed5f31cd939a54d5dd37c3c85",
+          "sha256": "23cd562592dd96686d2e799eb02e4b578a4038b6045eaefe860d270cc060e24f"
+        },
+        "special_tokens_map.json": {
+          "bytes": 613,
+          "git_blob": "ac23c0aaa2434523c494330aeb79c58395378103",
+          "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd"
+        },
+        "tokenizer.json": {
+          "bytes": 7031673,
+          "git_blob": "d24314ef7f0afd1b678c2e24c767e19f24f86b0e",
+          "sha256": "a8506e7111b80c6d8635951a02eab0f4e1a8e4e5772da83846579e97b16f61bf"
+        },
+        "tokenizer_config.json": {
+          "bytes": 7280,
+          "git_blob": "816372d7ae55ff163ebec9e9d2286c6b462539be",
+          "sha256": "4921d4cbae33349a9cb3b2ad3a7622efdea10a5d208c9f333c77b154aa714888"
+        },
+        "vocab.json": {
+          "bytes": 2776833,
+          "git_blob": "4783fe10ac3adce15ac8f358ef5462739852c569",
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+        }
+      },
+      "repo": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+      "revision": "c26a38f6a37d0a51b4e9a1eb3026530fa35d9fed",
+      "upstream_model": "Qwen/Qwen2.5-7B-Instruct"
+    }
+  },
+  "patch_digests": {
+    "click-01": {
+      "source.patch": "c492702b9b70c53742914cdd2aae228152f6152b7f4267d210731b65f421fadf",
+      "tests.patch": "b6de3c2e8abd20962a80c5f84e158a5eeae866fb388f5d1f5be0da10104352f4"
+    },
+    "click-02": {
+      "source.patch": "3a7c394cecf040ded4557b0cd00049342247cfede484061ee72771a82bd3645e",
+      "tests.patch": "2fb991127b947054a5ad12ce6e7c5f69f6621ef9b3d21aaa9b08988c47281a55"
+    },
+    "click-03": {
+      "source.patch": "a4d5f9c5c461d0187e845f17951e756cd70166023f10de81c8229a27d5958f26",
+      "tests.patch": "bc251baa2b5a53c8c69b2c2c9c024196c04250064a21aa35518b6e19492059de"
+    },
+    "click-04": {
+      "source.patch": "a4fe3cf02251c2f0fef9e04404832048c47a2b2fe5456067ad702043206255c6",
+      "tests.patch": "24041edd8ba27de98d6d991ad5d1febf1e9a222f7ed369920c2b243ad5f05e8d"
+    },
+    "click-05": {
+      "source.patch": "2386ce802f2832f893e23f9d88ffc3c6d8d7c4fb168adb164449a04bdf86bd04",
+      "tests.patch": "a2d482bdbcca80a35f992f8b68be01e7aabe2bcdb3bb213e0af63b0a48b66c1f"
+    },
+    "click-06": {
+      "source.patch": "d20cf49f91fe04056d4ed357ec4d26e30dfd9b87c1b528f77552a6c2d2529244",
+      "tests.patch": "32a806c9724d38566cfc91f0b35338b34a1a2586924124907e9e23bdc6cce2f1"
+    },
+    "click-07": {
+      "source.patch": "d5d51abb8c7aa9f36e6d0058221bc5abc1685742998bdf03ac6f62ee34047462",
+      "tests.patch": "9c31f8d4ee462460a5ee6b3c7168a1644f68009818b38bfec39ff10389a84368"
+    },
+    "click-08": {
+      "source.patch": "93fb2a29301b8b848d43fb423d73a7888176d4066f4ca0d657b422026f65f26b",
+      "tests.patch": "2d21fff7a1b31a992f8e791f3307553065f82da928f097533bc2968229e3d507"
+    },
+    "click-09": {
+      "source.patch": "ecb92d4aa65c2daf99feb385dd3daa22da1384afe53ab9d0dcdca816096e2177",
+      "tests.patch": "8843d07b12f753a534389a101d4e98b30a5cce7e5fbca8dea10f1670e632401c"
+    },
+    "click-10": {
+      "source.patch": "b5430a44a03a904b2f5e74c10ee0f8d3054fc55668a8bb325493f4128274a12a",
+      "tests.patch": "41459eb4eebf16ec566b598d006a36e30bb2aa7d255657866dd699fa5b063ce6"
+    },
+    "click-11": {
+      "source.patch": "c4b67ba7648354cc7ed384b6bcff877d3e077725bd9ce010cdc7816594d8e403",
+      "tests.patch": "cb13f0e143afcef4bb99f49e75f8ffd3823f4daba63142509d5d378853593712"
+    },
+    "click-12": {
+      "source.patch": "6bd4b08bef739c3b6c65a78d860078848857a8c848027073cc44a8bac107106f",
+      "tests.patch": "1719905ef037ed69a886b01812ffb4eb6a0c47d3f0dbddcd339388eb071753fa"
+    },
+    "click-13": {
+      "source.patch": "619c7276ec2a84fe37d5d437da371172409e9dea2207d83669f882eba4c1a78e",
+      "tests.patch": "72dc868cd2fe1ab513523a8b1b705c93d1794d694cd4fe3796642394630f75e9"
+    },
+    "jinja-01": {
+      "source.patch": "1e9ba9bbc5168b2d024e56fda9d0ff0d338a5af7ef997417e09969a7121de98d",
+      "tests.patch": "44242b9035f9495fa0bcde208130b30ac98bbd8af1b7cddef4b79ad6df16ba54"
+    },
+    "jinja-02": {
+      "source.patch": "12811a6c185d5faaad1e22ac8f9862b5001b7cc59b71050401bd427fed2cea68",
+      "tests.patch": "2a0791d4e257086648cf4c8a4f66fa4f510394127ed277452bb686aefade7cb4"
+    },
+    "jinja-03": {
+      "source.patch": "da01b7f621aac0327075f420d66f608c81f13c87961b944e0d9d28fc2a445e12",
+      "tests.patch": "8b9964cd837a0d916ac08ed1100f8102f7604795b0671a979505b34a63c4e435"
+    },
+    "jinja-04": {
+      "source.patch": "e52f06cc6cb9de7437d6f7030ef3a2e5234d0c2424c9fcb64afd082e2d5135db",
+      "tests.patch": "0d9e114e3cefd2dfaa6fc087fe458fbe89b885db746a49c887f3660a3a552e18"
+    },
+    "jinja-05": {
+      "source.patch": "b23bc34d77bc3124546892638aa3e20a817353494abccbe62328a769e2b2f986",
+      "tests.patch": "a9c4dca61945f277a6dda89f66ff00ea2a60f250ab36b34929c6bbeb7f45af85"
+    },
+    "jinja-06": {
+      "source.patch": "cbca10c33f613245c498f12f820f713fbf7149fca6843551520d3a8e269bcf34",
+      "tests.patch": "a8a286b30bfe61473049871de7d7da6ee08c7ffd1d241c8ccbf95a72edce2544"
+    },
+    "jinja-07": {
+      "source.patch": "a0dd76fb71ec7cea9277dddc03a66013c0abf4fd36960a695cbd230ffbec9d65",
+      "tests.patch": "f657ccf829c765b642297f1c68360d7eb584efb42386f8da85891ed0e6ddd42f"
+    },
+    "jinja-08": {
+      "source.patch": "514c570de1acfb8a2df9e75b73a0c884fa20ef2767396cd77f7a831a4f7a6733",
+      "tests.patch": "e35a7341c3210b33636adb829335f45f97364089111fb03c4c27cde1be6df5c1"
+    },
+    "jinja-09": {
+      "source.patch": "e33ed3eaed06244f8dcd9748fd253d5dee986846e08d6822c5bdd5b5ace9a25f",
+      "tests.patch": "daec5b9a506fb5c6eaca21ca08aa3d6ada1c62203ae47d0640ddbc01bd7cbe7c"
+    },
+    "jinja-10": {
+      "source.patch": "03bb57d9ac8fd78472a712b20fff9809b782504b23f3456e48e16a70cd542982",
+      "tests.patch": "ff4010b12a33fbb86931bce4dd44fcbe7137e2447750a38218f767f63ebca658"
+    },
+    "jinja-11": {
+      "source.patch": "affd2fb548896f48ccd9db5e12daa9800a4a2d2dd701692e9664480bcb15274e",
+      "tests.patch": "bba06dc21462ed08c82857b3a6da78253daf25c169de6197e47660a5d14f1441"
+    },
+    "jinja-12": {
+      "source.patch": "5d9e83e699672c63920e9508798edbb9bb4fc2cbc2d75138b1b22daaf468d960",
+      "tests.patch": "909e53e24cdb2cdd993aae11b726783fc5981ff54e2ad4f3026f4218301a06f7"
+    }
+  },
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "pytest_python": "Python 3.9.6",
+  "python": "3.12.14",
+  "reference_commit": "16c475f81d82a297f8338296166f2be2f851bf49",
+  "reference_tree": "cae398a73b8c44394d26e4c82c2a76770e799533",
+  "schema": 2,
+  "sources": {
+    "bench/corpus.py": "0c6d29f7983fd121a3e4b6845b1e9e31fdbea32ca5c826518b48d5abc66cdf7f",
+    "bench/experiment.py": "52ada38f1076bbda9801e7cf62875a7c72bcd54bf3049034f5af61cea0f859b9",
+    "bench/harness.py": "8715e2c2e05408be132e227a4b8033e3cce71f4d5338d15c6194447959950737",
+    "bench/harness_v2.py": "4cd19d9393b005d905cea2d7d7017afcf8dc62185511bb65d146a57cc88200de",
+    "bench/model.py": "fef5bc1071927c81b2dae517ff778ff9c69fb33f773c5457d8a6af509a386b02",
+    "bench/models_v2.json": "79fbfe4a59abd5cbca7bd655131654ba32b8242a6e82073578a83bf705250fa2",
+    "bench/models_v2.py": "8a531a257a4812901c9c597aa2b436904dd73335443db7dfec86ad49616dc674",
+    "bench/round2.py": "030d08e55ad9976a5fb2c300013c816496d7057879ef9d0a291f1ae845e8b112",
+    "bench/sandbox.py": "b0801eb6c969eff5a08bdedd5d9bd29448eec70bbc91517a10cf9c807a942aee",
+    "corpus/requirements.txt": "0debbd1386d912923dac7172f32564c424bf7bef6ca07ee70e8af122cb397cb0",
+    "scripts/inference-requirements.txt": "c91877d84c36839bb801a2e6d0126eb40a24627ff15de70a550e7ab5f1e3f46c"
+  },
+  "study": "Mini-RepoBench Round 2"
+}
