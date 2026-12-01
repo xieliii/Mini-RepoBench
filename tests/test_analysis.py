@@ -92,6 +92,16 @@ class AnalysisTest(unittest.TestCase):
         self.assertEqual(evaluate(trace, ORACLE.replace("calc.py", "other.py"), judge_update=verdict)["label"],
                          "judge_inconclusive")
 
+    def test_definition_time_failure_uses_innermost_frame(self):
+        trace = [turn(1, "edit", True, path="src/p/calc.py")]
+        output = "src/p/calc.py:2: in <module>\nsrc/p/calc.py:7: in Term\nE   NameError: name 'Term' is not defined"
+        failure = {"code": 4, "counts": {}, "output": output}
+        result = evaluate(trace, ORACLE, judge_update={"public": failure, "hidden": failure})
+        self.assertEqual(result["candidate_collection_errors"]["public"]["line"], 7)
+        failure["output"] = output.replace("calc.py:7", "other.py:7")
+        result = evaluate(trace, ORACLE, judge_update={"public": failure, "hidden": failure})
+        self.assertEqual(result["label"], "judge_inconclusive")
+
     def test_paired_distinguishes_globally_flat_but_different_successes(self):
         trials = []
         for g in "ABC":

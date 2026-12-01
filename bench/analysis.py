@@ -134,13 +134,19 @@ def _collection_failure(result, submitted):
     output = result.get("output", "")
     if result["code"] not in (2, 4):
         return None
-    errors = re.findall(r"(?m)^\s*(?:E\s+)?(SyntaxError|IndentationError|TabError|ImportError|ModuleNotFoundError):", output)
-    for path in sorted(submitted):
-        quoted = re.escape(path)
-        # Require a real traceback location in candidate source, not just a shared basename.
-        frame = re.search(rf'(?:File "{quoted}", line (\d+)|^{quoted}:(\d+): in )', output, re.M)
-        if frame and errors:
-            return {"exception": errors[-1], "file": path, "line": int(frame[1] or frame[2])}
+    errors = list(re.finditer(
+        r"(?m)^\s*(?:E\s+)?(SyntaxError|IndentationError|TabError|ImportError|ModuleNotFoundError|NameError|AttributeError|TypeError):",
+        output))
+    if errors:
+        # The deepest reported frame must belong to submitted source. An earlier import
+        # in that file does not by itself explain a missing dependency elsewhere.
+        frames = list(re.finditer(r'(?:File "([^"]+)", line (\d+)|^([^\n:]+\.py):(\d+): in )',
+                                  output[:errors[-1].start()], re.M))
+        if frames:
+            frame = frames[-1]
+            path = frame[1] or frame[3]
+            if path in submitted:
+                return {"exception": errors[-1][1], "file": path, "line": int(frame[2] or frame[4])}
     return None
 
 
