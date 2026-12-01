@@ -10,8 +10,8 @@ fi
 case "$action" in
   report) exec python3 -m bench.analysis --out "$out" ;;
   logs) exec python3 -m bench.audit --out "$out" --logs-only ;;
-  run|test|audit|gold) ;;
-  *) echo 'Usage: scripts/reproduce.sh {run|test|audit|gold|report|logs} [output-directory]' >&2; exit 2 ;;
+  run|test|audit|gold|controls) ;;
+  *) echo 'Usage: scripts/reproduce.sh {run|test|audit|gold|controls|report|logs} [output-directory]' >&2; exit 2 ;;
 esac
 if [[ ${BENCH_OFFLINE:-0} == 1 ]]; then
   python3 -m bench.corpus prepare --offline
@@ -23,6 +23,9 @@ if [[ "$action" == test ]]; then
 fi
 if [[ "$action" == gold ]]; then
   exec python3 -m bench.corpus verify --offline
+fi
+if [[ "$action" == controls ]]; then
+  exec python3 -m bench.audit --out "$out" --controls-only
 fi
 if [[ "$action" == audit ]]; then
   exec python3 -m bench.audit --out "$out"
@@ -47,4 +50,9 @@ fi
 "$runner" -m bench.model
 "$runner" -m bench.experiment --out "$out"
 python3 -m bench.analysis --out "$out"
-"$runner" -m bench.audit --out "$out" --check-tokens
+audit_file=$(mktemp "$out/.audit-XXXXXX")
+trap 'rm -f -- "$audit_file"' EXIT
+"$runner" -m bench.audit --out "$out" --check-tokens > "$audit_file"
+mv "$audit_file" "$out/audit.json"
+cat "$out/audit.json"
+python3 -m bench.audit --out "$out" --controls-only

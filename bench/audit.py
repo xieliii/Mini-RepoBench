@@ -234,14 +234,89 @@ def audit(output, rejudge=True, counter=None):
             "submissions_rejudged": trials if rejudge else 0}
 
 
+def control_checks(gold, hidden_nodes, empty, oracle):
+    by_phase = {name: [r for r in gold if r["phase"] == name]
+                for name in ("red", "green", "public_parent", "public_fixed")}
+    observed = corpus.failure_nodes(empty["hidden"], hidden_nodes)
+    expected = [corpus.failure_nodes(r, hidden_nodes) for r in by_phase["red"]]
+    checks = {
+        "empty_unresolved": empty["resolved"] is False,
+        "oracle_resolved": oracle["resolved"] is True,
+        "empty_same_failing_nodes": bool(observed) and expected == [observed, observed],
+        "empty_hidden_counts": [r["counts"] for r in by_phase["red"]] == [empty["hidden"]["counts"]] * 2,
+        "oracle_hidden_counts": sandbox.green(oracle["hidden"]) and
+                                [r["counts"] for r in by_phase["green"]] == [oracle["hidden"]["counts"]] * 2,
+    }
+    for name, phase, picked in (("empty", "public_parent", empty), ("oracle", "public_fixed", oracle)):
+        checks[name + "_public_green"] = sandbox.green(picked["public"]) and (
+            [r["counts"] for r in by_phase[phase]] == [picked["public"]["counts"]])
+    return {"checks": checks, "gold_red_nodes": expected, "empty_failed_nodes": observed,
+            "passed": all(checks.values())}
+
+
+def calibrate_case(case, digests):
+    directory = ROOT / case["patch_dir"]
+    patch = (directory / "source.patch").read_bytes()
+    tests = (directory / "tests.patch").read_bytes()
+    require(checksum(patch) == digests["source.patch"] == case["source_sha256"], "Oracle source digest")
+    require(checksum(tests) == digests["tests.patch"] == case["tests_sha256"], "Oracle test digest")
+    with tempfile.TemporaryDirectory(prefix="mrb-controls-") as tmp:
+        parent = corpus.snapshot(case, Path(tmp) / "parent")
+        args = dict(source_dirs=[case["src_root"]], python=corpus.python(), public_target=case["public_nodes"])
+        with sandbox.workspace(parent, **args) as ws:
+            corpus.apply(ws.root, patch)
+            changes = {p: ws.read(p) for p in case["source_files"]}
+            # Verify that the patches reconstruct the merged commit's files before sending them via the submission API.
+            for path, text in changes.items():
+                require(corpus.git(case["project"], "show", case["commit"] + ":" + path) == text.encode(),
+                        "Oracle differs from merged source: " + path)
+        args.update(test_patch=tests, hidden_target=case["hidden_nodes"])
+        empty = sandbox.judge(parent, changes={}, **args)
+        oracle = sandbox.judge(parent, changes=changes, **args)
+    return {"id": case["id"], "parent": case["parent"], "fix": case["commit"], "patch_digests": digests,
+            "source_files": sorted(changes), "hidden_nodes": case["hidden_nodes"], "public_nodes": case["public_nodes"],
+            "empty": empty, "oracle": oracle,
+            **control_checks(read(directory / "gold.json"), case["hidden_nodes"], empty, oracle)}
+
+
+def controls(output):
+    spec = read(output / "protocol.json")
+    cases = corpus.cases()
+    check_protocol(spec, cases)
+    records = []
+    for case in cases:
+        try:
+            records.append(calibrate_case(case, spec["patch_digests"][case["id"]]))
+        except Exception as exc:
+            records.append({"id": case["id"], "passed": False, "error": f"{type(exc).__name__}: {exc}"})
+    summary = {"cases": len(records), "verified_pairs": sum(r["passed"] for r in records),
+               "empty_resolved": sum(r.get("empty", {}).get("resolved", False) for r in records),
+               "oracle_resolved": sum(r.get("oracle", {}).get("resolved", False) for r in records)}
+    data = {"purpose": "posthoc_external_judge_controls", "protocol_sha256": checksum((output / "protocol.json").read_bytes()),
+            "summary": summary, "cases": records}
+    with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=output, delete=False) as temp:
+        json.dump(data, temp, indent=2, ensure_ascii=False)
+        temp.write("\n")
+    Path(temp.name).replace(output / "controls.json")
+    return summary
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--out", type=Path, required=True)
-    p.add_argument("--logs-only", action="store_true", help="Skip upstream checkout, public tool replay and pytest")
+    mode = p.add_mutually_exclusive_group()
+    mode.add_argument("--controls-only", action="store_true", help="Calibrate the judge on empty and upstream source submissions")
+    mode.add_argument("--logs-only", action="store_true", help="Skip upstream checkout, public tool replay and pytest")
     p.add_argument("--check-tokens", action="store_true", help="Retokenize each input using cached model tokenizer")
     a = p.parse_args()
+    if a.controls_only:
+        if a.check_tokens:
+            p.error("controls use no model tokens")
+        result = controls(a.out)
+        print(json.dumps(result))
+        return int(result["verified_pairs"] != result["cases"])
     print(json.dumps(audit(a.out, not a.logs_only, tokenizer_counter() if a.check_tokens else None)))
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

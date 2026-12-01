@@ -85,3 +85,21 @@ class AuditTests(unittest.TestCase):
         events[1]["observation"] = "oracle contents\n[3 actions remaining]"
         with self.assertRaisesRegex(ValueError, "Observation differs"):
             self.check(events)
+
+
+class ControlTests(unittest.TestCase):
+    def test_controls_require_actual_failure_and_replay_the_gold_nodes(self):
+        node = "tests/test_x.py::test_f"
+        good = {"code": 0, "output": "1 passed", "counts": {"passed": 1}}
+        bad = {"code": 1, "output": f"FAILED {node} - AssertionError\n1 failed", "counts": {"failed": 1}}
+        gold = [{"phase": phase, **(bad if phase == "red" else good)} for phase in
+                ("public_parent", "red", "red", "green", "green", "public_fixed")]
+        empty = {"public": good, "hidden": bad, "resolved": False}
+        oracle = {"public": good, "hidden": good, "resolved": True}
+        self.assertTrue(audit.control_checks(gold, [node], empty, oracle)["passed"])
+        for broken in ({"code": 4, "output": "ImportError", "counts": {}},
+                       {**bad, "output": "FAILED tests/test_x.py::test_wrong - AssertionError\n1 failed"}):
+            checks = audit.control_checks(gold, [node], {**empty, "hidden": broken}, oracle)
+            self.assertFalse(checks["passed"])
+            self.assertFalse(checks["checks"]["empty_same_failing_nodes"])
+        self.assertFalse(audit.control_checks(gold, [node], empty, {**oracle, "public": bad})["passed"])
