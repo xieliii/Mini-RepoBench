@@ -2,7 +2,7 @@
 
 在同一个历史缺陷上分别运行三套 Coding Agent Harness，观察工具反馈如何改变模型的定位、编辑和交卷行为。模型在本机推理，pytest 在独立的文件系统和网络访问边界内运行。题目来自 Pallets 的 Click 和 Jinja，仓库附带历史数据、标准修复、黄金校验记录、逐轮对话与提交补丁。
 
-[实验报告](EXPERIMENT_REPORT.md) · [题库索引](corpus/manifest.json) · [实测协议](results/reference/protocol.json) · [逐题结果](results/reference/summary.json)
+[两阶段实验报告](EXPERIMENT_REPORT.md) · [题库索引](corpus/manifest.json) · [第一轮归档](results/reference/analysis.md) · [第二轮配对结果](results/round2/analysis.md)
 
 ## 复现
 
@@ -16,14 +16,41 @@
 
 | 目的 | 命令 |
 | --- | --- |
-| 仅用原始证据核算三组指标 | `./scripts/reproduce.sh report results/reference` |
+| 阅读第一轮归档指标 | [原始统计表](results/reference/analysis.md) · [逐题数据](results/reference/summary.json) |
 | 校验归档轨迹和协议，无需模型 | `./scripts/reproduce.sh logs results/reference` |
 | 在独立目录重评所有归档提交，无需推理 | `./scripts/reproduce.sh audit results/reference` |
 | 在两次红灯、两次绿灯和两次公开对照上复验每题 | `./scripts/reproduce.sh gold` |
-| 校准实际外部裁判，分别提交空补丁与上游修复 | `./scripts/reproduce.sh controls results/reference` |
+| 阅读第一轮空补丁与上游修复裁判校准 | [已归档的 25 对裁判结果](results/reference/controls.json) |
 | 运行机制与隔离边界单测 | `./scripts/reproduce.sh test` |
 | 按代码/测试范围扫描两个版本锚点的历史 | `python3 -m bench.corpus scan` |
 | 按已登记的题面与项目配额重建题库 | `python3 -m bench.corpus mine --offline` |
+
+第一轮 `results/reference/` 用作只读对照。需要重新生成其派生统计或校准记录时，先用 `mktemp -d` 创建新的工作目录并将归档复制进去，再对副本运行 `report` 或 `controls`。`logs` 和 `audit` 可以直接读取原始归档。
+
+## 第二轮配对实验
+
+第二轮沿用同一批 25 道题和外部裁判。每种配置都使用贪心解码，每题最多 24 个动作，累计输入与输出共 96,000 token，单轮输出最多 640 token。8 种配置共对应 200 次独立作答。[冻结协议](results/round2/protocol.json)
+
+| 模型 | 按顺序比较的配置 | 这组比较能回答什么 |
+| --- | --- | --- |
+| Qwen2.5-7B-Instruct | `general-v1c` → `general-edit-gate` → `general-v2c` | 先在相同步数下比较按行编辑诊断和提前门禁，再比较完整 V2 的检索与反思机制。 |
+| Qwen2.5-Coder-14B-Instruct | `coder-v2a` → `coder-map` → `coder-v2b` → `coder-reflect` → `coder-v2c` | 从共用编辑工具出发，逐项加入函数内部 AST 索引、结构化搜索与测试输出、自适应反思、语法和公开冒烟门禁。 |
+
+同为完整 V2-C 时，两条路线的末组可用于比较更换模型后的整体差异。两款模型同时在规模和训练方式上有差别。程序入口为 `bench.harness_v2.run(workspace, issue, group, trace, backend=..., features=...)`。每个配置实际使用的后端、开关和预算可查 [配置表](bench/round2.py)。
+
+在 Apple Silicon macOS 主机上执行以下命令。仓库的 Git 历史需包含第一轮归档提交 `16c475f`，启动时会逐文件比对原始树。默认新复现写入 `results/round2/replications/local/`，重复执行会续跑已冻结的同一配置。单题会保存工具轨迹、源码补丁和裁判结果。
+
+```bash
+./scripts/round2.sh run
+```
+
+离线复现需预先备齐测试和推理 wheel、CPython 3.9/3.12、Git、Metal，以及两款 4-bit 模型的锁定快照与 tokenizer。两套权重文件合计约 12.59 GB，另需运行内存和依赖空间。保留 `.cache/wheels/`、`.cache/inference-wheels/` 及对应 Hugging Face 缓存中的 snapshots、blobs。缓存就绪后，正式命令前加 `BENCH_OFFLINE=1` 即可使用本地资源。[模型文件与校验值](bench/models_v2.json)
+
+| 复核归档 | 命令 |
+| --- | --- |
+| 从原始记录重算八组配对指标，写出 `summary.json` 与 `analysis.md` | `./scripts/round2.sh report results/round2` |
+| 重放模型工具调用、逐轮复算输入 token、用同一裁判重新评分 | `BENCH_OFFLINE=1 ./scripts/round2.sh audit results/round2` |
+| 用空补丁与上游修复对照校准裁判，写出 `controls.json` | `BENCH_OFFLINE=1 ./scripts/round2.sh controls results/round2` |
 
 ## 读一条实验记录
 
