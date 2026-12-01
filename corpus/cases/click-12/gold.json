@@ -1,0 +1,56 @@
+[
+  {
+    "phase": "public_parent",
+    "code": 0,
+    "output": ".............                                                            [100%]\n13 passed in 0.05s\n",
+    "seconds": 0.4106,
+    "counts": {
+      "passed": 13
+    }
+  },
+  {
+    "phase": "red",
+    "code": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n___________________ test_other_command_invoke_with_defaults ____________________\ntests/test_commands.py:259: in test_other_command_invoke_with_defaults\n    assert result.return_value == (\"other-cmd\", 42, 15, ())\nE   AssertionError: assert ('other-cmd', 42, '15', None) == ('other-cmd', 42, 15, ())\nE     At index 2 diff: '15' != 15\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_commands.py::test_other_command_invoke_with_defaults - Asse...\n1 failed in 0.03s\n",
+    "seconds": 0.3993,
+    "counts": {
+      "failed": 1
+    }
+  },
+  {
+    "phase": "red",
+    "code": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n___________________ test_other_command_invoke_with_defaults ____________________\ntests/test_commands.py:259: in test_other_command_invoke_with_defaults\n    assert result.return_value == (\"other-cmd\", 42, 15, ())\nE   AssertionError: assert ('other-cmd', 42, '15', None) == ('other-cmd', 42, 15, ())\nE     At index 2 diff: '15' != 15\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_commands.py::test_other_command_invoke_with_defaults - Asse...\n1 failed in 0.03s\n",
+    "seconds": 0.3518,
+    "counts": {
+      "failed": 1
+    }
+  },
+  {
+    "phase": "green",
+    "code": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.01s\n",
+    "seconds": 0.3483,
+    "counts": {
+      "passed": 1
+    }
+  },
+  {
+    "phase": "green",
+    "code": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.01s\n",
+    "seconds": 0.3486,
+    "counts": {
+      "passed": 1
+    }
+  },
+  {
+    "phase": "public_fixed",
+    "code": 0,
+    "output": ".............                                                            [100%]\n13 passed in 0.05s\n",
+    "seconds": 0.3987,
+    "counts": {
+      "passed": 13
+    }
+  }
+]

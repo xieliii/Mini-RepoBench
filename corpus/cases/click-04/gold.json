@@ -1,0 +1,56 @@
+[
+  {
+    "phase": "public_parent",
+    "code": 0,
+    "output": "...............                                                          [100%]\n15 passed in 0.09s\n",
+    "seconds": 0.5124,
+    "counts": {
+      "passed": 15
+    }
+  },
+  {
+    "phase": "red",
+    "code": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________________ test_path_type_with_esc_sequence _______________________\ntests/test_types.py:243: in test_path_type_with_esc_sequence\n    assert expected in exc_info.value.message\nE   assert 'my\\\\\\\\ndir' in \"File '<tmp>/my\\\\ndirmxx9z3ph' is a directory.\"\nE    +  where \"File '<tmp>/my\\\\ndirmxx9z3ph' is a directory.\" = BadParameter(\"File '<tmp>/my\\\\ndirmxx9z3ph' is a directory.\").message\nE    +    where BadParameter(\"File '<tmp>/my\\\\ndirmxx9z3ph' is a directory.\") = <ExceptionInfo BadParameter(\"File '<tmp>/my\\\\ndirmxx9z3ph' is a directory.\") tblen=3>.value\n=========================== short test summary info ============================\nFAILED tests/test_types.py::test_path_type_with_esc_sequence - assert 'my\\\\\\\\...\n1 failed in 0.02s\n",
+    "seconds": 0.3532,
+    "counts": {
+      "failed": 1
+    }
+  },
+  {
+    "phase": "red",
+    "code": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________________ test_path_type_with_esc_sequence _______________________\ntests/test_types.py:243: in test_path_type_with_esc_sequence\n    assert expected in exc_info.value.message\nE   assert 'my\\\\\\\\ndir' in \"File '<tmp>/my\\\\ndircn17w1l1' is a directory.\"\nE    +  where \"File '<tmp>/my\\\\ndircn17w1l1' is a directory.\" = BadParameter(\"File '<tmp>/my\\\\ndircn17w1l1' is a directory.\").message\nE    +    where BadParameter(\"File '<tmp>/my\\\\ndircn17w1l1' is a directory.\") = <ExceptionInfo BadParameter(\"File '<tmp>/my\\\\ndircn17w1l1' is a directory.\") tblen=3>.value\n=========================== short test summary info ============================\nFAILED tests/test_types.py::test_path_type_with_esc_sequence - assert 'my\\\\\\\\...\n1 failed in 0.02s\n",
+    "seconds": 0.4008,
+    "counts": {
+      "failed": 1
+    }
+  },
+  {
+    "phase": "green",
+    "code": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.01s\n",
+    "seconds": 0.3483,
+    "counts": {
+      "passed": 1
+    }
+  },
+  {
+    "phase": "green",
+    "code": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.01s\n",
+    "seconds": 0.349,
+    "counts": {
+      "passed": 1
+    }
+  },
+  {
+    "phase": "public_fixed",
+    "code": 0,
+    "output": "...............                                                          [100%]\n15 passed in 0.10s\n",
+    "seconds": 0.4596,
+    "counts": {
+      "passed": 15
+    }
+  }
+]

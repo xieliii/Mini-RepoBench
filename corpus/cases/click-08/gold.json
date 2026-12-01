@@ -1,0 +1,56 @@
+[
+  {
+    "phase": "public_parent",
+    "code": 0,
+    "output": "...............                                                          [100%]\n15 passed in 0.05s\n",
+    "seconds": 0.4009,
+    "counts": {
+      "passed": 15
+    }
+  },
+  {
+    "phase": "red",
+    "code": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_paramtype_no_name ____________________________\ntests/test_info_dict.py:275: in test_paramtype_no_name\n    assert TestType().to_info_dict()[\"name\"] == \"TestType\"\nsrc/click/types.py:66: in to_info_dict\n    return {\"param_type\": param_type, \"name\": self.name}\nE   AttributeError: 'TestType' object has no attribute 'name'\n=========================== short test summary info ============================\nFAILED tests/test_info_dict.py::test_paramtype_no_name - AttributeError: 'Tes...\n1 failed in 0.02s\n",
+    "seconds": 0.3516,
+    "counts": {
+      "failed": 1
+    }
+  },
+  {
+    "phase": "red",
+    "code": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_paramtype_no_name ____________________________\ntests/test_info_dict.py:275: in test_paramtype_no_name\n    assert TestType().to_info_dict()[\"name\"] == \"TestType\"\nsrc/click/types.py:66: in to_info_dict\n    return {\"param_type\": param_type, \"name\": self.name}\nE   AttributeError: 'TestType' object has no attribute 'name'\n=========================== short test summary info ============================\nFAILED tests/test_info_dict.py::test_paramtype_no_name - AttributeError: 'Tes...\n1 failed in 0.02s\n",
+    "seconds": 0.3493,
+    "counts": {
+      "failed": 1
+    }
+  },
+  {
+    "phase": "green",
+    "code": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.00s\n",
+    "seconds": 0.3478,
+    "counts": {
+      "passed": 1
+    }
+  },
+  {
+    "phase": "green",
+    "code": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.00s\n",
+    "seconds": 0.351,
+    "counts": {
+      "passed": 1
+    }
+  },
+  {
+    "phase": "public_fixed",
+    "code": 0,
+    "output": "...............                                                          [100%]\n15 passed in 0.05s\n",
+    "seconds": 0.406,
+    "counts": {
+      "passed": 15
+    }
+  }
+]

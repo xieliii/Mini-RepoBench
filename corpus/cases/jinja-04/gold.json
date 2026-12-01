@@ -1,0 +1,56 @@
+[
+  {
+    "phase": "public_parent",
+    "code": 0,
+    "output": "............                                                             [100%]\n12 passed in 0.11s\n",
+    "seconds": 0.5161,
+    "counts": {
+      "passed": 12
+    }
+  },
+  {
+    "phase": "red",
+    "code": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________________ test_template_hash ______________________________\ntests/test_nodes.py:3: in test_template_hash\n    hash(template)\nsrc/jinja2/nodes.py:245: in __hash__\n    return hash(tuple(self.iter_fields()))\nE   TypeError: unhashable type: 'list'\n=========================== short test summary info ============================\nFAILED tests/test_nodes.py::test_template_hash - TypeError: unhashable type: ...\n1 failed in 0.02s\n",
+    "seconds": 0.4125,
+    "counts": {
+      "failed": 1
+    }
+  },
+  {
+    "phase": "red",
+    "code": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________________ test_template_hash ______________________________\ntests/test_nodes.py:3: in test_template_hash\n    hash(template)\nsrc/jinja2/nodes.py:245: in __hash__\n    return hash(tuple(self.iter_fields()))\nE   TypeError: unhashable type: 'list'\n=========================== short test summary info ============================\nFAILED tests/test_nodes.py::test_template_hash - TypeError: unhashable type: ...\n1 failed in 0.02s\n",
+    "seconds": 0.4031,
+    "counts": {
+      "failed": 1
+    }
+  },
+  {
+    "phase": "green",
+    "code": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.00s\n",
+    "seconds": 0.4049,
+    "counts": {
+      "passed": 1
+    }
+  },
+  {
+    "phase": "green",
+    "code": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.00s\n",
+    "seconds": 0.4097,
+    "counts": {
+      "passed": 1
+    }
+  },
+  {
+    "phase": "public_fixed",
+    "code": 0,
+    "output": "............                                                             [100%]\n12 passed in 0.10s\n",
+    "seconds": 0.5163,
+    "counts": {
+      "passed": 12
+    }
+  }
+]

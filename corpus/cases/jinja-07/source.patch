@@ -1,0 +1,26 @@
+diff --git a/src/jinja2/compiler.py b/src/jinja2/compiler.py
+index 5fe93494929c2bbc2eb447fe86b58ac2545387ff..b6297202ad78fd7e0739fc7ef2edd8fb5940c5d1 100644
+--- a/src/jinja2/compiler.py
++++ b/src/jinja2/compiler.py
+@@ -556,7 +556,7 @@ class CodeGenerator(NodeVisitor):
+             visitor.tests,
+             "tests",
+         ):
+-            for name in names:
++            for name in sorted(names):
+                 if name not in id_map:
+                     id_map[name] = self.temporary_identifier()
+ 
+diff --git a/src/jinja2/idtracking.py b/src/jinja2/idtracking.py
+index a2e7a055e0febe5b05f2f3833fb243792199ba93..38c525ee31278c95b93bafd341a0882638746ffd 100644
+--- a/src/jinja2/idtracking.py
++++ b/src/jinja2/idtracking.py
+@@ -149,7 +149,7 @@ class Symbols:
+         node: t.Optional["Symbols"] = self
+ 
+         while node is not None:
+-            for name in node.stores:
++            for name in sorted(node.stores):
+                 if name not in rv:
+                     rv[name] = self.find_ref(name)  # type: ignore
+ 

@@ -1,0 +1,15 @@
+diff --git a/src/click/parser.py b/src/click/parser.py
+index c713a24a61980790abf451bea86f4e1929a684d1..7d995f77452ae60877afb8be3a094f5184b1800f 100644
+--- a/src/click/parser.py
++++ b/src/click/parser.py
+@@ -233,7 +233,9 @@ class Argument:
+                     )
+                 )
+ 
+-        if self.nargs == -1 and self.obj.envvar is not None:
++        if self.nargs == -1 and self.obj.envvar is not None and value == ():
++            # Replace empty tuple with None so that a value from the
++            # environment may be tried.
+             value = None
+ 
+         state.opts[self.dest] = value  # type: ignore

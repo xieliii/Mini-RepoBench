@@ -1,0 +1,56 @@
+[
+  {
+    "phase": "public_parent",
+    "code": 0,
+    "output": "...............                                                          [100%]\n15 passed in 0.09s\n",
+    "seconds": 0.51,
+    "counts": {
+      "passed": 15
+    }
+  },
+  {
+    "phase": "red",
+    "code": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_flag_default_map _____________________________\ntests/test_defaults.py:86: in test_flag_default_map\n    assert \"default: name\" in result.output\nE   AssertionError: assert 'default: name' in 'Usage: cli foo [OPTIONS]\\n\\nOptions:\\n  --name / --no-name  name flag  [default: no-name]\\n  --help              Show this message and exit.\\n'\nE    +  where 'Usage: cli foo [OPTIONS]\\n\\nOptions:\\n  --name / --no-name  name flag  [default: no-name]\\n  --help              Show this message and exit.\\n' = <Result okay>.output\n=========================== short test summary info ============================\nFAILED tests/test_defaults.py::test_flag_default_map - AssertionError: assert...\n1 failed in 0.02s\n",
+    "seconds": 0.3514,
+    "counts": {
+      "failed": 1
+    }
+  },
+  {
+    "phase": "red",
+    "code": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_flag_default_map _____________________________\ntests/test_defaults.py:86: in test_flag_default_map\n    assert \"default: name\" in result.output\nE   AssertionError: assert 'default: name' in 'Usage: cli foo [OPTIONS]\\n\\nOptions:\\n  --name / --no-name  name flag  [default: no-name]\\n  --help              Show this message and exit.\\n'\nE    +  where 'Usage: cli foo [OPTIONS]\\n\\nOptions:\\n  --name / --no-name  name flag  [default: no-name]\\n  --help              Show this message and exit.\\n' = <Result okay>.output\n=========================== short test summary info ============================\nFAILED tests/test_defaults.py::test_flag_default_map - AssertionError: assert...\n1 failed in 0.02s\n",
+    "seconds": 0.3487,
+    "counts": {
+      "failed": 1
+    }
+  },
+  {
+    "phase": "green",
+    "code": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.01s\n",
+    "seconds": 0.347,
+    "counts": {
+      "passed": 1
+    }
+  },
+  {
+    "phase": "green",
+    "code": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.01s\n",
+    "seconds": 0.4002,
+    "counts": {
+      "passed": 1
+    }
+  },
+  {
+    "phase": "public_fixed",
+    "code": 0,
+    "output": "...............                                                          [100%]\n15 passed in 0.10s\n",
+    "seconds": 0.4567,
+    "counts": {
+      "passed": 15
+    }
+  }
+]

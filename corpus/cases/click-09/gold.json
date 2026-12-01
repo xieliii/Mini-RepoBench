@@ -1,0 +1,58 @@
+[
+  {
+    "phase": "public_parent",
+    "code": 0,
+    "output": "...............                                                          [100%]\n15 passed in 0.05s\n",
+    "seconds": 0.4001,
+    "counts": {
+      "passed": 15
+    }
+  },
+  {
+    "phase": "red",
+    "code": 1,
+    "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n___________________ test_no_command_result_callback[False-1] ___________________\ntests/test_chain.py:104: in test_no_command_result_callback\n    assert result.output == expect\nE   AssertionError: assert '' == '1'\nE     - 1\n=========================== short test summary info ============================\nFAILED tests/test_chain.py::test_no_command_result_callback[False-1] - Assert...\n1 failed, 1 passed in 0.02s\n",
+    "seconds": 0.4016,
+    "counts": {
+      "failed": 1,
+      "passed": 1
+    }
+  },
+  {
+    "phase": "red",
+    "code": 1,
+    "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n___________________ test_no_command_result_callback[False-1] ___________________\ntests/test_chain.py:104: in test_no_command_result_callback\n    assert result.output == expect\nE   AssertionError: assert '' == '1'\nE     - 1\n=========================== short test summary info ============================\nFAILED tests/test_chain.py::test_no_command_result_callback[False-1] - Assert...\n1 failed, 1 passed in 0.02s\n",
+    "seconds": 0.351,
+    "counts": {
+      "failed": 1,
+      "passed": 1
+    }
+  },
+  {
+    "phase": "green",
+    "code": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.01s\n",
+    "seconds": 0.3534,
+    "counts": {
+      "passed": 2
+    }
+  },
+  {
+    "phase": "green",
+    "code": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.01s\n",
+    "seconds": 0.3484,
+    "counts": {
+      "passed": 2
+    }
+  },
+  {
+    "phase": "public_fixed",
+    "code": 0,
+    "output": "...............                                                          [100%]\n15 passed in 0.05s\n",
+    "seconds": 0.4059,
+    "counts": {
+      "passed": 15
+    }
+  }
+]

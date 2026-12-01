@@ -1,0 +1,15 @@
+diff --git a/tests/test_info_dict.py b/tests/test_info_dict.py
+index b58ad6efb64a356de98d957214fe65c463def35a..79d39ee513011d689f3bfc9f2bec3d0c8c1f5dd8 100644
+--- a/tests/test_info_dict.py
++++ b/tests/test_info_dict.py
+@@ -266,3 +266,10 @@ def test_context():
+         "ignore_unknown_options": False,
+         "auto_envvar_prefix": None,
+     }
++
++
++def test_paramtype_no_name():
++    class TestType(click.ParamType):
++        pass
++
++    assert TestType().to_info_dict()["name"] == "TestType"

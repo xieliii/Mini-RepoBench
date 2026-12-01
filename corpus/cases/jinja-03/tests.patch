@@ -1,0 +1,12 @@
+diff --git a/tests/test_pickle.py b/tests/test_pickle.py
+new file mode 100644
+index 0000000000000000000000000000000000000000..b0f6bcfe8895dfcc7ce51d5f01837f4067277708
+--- /dev/null
++++ b/tests/test_pickle.py
+@@ -0,0 +1,6 @@
++import pickle
++
++
++def test_environment(env):
++    env = pickle.loads(pickle.dumps(env))
++    assert env.from_string("x={{ x }}").render(x=42) == "x=42"

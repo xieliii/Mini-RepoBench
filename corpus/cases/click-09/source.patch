@@ -1,0 +1,20 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index 9ba738ba573574a5d27d5cf697c32250dc4b4c21..263a5ff06bd83083d392b669fb2675c2e22d3a7a 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -1626,11 +1626,11 @@ class MultiCommand(Command):
+         if not ctx.protected_args:
+             if self.invoke_without_command:
+                 # No subcommand was invoked, so the result callback is
+-                # invoked with None for regular groups, or an empty list
+-                # for chained groups.
++                # invoked with the group return value for regular
++                # groups, or an empty list for chained groups.
+                 with ctx:
+-                    super().invoke(ctx)
+-                    return _process_result([] if self.chain else None)
++                    rv = super().invoke(ctx)
++                    return _process_result([] if self.chain else rv)
+             ctx.fail(_("Missing command."))
+ 
+         # Fetch args back out

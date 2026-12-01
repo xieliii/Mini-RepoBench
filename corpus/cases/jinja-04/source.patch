@@ -1,0 +1,14 @@
+diff --git a/src/jinja2/nodes.py b/src/jinja2/nodes.py
+index 226e729c003fc6d259f3dc2f38cf67dced63ed8e..8feb2698d037816d716afef0737c007af4e69d1c 100644
+--- a/src/jinja2/nodes.py
++++ b/src/jinja2/nodes.py
+@@ -241,8 +241,7 @@ class Node(metaclass=NodeType):
+ 
+         return tuple(self.iter_fields()) == tuple(other.iter_fields())
+ 
+-    def __hash__(self) -> int:
+-        return hash(tuple(self.iter_fields()))
++    __hash__ = object.__hash__
+ 
+     def __repr__(self) -> str:
+         args_str = ", ".join(f"{a}={getattr(self, a, None)!r}" for a in self.fields)

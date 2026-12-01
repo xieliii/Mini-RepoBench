@@ -1,0 +1,58 @@
+[
+  {
+    "phase": "public_parent",
+    "code": 0,
+    "output": "...............                                                          [100%]\n15 passed in 0.05s\n",
+    "seconds": 0.404,
+    "counts": {
+      "passed": 15
+    }
+  },
+  {
+    "phase": "red",
+    "code": 1,
+    "output": ".F                                                                       [100%]\n=================================== FAILURES ===================================\n________________________ test_empty_envvar[AUTO_MYPATH] ________________________\ntests/test_options.py:164: in test_empty_envvar\n    assert result.exception is None\nE   assert SystemExit(2) is None\nE    +  where SystemExit(2) = <Result SystemExit(2)>.exception\n=========================== short test summary info ============================\nFAILED tests/test_options.py::test_empty_envvar[AUTO_MYPATH] - assert SystemE...\n1 failed, 1 passed in 0.06s\n",
+    "seconds": 0.4063,
+    "counts": {
+      "failed": 1,
+      "passed": 1
+    }
+  },
+  {
+    "phase": "red",
+    "code": 1,
+    "output": ".F                                                                       [100%]\n=================================== FAILURES ===================================\n________________________ test_empty_envvar[AUTO_MYPATH] ________________________\ntests/test_options.py:164: in test_empty_envvar\n    assert result.exception is None\nE   assert SystemExit(2) is None\nE    +  where SystemExit(2) = <Result SystemExit(2)>.exception\n=========================== short test summary info ============================\nFAILED tests/test_options.py::test_empty_envvar[AUTO_MYPATH] - assert SystemE...\n1 failed, 1 passed in 0.06s\n",
+    "seconds": 0.4044,
+    "counts": {
+      "failed": 1,
+      "passed": 1
+    }
+  },
+  {
+    "phase": "green",
+    "code": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.04s\n",
+    "seconds": 0.4068,
+    "counts": {
+      "passed": 2
+    }
+  },
+  {
+    "phase": "green",
+    "code": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.04s\n",
+    "seconds": 0.4088,
+    "counts": {
+      "passed": 2
+    }
+  },
+  {
+    "phase": "public_fixed",
+    "code": 0,
+    "output": "...............                                                          [100%]\n15 passed in 0.05s\n",
+    "seconds": 0.4012,
+    "counts": {
+      "passed": 15
+    }
+  }
+]

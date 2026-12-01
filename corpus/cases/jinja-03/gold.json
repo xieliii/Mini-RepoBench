@@ -1,0 +1,56 @@
+[
+  {
+    "phase": "public_parent",
+    "code": 0,
+    "output": "............                                                             [100%]\n12 passed in 0.10s\n",
+    "seconds": 0.5178,
+    "counts": {
+      "passed": 12
+    }
+  },
+  {
+    "phase": "red",
+    "code": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________________________ test_environment _______________________________\ntests/test_pickle.py:5: in test_environment\n    env = pickle.loads(pickle.dumps(env))\nE   _pickle.PicklingError: Can't pickle <function sync_do_first at 0x107e0fd30>: it's not the same object as jinja2.filters.sync_do_first\n=========================== short test summary info ============================\nFAILED tests/test_pickle.py::test_environment - _pickle.PicklingError: Can't ...\n1 failed in 0.02s\n",
+    "seconds": 0.4083,
+    "counts": {
+      "failed": 1
+    }
+  },
+  {
+    "phase": "red",
+    "code": 1,
+    "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________________________ test_environment _______________________________\ntests/test_pickle.py:5: in test_environment\n    env = pickle.loads(pickle.dumps(env))\nE   _pickle.PicklingError: Can't pickle <function sync_do_first at 0x105d3fd30>: it's not the same object as jinja2.filters.sync_do_first\n=========================== short test summary info ============================\nFAILED tests/test_pickle.py::test_environment - _pickle.PicklingError: Can't ...\n1 failed in 0.01s\n",
+    "seconds": 0.4083,
+    "counts": {
+      "failed": 1
+    }
+  },
+  {
+    "phase": "green",
+    "code": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.00s\n",
+    "seconds": 0.4029,
+    "counts": {
+      "passed": 1
+    }
+  },
+  {
+    "phase": "green",
+    "code": 0,
+    "output": ".                                                                        [100%]\n1 passed in 0.00s\n",
+    "seconds": 0.4019,
+    "counts": {
+      "passed": 1
+    }
+  },
+  {
+    "phase": "public_fixed",
+    "code": 0,
+    "output": "............                                                             [100%]\n12 passed in 0.10s\n",
+    "seconds": 0.5122,
+    "counts": {
+      "passed": 12
+    }
+  }
+]

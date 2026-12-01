@@ -1,0 +1,13 @@
+diff --git a/src/click/types.py b/src/click/types.py
+index dc52bac3d49c4c562f5c10d565bfbdd917a7ee5c..c310377a06ca1daaf5438d0d3d456736aa09d172 100644
+--- a/src/click/types.py
++++ b/src/click/types.py
+@@ -892,7 +892,7 @@ class Path(ParamType):
+                 )
+             if not self.dir_okay and stat.S_ISDIR(st.st_mode):
+                 self.fail(
+-                    _("{name} '{filename}' is a directory.").format(
++                    _("{name} {filename!r} is a directory.").format(
+                         name=self.name.title(), filename=format_filename(value)
+                     ),
+                     param,

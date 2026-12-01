@@ -1,0 +1,58 @@
+[
+  {
+    "phase": "public_parent",
+    "code": 0,
+    "output": "...............                                                          [100%]\n15 passed in 0.09s\n",
+    "seconds": 0.5165,
+    "counts": {
+      "passed": 15
+    }
+  },
+  {
+    "phase": "red",
+    "code": 1,
+    "output": "..................................F                                      [100%]\n=================================== FAILURES ===================================\n___________________________ test_help_param_priority ___________________________\ntests/test_commands.py:435: in test_help_param_priority\n    assert \"Value of b is: True\" not in result.stdout\nE   AssertionError: assert 'Value of b is: True' not in 'Value of b is: True\\n'\nE     'Value of b is: True' is contained here:\nE     Strings contain only whitespace, escaping them using repr()\nE       'Value of b is: True\\n'\n=========================== short test summary info ============================\nFAILED tests/test_commands.py::test_help_param_priority - AssertionError: ass...\n1 failed, 34 passed in 0.05s\n",
+    "seconds": 0.4079,
+    "counts": {
+      "failed": 1,
+      "passed": 34
+    }
+  },
+  {
+    "phase": "red",
+    "code": 1,
+    "output": "..................................F                                      [100%]\n=================================== FAILURES ===================================\n___________________________ test_help_param_priority ___________________________\ntests/test_commands.py:435: in test_help_param_priority\n    assert \"Value of b is: True\" not in result.stdout\nE   AssertionError: assert 'Value of b is: True' not in 'Value of b is: True\\n'\nE     'Value of b is: True' is contained here:\nE     Strings contain only whitespace, escaping them using repr()\nE       'Value of b is: True\\n'\n=========================== short test summary info ============================\nFAILED tests/test_commands.py::test_help_param_priority - AssertionError: ass...\n1 failed, 34 passed in 0.05s\n",
+    "seconds": 0.394,
+    "counts": {
+      "failed": 1,
+      "passed": 34
+    }
+  },
+  {
+    "phase": "green",
+    "code": 0,
+    "output": "...................................                                      [100%]\n35 passed in 0.03s\n",
+    "seconds": 0.4073,
+    "counts": {
+      "passed": 35
+    }
+  },
+  {
+    "phase": "green",
+    "code": 0,
+    "output": "...................................                                      [100%]\n35 passed in 0.03s\n",
+    "seconds": 0.4069,
+    "counts": {
+      "passed": 35
+    }
+  },
+  {
+    "phase": "public_fixed",
+    "code": 0,
+    "output": "...............                                                          [100%]\n15 passed in 0.10s\n",
+    "seconds": 0.4588,
+    "counts": {
+      "passed": 15
+    }
+  }
+]

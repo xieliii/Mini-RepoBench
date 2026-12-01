@@ -1,0 +1,120 @@
+[
+  {
+    "project": "click",
+    "commit": "4f7b255f70a4954077f282090e7059b8b7ead42d",
+    "last": {
+      "phase": "red",
+      "code": 124,
+      "output": "..\npytest timed out\n",
+      "seconds": 45.0088,
+      "counts": {}
+    }
+  },
+  {
+    "project": "click",
+    "commit": "df114b1eb791dfa1175d138f3a2108bba9bca080",
+    "last": {
+      "phase": "red",
+      "code": 0,
+      "output": "..                                                                       [100%]\n2 passed in 0.04s\n",
+      "seconds": 0.4082,
+      "counts": {
+        "passed": 2
+      }
+    }
+  },
+  {
+    "project": "jinja",
+    "commit": "eec0db8642b25691867890f14fc6c9ca04c8a8c9",
+    "last": {
+      "phase": "red",
+      "code": 1,
+      "output": "EEE                                                                      [100%]\n==================================== ERRORS ====================================\n________ ERROR at setup of test_package_file_source[foo/test.html-FOO] _________\ntests/test_loader.py:319: in package_file_loader\n    return PackageLoader(\"__init__\")\nsrc/jinja2/loaders.py:311: in __init__\n    raise ValueError(\nE   ValueError: The '__init__' package was not installed in a way that PackageLoader understands.\n__________ ERROR at setup of test_package_file_source[test.html-BAR] ___________\ntests/test_loader.py:319: in package_file_loader\n    return PackageLoader(\"__init__\")\nsrc/jinja2/loaders.py:311: in __init__\n    raise ValueError(\nE   ValueError: The '__init__' package was not installed in a way that PackageLoader understands.\n___________________ ERROR at setup of test_package_file_list ___________________\ntests/test_loader.py:319: in package_file_loader\n    return PackageLoader(\"__init__\")\nsrc/jinja2/loaders.py:311: in __init__\n    raise ValueError(\nE   ValueError: The '__init__' package was not installed in a way that PackageLoader understands.\n=========================== short test summary info ============================\nERROR tests/test_loader.py::test_package_file_source[foo/test.html-FOO] - Val...\nERROR tests/test_loader.py::test_package_file_source[test.html-BAR] - ValueEr...\nERROR tests/test_loader.py::test_package_file_list - ValueError: The '__init_...\n3 errors in 0.05s\n",
+      "seconds": 0.4137,
+      "counts": {
+        "errors": 3
+      }
+    }
+  },
+  {
+    "project": "jinja",
+    "commit": "bb0db82b91e2842e900fd731acb9de7fab1d72ce",
+    "last": {
+      "phase": "red",
+      "code": 0,
+      "output": ".                                                                        [100%]\n1 passed in 0.01s\n",
+      "seconds": 0.4088,
+      "counts": {
+        "passed": 1
+      }
+    }
+  },
+  {
+    "project": "jinja",
+    "commit": "73a94e00d4376da11966fd6add5bdd469b59b0da",
+    "last": {
+      "phase": "red",
+      "code": 0,
+      "output": ".                                                                        [100%]\n1 passed in 0.05s\n",
+      "seconds": 0.4076,
+      "counts": {
+        "passed": 1
+      }
+    }
+  },
+  {
+    "project": "jinja",
+    "commit": "f75cb42e4f272bf9ecc47e09fb46e27dfdfd24fb",
+    "last": {
+      "phase": "public_parent",
+      "code": 4,
+      "output": "<benchmark>/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: ImportError: cannot import name 'soft_unicode' from 'markupsafe' (<benchmark>/.cache/venv/lib/python3.9/site-packages/markupsafe/__init__.py) (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:6: in <module>\n    from jinja2 import Environment\nsrc/jinja2/__init__.py:12: in <module>\n    from .environment import Environment\nsrc/jinja2/environment.py:25: in <module>\n    from .defaults import BLOCK_END_STRING\nsrc/jinja2/defaults.py:3: in <module>\n    from .filters import FILTERS as DEFAULT_FILTERS  # noqa: F401\nsrc/jinja2/filters.py:13: in <module>\n    from markupsafe import soft_unicode\nE   ImportError: cannot import name 'soft_unicode' from 'markupsafe' (<benchmark>/.cache/venv/lib/python3.9/site-packages/markupsafe/__init__.py)\n",
+      "seconds": 0.4018,
+      "counts": {}
+    }
+  },
+  {
+    "project": "jinja",
+    "commit": "0fd45a4dc7c47e49de91058a226c6b1c96d86483",
+    "last": {
+      "phase": "public_parent",
+      "code": 4,
+      "output": "<benchmark>/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: ImportError: cannot import name 'soft_unicode' from 'markupsafe' (<benchmark>/.cache/venv/lib/python3.9/site-packages/markupsafe/__init__.py) (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:6: in <module>\n    from jinja2 import Environment\nsrc/jinja2/__init__.py:12: in <module>\n    from .environment import Environment\nsrc/jinja2/environment.py:25: in <module>\n    from .defaults import BLOCK_END_STRING\nsrc/jinja2/defaults.py:3: in <module>\n    from .filters import FILTERS as DEFAULT_FILTERS  # noqa: F401\nsrc/jinja2/filters.py:13: in <module>\n    from markupsafe import soft_unicode\nE   ImportError: cannot import name 'soft_unicode' from 'markupsafe' (<benchmark>/.cache/venv/lib/python3.9/site-packages/markupsafe/__init__.py)\n",
+      "seconds": 0.3522,
+      "counts": {}
+    }
+  },
+  {
+    "project": "jinja",
+    "commit": "77a212bf93933237cd3574fb44368eea2659f9c5",
+    "last": {
+      "phase": "public_parent",
+      "code": 4,
+      "output": "<benchmark>/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: ImportError: cannot import name 'soft_unicode' from 'markupsafe' (<benchmark>/.cache/venv/lib/python3.9/site-packages/markupsafe/__init__.py) (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:6: in <module>\n    from jinja2 import Environment\nsrc/jinja2/__init__.py:12: in <module>\n    from .environment import Environment\nsrc/jinja2/environment.py:25: in <module>\n    from .defaults import BLOCK_END_STRING\nsrc/jinja2/defaults.py:3: in <module>\n    from .filters import FILTERS as DEFAULT_FILTERS  # noqa: F401\nsrc/jinja2/filters.py:13: in <module>\n    from markupsafe import soft_unicode\nE   ImportError: cannot import name 'soft_unicode' from 'markupsafe' (<benchmark>/.cache/venv/lib/python3.9/site-packages/markupsafe/__init__.py)\n",
+      "seconds": 0.398,
+      "counts": {}
+    }
+  },
+  {
+    "project": "jinja",
+    "commit": "f15452f130b82090ca1e1f650b5b7662496633db",
+    "last": {
+      "phase": "public_parent",
+      "code": 4,
+      "output": "<benchmark>/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: ImportError: cannot import name 'soft_unicode' from 'markupsafe' (<benchmark>/.cache/venv/lib/python3.9/site-packages/markupsafe/__init__.py) (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:6: in <module>\n    from jinja2 import Environment\nsrc/jinja2/__init__.py:12: in <module>\n    from .environment import Environment\nsrc/jinja2/environment.py:25: in <module>\n    from .defaults import BLOCK_END_STRING\nsrc/jinja2/defaults.py:3: in <module>\n    from .filters import FILTERS as DEFAULT_FILTERS  # noqa: F401\nsrc/jinja2/filters.py:13: in <module>\n    from markupsafe import soft_unicode\nE   ImportError: cannot import name 'soft_unicode' from 'markupsafe' (<benchmark>/.cache/venv/lib/python3.9/site-packages/markupsafe/__init__.py)\n",
+      "seconds": 0.3515,
+      "counts": {}
+    }
+  },
+  {
+    "project": "jinja",
+    "commit": "ba080f51e0d7e20a7870573d1814eeccbc32d99a",
+    "last": {
+      "phase": "public_parent",
+      "code": 4,
+      "output": "<benchmark>/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: ImportError: cannot import name 'soft_unicode' from 'markupsafe' (<benchmark>/.cache/venv/lib/python3.9/site-packages/markupsafe/__init__.py) (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:6: in <module>\n    from jinja2 import Environment\nsrc/jinja2/__init__.py:12: in <module>\n    from .environment import Environment\nsrc/jinja2/environment.py:25: in <module>\n    from .defaults import BLOCK_END_STRING\nsrc/jinja2/defaults.py:3: in <module>\n    from .filters import FILTERS as DEFAULT_FILTERS  # noqa: F401\nsrc/jinja2/filters.py:13: in <module>\n    from markupsafe import soft_unicode\nE   ImportError: cannot import name 'soft_unicode' from 'markupsafe' (<benchmark>/.cache/venv/lib/python3.9/site-packages/markupsafe/__init__.py)\n",
+      "seconds": 0.3472,
+      "counts": {}
+    }
+  }
+]

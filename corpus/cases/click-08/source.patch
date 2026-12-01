@@ -1,0 +1,20 @@
+diff --git a/src/click/types.py b/src/click/types.py
+index aab0656ed84aebb13fe07a259923952190919faa..3a78a3a1b5364d1d5b8c5c5a55a3ed99f4b7887c 100644
+--- a/src/click/types.py
++++ b/src/click/types.py
+@@ -63,7 +63,14 @@ class ParamType:
+         # The class name without the "ParamType" suffix.
+         param_type = type(self).__name__.partition("ParamType")[0]
+         param_type = param_type.partition("ParameterType")[0]
+-        return {"param_type": param_type, "name": self.name}
++
++        # Custom subclasses might not remember to set a name.
++        if hasattr(self, "name"):
++            name = self.name
++        else:
++            name = param_type
++
++        return {"param_type": param_type, "name": name}
+ 
+     def __call__(
+         self,

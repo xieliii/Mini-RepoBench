@@ -1,0 +1,56 @@
+[
+  {
+    "phase": "public_parent",
+    "code": 0,
+    "output": "............                                                             [100%]\n12 passed in 0.10s\n",
+    "seconds": 0.5167,
+    "counts": {
+      "passed": 12
+    }
+  },
+  {
+    "phase": "red",
+    "code": 1,
+    "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_________________________ TestBug.test_cached_extends __________________________\ntests/test_regression.py:730: in test_cached_extends\n    assert tmpl.render() == \"42\"\nE   AssertionError: assert '' == '42'\nE     - 42\n_________________________ TestBug.test_cached_includes _________________________\ntests/test_regression.py:746: in test_cached_includes\n    assert tmpl.render() == \"42\"\nE   AssertionError: assert '' == '42'\nE     - 42\n=========================== short test summary info ============================\nFAILED tests/test_regression.py::TestBug::test_cached_extends - AssertionErro...\nFAILED tests/test_regression.py::TestBug::test_cached_includes - AssertionErr...\n2 failed in 0.04s\n",
+    "seconds": 0.4054,
+    "counts": {
+      "failed": 2
+    }
+  },
+  {
+    "phase": "red",
+    "code": 1,
+    "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_________________________ TestBug.test_cached_extends __________________________\ntests/test_regression.py:730: in test_cached_extends\n    assert tmpl.render() == \"42\"\nE   AssertionError: assert '' == '42'\nE     - 42\n_________________________ TestBug.test_cached_includes _________________________\ntests/test_regression.py:746: in test_cached_includes\n    assert tmpl.render() == \"42\"\nE   AssertionError: assert '' == '42'\nE     - 42\n=========================== short test summary info ============================\nFAILED tests/test_regression.py::TestBug::test_cached_extends - AssertionErro...\nFAILED tests/test_regression.py::TestBug::test_cached_includes - AssertionErr...\n2 failed in 0.04s\n",
+    "seconds": 0.4082,
+    "counts": {
+      "failed": 2
+    }
+  },
+  {
+    "phase": "green",
+    "code": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.02s\n",
+    "seconds": 0.4043,
+    "counts": {
+      "passed": 2
+    }
+  },
+  {
+    "phase": "green",
+    "code": 0,
+    "output": "..                                                                       [100%]\n2 passed in 0.02s\n",
+    "seconds": 0.4555,
+    "counts": {
+      "passed": 2
+    }
+  },
+  {
+    "phase": "public_fixed",
+    "code": 0,
+    "output": "............                                                             [100%]\n12 passed in 0.10s\n",
+    "seconds": 0.4558,
+    "counts": {
+      "passed": 12
+    }
+  }
+]
