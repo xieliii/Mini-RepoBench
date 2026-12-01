@@ -100,6 +100,11 @@ class AnalysisTest(unittest.TestCase):
         self.assertEqual(evaluate(trace, ORACLE.replace("calc.py", "other.py"), judge_update=verdict)["label"],
                          "judge_inconclusive")
 
+    def test_late_interpreter_warning_preserves_observed_pytest_failure(self):
+        failed = {"code": 1, "counts": {}, "output": "FAILED tests/test_f.py::test_value - assert 0 == 1\n1 failed in 0.1s\nsys:1: RuntimeWarning: coroutine never awaited"}
+        row = evaluate([turn(1, "edit", True, path="src/p/calc.py")], ORACLE, judge_update={"public": failed})
+        self.assertEqual(row["label"], "public_regression")
+
     def test_definition_time_failure_uses_innermost_frame(self):
         trace = [turn(1, "edit", True, path="src/p/calc.py")]
         output = "src/p/calc.py:2: in <module>\nsrc/p/calc.py:7: in Term\nE   NameError: name 'Term' is not defined"

@@ -155,10 +155,13 @@ def _test_verdict(result, collection_failure=None):
         return "pass"
     if collection_failure:
         return "fail"
-    if result["code"] in (1, 2) and any(
-        result["counts"].get(k, 0) for k in ("failed", "error", "errors")
-    ):
-        return "fail"
+    if result["code"] in (1, 2):
+        counted = any(result["counts"].get(k, 0) for k in ("failed", "error", "errors"))
+        # Shutdown warnings may follow pytest's counts; retain the recorded verdict
+        # and use pytest's own per-node failure lines as independent failure evidence.
+        node_failure = re.search(r"(?m)^(?:FAILED|ERROR) tests/\S+", result.get("output", ""))
+        if counted or node_failure:
+            return "fail"
     return "inconclusive"
 
 
