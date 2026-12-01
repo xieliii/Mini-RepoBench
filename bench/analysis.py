@@ -25,6 +25,8 @@ LABELS = {
     "edit_rejected": "尝试编辑源码，工具拒绝且最终无源码补丁",
     "repeated_tool_error": "结尾连续工具报错且无源码补丁",
     "repeated_lookup": "结尾连续重复同一查询且无源码补丁",
+    "protocol_loop": "结尾连续两次无法解析模型指令且无源码补丁",
+    "test_target_loop": "结尾连续两次测试目标无效或未收集到用例，且无源码补丁",
     "no_gold_file_read": "未直接读取历史修复文件且无源码补丁",
     "no_source_change": "读取了历史修复文件，最终无源码补丁",
 }
@@ -59,6 +61,43 @@ def changed_lines(patch):
                 old_line += 1
                 deletions = False
     return changed
+
+
+ERROR_TYPES = {
+    "action_format": "JSON 或动作格式错误", "edit_anchor": "编辑片段无法唯一匹配",
+    "test_target": "无对应测试目标或未收集到用例", "test_failure": "pytest 已执行并报告失败",
+    "test_startup": "pytest 启动或收集出错", "test_timeout": "pytest 超时",
+    "path_read": "文件或行号不可读", "scope": "写入超出工具允许范围",
+    "no_op_edit": "编辑未产生差异", "gate_empty": "门禁收到空源码补丁",
+    "gate_whitespace": "门禁检测到行末空白", "gate_public": "门禁冒烟未通过",
+    "other": "其他工具调用失败",
+}
+
+
+def _error_type(turn):
+    tool = turn["action"].get("tool")
+    obs, meta = turn["observation"], turn["meta"]
+    if not tool or "Tool error (JSONDecodeError)" in obs:
+        return "action_format"
+    if "gate" in meta:
+        gate = meta["gate"]
+        if not gate["diff"]:
+            return "gate_empty"
+        return "gate_whitespace" if gate["trailing_whitespace"] else "gate_public"
+    if "test" in meta:
+        code = meta["test"]["code"]
+        return {1: "test_failure", 5: "test_target", 124: "test_timeout"}.get(code, "test_startup")
+    if "Missing or out-of-scope test target" in obs:
+        return "test_target"
+    if "must match exactly once" in obs:
+        return "edit_anchor"
+    if "No effective edit" in obs or "Edit makes no change" in obs:
+        return "no_op_edit"
+    if "Writes require" in obs or "Write is for" in obs:
+        return "scope"
+    if tool == "read":
+        return "path_read"
+    return "other"
 
 
 def _terminal_pattern(turns, public_submission):
@@ -133,7 +172,7 @@ def attribute(case, result, events, oracle_patch, submission_patch):
     source_edits, rejected_edits, selftest_passes, errors, gates, reflections = [], [], [], [], [], []
     init = events[0]["messages"][-1]["content"].partition("Relevant AST definitions")[2]
     initial_map = sorted(p for p in gold if p + ":" in init)
-    repeated_error_pairs, identical_errors = [], []
+    repeated_error_pairs, identical_errors, error_types = [], [], []
     for i, turn in enumerate(turns):
         action = turn["action"]
         tool, path = action.get("tool"), action.get("path", "")
@@ -165,6 +204,7 @@ def attribute(case, result, events, oracle_patch, submission_patch):
                 selftest_passes.append({"step": step, "target": action["target"]})
         if not ok:
             errors.append(step)
+            error_types.append({"step": step, "type": _error_type(turn)})
             if i and not turns[i-1]["ok"]:
                 pair = [turns[i-1]["step"], step]
                 repeated_error_pairs.append(pair)
@@ -207,6 +247,12 @@ def attribute(case, result, events, oracle_patch, submission_patch):
         label = "edit_rejected"
     elif pattern:
         label = pattern["kind"]
+        if label == "repeated_tool_error":
+            terminal = {e["type"] for e in error_types if e["step"] in pattern["steps"]}
+            if terminal == {"action_format"}:
+                label = "protocol_loop"
+            elif terminal == {"test_target"}:
+                label = "test_target_loop"
     elif not read_files.intersection(gold):
         label = "no_gold_file_read"
     else:
@@ -218,7 +264,7 @@ def attribute(case, result, events, oracle_patch, submission_patch):
         "read_gold_files": sorted(read_files.intersection(gold)), "visible_gold_lines": read_gold_line,
         "initial_map_gold_files": initial_map, "discovery_hits": seen, "overlapping_parent_lines": overlapping,
         "source_edit_steps": source_edits, "rejected_source_edit_steps": rejected_edits,
-        "final_source_selftest_passes": final_selftest, "tool_error_steps": errors,
+        "final_source_selftest_passes": final_selftest, "tool_error_steps": errors, "tool_errors": error_types,
         "consecutive_error_pairs": repeated_error_pairs, "same_error_pairs": identical_errors, "terminal_pattern": pattern,
         "reflection_steps": reflections, "gates": gates, "turns": len(turns),
         "input_tokens": summary["input_tokens"], "output_tokens": summary["output_tokens"],
@@ -246,6 +292,8 @@ def aggregate(rows):
             "failure_counts": dict(sorted(labels.items())),
             "failure_share_pct": {k: round(100*v/failed, 2) for k, v in sorted(labels.items())},
             "status_counts": dict(Counter(r["status"] for r in trials)),
+            "tool_error_type_counts": dict(Counter(e["type"] for r in trials for e in r["tool_errors"])),
+            "tool_error_type_cases": dict(Counter(k for r in trials for k in {e["type"] for e in r["tool_errors"]})),
             "gold_file_read_cases": sum(bool(r["read_gold_files"]) for r in trials),
             "gold_line_read_cases": sum(bool(r["visible_gold_lines"]) for r in trials),
             "nonempty_submission_cases": sum(bool(r["written_files"]) for r in trials),
@@ -310,6 +358,12 @@ def markdown(data):
         ("nonempty_submission_cases", "非空源码补丁题数"), ("consecutive_error_cases", "发生连续两次工具失败的题数"),
         ("same_error_cases", "连续重复相同错误的题数"), ("reflection_count", "反思提示总次数"), ("gate_checks", "门禁执行次数"),
         ("passed_gate_checks", "门禁通过次数"))])]
+    parts += ["## 失败动作", "下表按工具实际返回的错误分类。每格依次给出失败动作次数与受影响题数，同一题可触发多类错误。",
+              _table(["失败动作的直接原因", *GROUPS],
+                     [[name, *[f"{d['tool_error_type_counts'].get(key, 0)} / {d['tool_error_type_cases'].get(key, 0)}"
+                               for d in groups.values()]] for key, name in ERROR_TYPES.items()
+                      if any(d["tool_error_type_counts"].get(key) for d in groups.values())]),
+              "## 同题转移"]
     for transition, d in paired.items():
         label = transition.replace("_", " → ")
         parts += [f"### {label}", _table(["改善", "退化", "均通过", "均失败", "平均轮数变化", "平均 token 变化",

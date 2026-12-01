@@ -75,10 +75,16 @@ class AnalysisTest(unittest.TestCase):
         self.assertEqual(evaluate(trace)["consecutive_error_pairs"], [[1, 2]])
         self.assertEqual(evaluate(trace)["same_error_pairs"], [])
 
+    def test_repeated_bad_commands_and_malformed_json_are_distinguishable(self):
+        trace = [turn(i, "test", False, "Missing or out-of-scope test target") for i in (1, 2)]
+        self.assertEqual(evaluate(trace)["label"], "test_target_loop")
+        trace = [turn(i, "", False, "Tool error (JSONDecodeError)") for i in (1, 2)]
+        self.assertEqual(evaluate(trace)["label"], "protocol_loop")
+
     def test_candidate_import_failure_requires_a_traceback_frame_in_changed_file(self):
         trace = [turn(1, "edit", True, path="src/p/calc.py")]
         failure = {"code": 4, "counts": {},
-                   "output": 'ImportError while loading conftest\nE File "src/p/calc.py", line 5\nE   SyntaxError: invalid syntax\n' }
+                   "output": 'ImportError while loading conftest\nE File "src/p/calc.py", line 5\nE   SyntaxError: invalid syntax\n'}
         verdict = {"public": failure, "hidden": failure}
         row = evaluate(trace, ORACLE, judge_update=verdict)
         self.assertEqual(row["label"], "candidate_import_failure")
