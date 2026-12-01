@@ -1,0 +1,13 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index f205c79..1e4e41c 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -224,7 +224,7 @@ class Context:
+                   codes are used in texts that Click prints which is by
+                   default not the case.  This for instance would affect
+                   help output.
+-    :param show_default: Show the default value for commands. If this
++    :param show_default: Show the default value for commands. If this value is not set, it defaults to the value from the parent context. ``Command.show_default`` overrides this default for the specific command. If the default is an empty string, it will be displayed as 'None'.
+         value is not set, it defaults to the value from the parent
+         context. ``Command.show_default`` overrides this default for the
+         specific command.

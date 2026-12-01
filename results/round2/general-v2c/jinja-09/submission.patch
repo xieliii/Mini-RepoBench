@@ -1,0 +1,16 @@
+diff --git a/src/jinja2/ext.py b/src/jinja2/ext.py
+index 0b2b441..2a97341 100644
+--- a/src/jinja2/ext.py
++++ b/src/jinja2/ext.py
+@@ -503,9 +503,8 @@ class LoopControlExtension(Extension):
+ 
+     def parse(self, parser):
+         token = next(parser.stream)
+-        if token.value == "break":
+-            return nodes.Break(lineno=token.lineno)
+-        return nodes.Continue(lineno=token.lineno)
++        if token.value in ('break', 'continue'):
++            return nodes.Break(lineno=token.lineno) if token.value == 'break' else nodes.Continue(lineno=token.lineno)
+ 
+ 
+ class WithExtension(Extension):

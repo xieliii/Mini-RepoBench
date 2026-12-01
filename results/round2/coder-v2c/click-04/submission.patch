@@ -1,0 +1,15 @@
+diff --git a/src/click/exceptions.py b/src/click/exceptions.py
+index c5edb6a..54c1781 100644
+--- a/src/click/exceptions.py
++++ b/src/click/exceptions.py
+@@ -120,8 +120,8 @@ class BadParameter(UsageError):
+         else:
+             return _("Invalid value: {message}").format(message=self.message)
+ 
+-        return _("Invalid value for {param_hint}: {message}").format(
+-            param_hint=_join_param_hints(param_hint), message=self.message
++        return _('Invalid value for {param_hint}: {message}').format(
++            param_hint=_join_param_hints(param_hint), message=self.message.replace('\n', ' '))
+         )
+ 
+ 

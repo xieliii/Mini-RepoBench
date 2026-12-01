@@ -1,0 +1,13 @@
+diff --git a/src/click/exceptions.py b/src/click/exceptions.py
+index 0b83151..27d1b34 100644
+--- a/src/click/exceptions.py
++++ b/src/click/exceptions.py
+@@ -75,7 +75,7 @@ class UsageError(ClickException):
+         hint = ""
+         if (
+             self.ctx is not None
+-            and self.ctx.command.get_help_option(self.ctx) is not None
++            and self.ctx.command.get_help_option(self.ctx) is not None and self.ctx.help_option_names[0] != 'help'
+         ):
+             hint = _("Try '{command} {option}' for help.").format(
+                 command=self.ctx.command_path, option=self.ctx.help_option_names[0]

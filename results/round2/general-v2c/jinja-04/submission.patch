@@ -1,0 +1,13 @@
+diff --git a/src/jinja2/nodes.py b/src/jinja2/nodes.py
+index 226e729..160e3c7 100644
+--- a/src/jinja2/nodes.py
++++ b/src/jinja2/nodes.py
+@@ -59,7 +59,7 @@ class NodeType(type):
+             storage = []
+             storage.extend(getattr(bases[0] if bases else object, attr, ()))
+             storage.extend(d.get(attr, ()))
+-            assert len(bases) <= 1, "multiple inheritance not allowed"
++            d[attr] = tuple(storage)
+             assert len(storage) == len(set(storage)), "layout conflict"
+             d[attr] = tuple(storage)
+         d.setdefault("abstract", False)

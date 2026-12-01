@@ -1,0 +1,32 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index d61f7ba..38d8358 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -1366,8 +1366,14 @@ class Command(BaseCommand):
+             text = _("(Deprecated) {text}").format(text=text)
+ 
+         if text:
++        if text.strip():
+             text = inspect.cleandoc(text).partition("\f")[0]
+             formatter.write_paragraph()
++            formatter.write_paragraph()
++            formatter.write_paragraph()
++            formatter.write_paragraph()
++            formatter.write_paragraph()
++            formatter.write_paragraph()
+ 
+             with formatter.indentation():
+                 formatter.write_text(text)
+diff --git a/src/click/formatting.py b/src/click/formatting.py
+index ddd2a2f..83b5e7a 100644
+--- a/src/click/formatting.py
++++ b/src/click/formatting.py
+@@ -242,7 +242,7 @@ class HelpFormatter:
+             text_width = max(self.width - first_col - 2, 10)
+             wrapped_text = wrap_text(second, text_width, preserve_paragraphs=True)
+             lines = wrapped_text.splitlines()
+-
++            lines = [line for line in lines if line.strip()]
+             if lines:
+                 self.write(f"{lines[0]}\n")
+ 

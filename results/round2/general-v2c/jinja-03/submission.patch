@@ -1,0 +1,15 @@
+diff --git a/src/jinja2/filters.py b/src/jinja2/filters.py
+index 9ebd991..ca1294f 100644
+--- a/src/jinja2/filters.py
++++ b/src/jinja2/filters.py
+@@ -1109,9 +1109,8 @@ def do_round(
+ 
+     if method == "common":
+         return round(value, precision)
+-
+     func = getattr(math, method)
+-    return t.cast(float, func(value * (10**precision)) / (10**precision))
++    return float(func(value * (10**precision)) / (10**precision))
+ 
+ 
+ class _GroupTuple(t.NamedTuple):

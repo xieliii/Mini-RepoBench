@@ -1,0 +1,39 @@
+{
+  "arm": "general-v2c",
+  "case": "jinja-07",
+  "elapsed_seconds": 76.9233592079836,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 2
+      },
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n__________________________ test_filters_deterministic __________________________\ntests/test_compile.py:17: in test_filters_deterministic\n    assert found == expect\nE   assert [\"filters['fi...lter1']\", ...] == [\"filters['fi...lter5']\", ...]\nE     At index 0 diff: \"filters['filter5']\" != \"filters['filter0']\"\nE     Use -v to get more diff\n__________________ test_import_as_with_context_deterministic ___________________\ntests/test_compile.py:28: in test_import_as_with_context_deterministic\n    assert found == expect\nE   assert [\"'bar1': \", ...bar0': \", ...] == [\"'bar0': \", ...bar5': \", ...]\nE     At index 0 diff: \"'bar1': \" != \"'bar0': \"\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_compile.py::test_filters_deterministic - assert [\"filters['...\nFAILED tests/test_compile.py::test_import_as_with_context_deterministic - ass...\n2 failed in 0.02s\n",
+      "seconds": 0.3557
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 12
+      },
+      "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+      "seconds": 0.4094
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T02:27:57.570669+00:00",
+  "submission_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "summary": {
+    "changed_paths": [],
+    "gate_checks": 3,
+    "input_tokens": 90039,
+    "output_tokens": 2018,
+    "reflection_count": 5,
+    "seconds": 76.0153,
+    "status": "step_limit",
+    "tokens": 92057,
+    "turns": 24
+  },
+  "trajectory_sha256": "7e86a3e8e9b20d170b1d36a17da9145db89d8c38bfefebd01188036d5dc3c31a"
+}

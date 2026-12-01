@@ -1,0 +1,41 @@
+{
+  "arm": "general-v1c",
+  "case": "jinja-07",
+  "elapsed_seconds": 59.15059808298247,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 2
+      },
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n__________________________ test_filters_deterministic __________________________\ntests/test_compile.py:12: in test_filters_deterministic\n    env.compile_templates(tmp_path, zip=None)\nsrc/jinja2/environment.py:865: in compile_templates\n    code = self.compile(source, name, filename, True, True, deterministic=True)\nE   TypeError: compile() got an unexpected keyword argument 'deterministic'\n__________________ test_import_as_with_context_deterministic ___________________\ntests/test_compile.py:23: in test_import_as_with_context_deterministic\n    env.compile_templates(tmp_path, zip=None)\nsrc/jinja2/environment.py:865: in compile_templates\n    code = self.compile(source, name, filename, True, True, deterministic=True)\nE   TypeError: compile() got an unexpected keyword argument 'deterministic'\n=========================== short test summary info ============================\nFAILED tests/test_compile.py::test_filters_deterministic - TypeError: compile...\nFAILED tests/test_compile.py::test_import_as_with_context_deterministic - Typ...\n2 failed in 0.04s\n",
+      "seconds": 0.4042
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 12
+      },
+      "output": "............                                                             [100%]\n12 passed in 0.10s\n",
+      "seconds": 0.4541
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T01:58:11.441203+00:00",
+  "submission_sha256": "862489c5d4e2848ea90275b54f4316a934d3f3db8bbfffd21256fadef7b12a60",
+  "summary": {
+    "changed_paths": [
+      "src/jinja2/environment.py"
+    ],
+    "gate_checks": 1,
+    "input_tokens": 68940,
+    "output_tokens": 1143,
+    "reflection_count": 16,
+    "seconds": 58.122,
+    "status": "step_limit",
+    "tokens": 70083,
+    "turns": 24
+  },
+  "trajectory_sha256": "5ee8ad8001a7fe20d1ab79c4293922fb2ca3e79eb0a20bb6819d1eeb20e417ab"
+}

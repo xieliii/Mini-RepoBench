@@ -1,0 +1,26 @@
+diff --git a/src/jinja2/environment.py b/src/jinja2/environment.py
+index 8a831db..fcc0b66 100644
+--- a/src/jinja2/environment.py
++++ b/src/jinja2/environment.py
+@@ -1424,7 +1424,7 @@ class Template:
+         """
+         ctx = self.new_context(vars, shared, locals)
+         return TemplateModule(
+-            self, ctx, [x async for x in self.root_render_func(ctx)]  # type: ignore
++            self, ctx, [x async for x in self.root_render_func(ctx, globals=vars)]  # type: ignore
+         )
+ 
+     @internalcode
+diff --git a/src/jinja2/runtime.py b/src/jinja2/runtime.py
+index 2346cf2..77d08e1 100644
+--- a/src/jinja2/runtime.py
++++ b/src/jinja2/runtime.py
+@@ -814,7 +814,7 @@ class Macro:
+         return self._invoke(arguments, autoescape)
+ 
+     async def _async_invoke(self, arguments: t.List[t.Any], autoescape: bool) -> str:
+-        rv = await self._func(*arguments)  # type: ignore
++        rv = await self._func(*arguments, globals=env.globals)  # type: ignore
+ 
+         if autoescape:
+             return Markup(rv)

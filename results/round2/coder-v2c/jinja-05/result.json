@@ -1,0 +1,41 @@
+{
+  "arm": "coder-v2c",
+  "case": "jinja-05",
+  "elapsed_seconds": 30.55658183299238,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 6
+      },
+      "output": "FFFFFF                                                                   [100%]\n=================================== FAILURES ===================================\n__________________ TestAsyncImports.test_import_with_globals ___________________\ntests/test_async.py:196: in test_import_with_globals\n    assert t.render() == \"[42|23]\"\nsrc/jinja2/environment.py:1294: in render\n    return loop.run_until_complete(self.render_async(*args, **kwargs))\n/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py:642: in run_until_complete\n    return future.result()\nsrc/jinja2/environment.py:1325: in render_async\n    return self.environment.handle_exception()\nsrc/jinja2/environment.py:925: in handle_exception\n    raise rewrite_traceback_stack(source=source)\nsrc/jinja2/environment.py:1323: in <listcomp>\n    return concat([n async for n in self.root_render_func(ctx)])  # type: ignore\n<template>:1: in top-level template code\n    ???\nsrc/jinja2/async_utils.py:49: in auto_await\n    return await t.cast(\"t.Awaitable[V]\", value)\nsrc/jinja2/runtime.py:817: in _async_invoke\n    rv = await self._func(*arguments)  # type: ignore\n<template>:1: in template\n    ???\nE   NameError: name 'l_1_foo' is not defined\n______________ TestAsyncImports.test_import_with_globals_override ______________\ntests/test_async.py:206: in test_import_with_globals_override\n    assert t.render() == \"[42|23]\"\nsrc/jinja2/environment.py:1294: in render\n    return loop.run_until_complete(self.render_async(*args, **kwargs))\n/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py:642: in run_until_complete\n    return future.result()\nsrc/jinja2/environment.py:1325: in render_async\n    return self.environment.handle_exception()\nsrc/jinja2/environment.py:925: in handle_exception\n    raise rewrite_traceback_stack(source=source)\nsrc/jinja2/environment.py:1323: in <listcomp>\n    return concat([n async for n in self.root_render_func(ctx)])  # type: ignore\n<template>:1: in top-level template code\n    ???\nsrc/jinja2/async_utils.py:49: in auto_await\n    return await t.cast(\"t.Awaitable[V]\", value)\nsrc/jinja2/runtime.py:817: in _async_invoke\n    rv = await self._func(*arguments)  # type: ignore\n<template>:1: in template\n    ???\nE   NameError: name 'l_1_foo' is not defined\n________________ TestAsyncImports.test_from_import_with_globals ________________\ntests/test_async.py:213: in test_from_import_with_globals\n    assert t.render() == \"[42|23]\"\nsrc/jinja2/environment.py:1294: in render\n    return loop.run_until_complete(self.render_async(*args, **kwargs))\n/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py:642: in run_until_complete\n    return future.result()\nsrc/jinja2/environment.py:1325: in render_async\n    return self.environment.handle_exception()\nsrc/jinja2/environment.py:925: in handle_exception\n    raise rewrite_traceback_stack(source=source)\nsrc/jinja2/environment.py:1323: in <listcomp>\n    return concat([n async for n in self.root_render_func(ctx)])  # type: ignore\n<template>:1: in top-level template code\n    ???\nsrc/jinja2/async_utils.py:49: in auto_await\n    return await t.cast(\"t.Awaitable[V]\", value)\nsrc/jinja2/runtime.py:817: in _async_invoke\n    rv = await self._func(*arguments)  # type: ignore\n<template>:1: in template\n    ???\nE   NameError: name 'l_1_foo' is not defined\n_____________________ TestImports.test_import_with_globals _____________________\ntests/test_imports.py:105: in test_import_with_globals\n    assert t.render() == \"[42|23]\"\nsrc/jinja2/environment.py:1304: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:925: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<template>:1: in top-level template code\n    ???\nsrc/jinja2/runtime.py:828: in _invoke\n    rv = self._func(*arguments)\n<template>:1: in template\n    ???\nE   NameError: name 'l_1_foo' is not defined\n________________ TestImports.test_import_with_globals_override _________________\ntests/test_imports.py:115: in test_import_with_globals_override\n    assert t.render() == \"[42|23]\"\nsrc/jinja2/environment.py:1304: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:925: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<template>:1: in top-level template code\n    ???\nsrc/jinja2/runtime.py:828: in _invoke\n    rv = self._func(*arguments)\n<template>:1: in template\n    ???\nE   NameError: name 'l_1_foo' is not defined\n__________________ TestImports.test_from_import_with_globals ___________________\ntests/test_imports.py:122: in test_from_import_with_globals\n    assert t.render() == \"[42|23]\"\nsrc/jinja2/environment.py:1304: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:925: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<template>:1: in top-level template code\n    ???\nsrc/jinja2/runtime.py:828: in _invoke\n    rv = self._func(*arguments)\n<template>:1: in template\n    ???\nE   NameError: name 'l_1_foo' is not defined\n=========================== short test summary info ============================\nFAILED tests/test_async.py::TestAsyncImports::test_import_with_globals - Name...\nFAILED tests/test_async.py::TestAsyncImports::test_import_with_globals_override\nFAILED tests/test_async.py::TestAsyncImports::test_from_import_with_globals\nFAILED tests/test_imports.py::TestImports::test_import_with_globals - NameErr...\nFAILED tests/test_imports.py::TestImports::test_import_with_globals_override\nFAILED tests/test_imports.py::TestImports::test_from_import_with_globals - Na...\n6 failed in 0.23s\n",
+      "seconds": 0.5462
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 12
+      },
+      "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+      "seconds": 0.445
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T05:51:35.023410+00:00",
+  "submission_sha256": "63180ca24df3a4f6e78428c5222d11ea6b10e0ac864091cad14e9c2c36f27e8e",
+  "summary": {
+    "changed_paths": [
+      "src/jinja2/compiler.py"
+    ],
+    "gate_checks": 4,
+    "input_tokens": 17928,
+    "output_tokens": 320,
+    "reflection_count": 1,
+    "seconds": 29.4354,
+    "status": "submitted",
+    "tokens": 18248,
+    "turns": 7
+  },
+  "trajectory_sha256": "c751e8f2203267b53fa9b6624c14d0d6504379966f52dd91a9a1a9175a9f2169"
+}

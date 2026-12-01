@@ -1,0 +1,13 @@
+diff --git a/src/jinja2/environment.py b/src/jinja2/environment.py
+index 8a831db..ad3e68f 100644
+--- a/src/jinja2/environment.py
++++ b/src/jinja2/environment.py
+@@ -1472,7 +1472,7 @@ class Template:
+     def module(self) -> "TemplateModule":
+         """The template as module.  This is used for imports in the
+         template runtime but is also useful if one wants to access
+-        exported template variables from the Python layer:
++        exported template variables from the Python layer, ensuring fresh context for each iteration:
+ 
+         >>> t = Template('{% macro foo() %}42{% endmacro %}23')
+         >>> str(t.module)

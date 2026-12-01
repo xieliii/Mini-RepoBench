@@ -1,0 +1,17 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index f205c79..65e4a85 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -100,11 +100,11 @@ def augment_usage_errors(
+     """Context manager that attaches extra information to exceptions."""
+     try:
+         yield
+-    except BadParameter as e:
+         if e.ctx is None:
+             e.ctx = ctx
+         if param is not None and e.param is None:
+             e.param = param
++        e.message = f'Invalid path: {param.name} - {e.message}'
+         raise
+     except UsageError as e:
+         if e.ctx is None:

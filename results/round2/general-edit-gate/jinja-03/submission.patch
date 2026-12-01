@@ -1,0 +1,13 @@
+diff --git a/src/jinja2/filters.py b/src/jinja2/filters.py
+index 9ebd991..bb13168 100644
+--- a/src/jinja2/filters.py
++++ b/src/jinja2/filters.py
+@@ -563,7 +563,7 @@ def sync_do_join(
+     return soft_str(d).join(map(soft_str, value))
+ 
+ 
+-@async_variant(sync_do_join)  # type: ignore
++@async_variant(sync_do_join)
+ async def do_join(
+     eval_ctx: "EvalContext",
+     value: t.Union[t.AsyncIterable, t.Iterable],

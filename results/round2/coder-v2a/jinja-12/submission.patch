@@ -1,0 +1,18 @@
+diff --git a/src/jinja2/compiler.py b/src/jinja2/compiler.py
+index dfea00a..94fa53e 100644
+--- a/src/jinja2/compiler.py
++++ b/src/jinja2/compiler.py
+@@ -602,11 +602,10 @@ class CodeGenerator(NodeVisitor):
+             if undefs:
+                 self.writeline(f"{' = '.join(undefs)} = missing")
+ 
+-    def choose_async(self, async_value: str = "async ", sync_value: str = "") -> str:
++    def choose_async(self, async_value: str = "", sync_value: str = "") -> str:
+         return async_value if self.environment.is_async else sync_value
+-
+     def func(self, name: str) -> str:
+-        return f"{self.choose_async()}def {name}"
++        return f"{self.choose_async('async ', '')}def {name}() -> None:"
+ 
+     def macro_body(
+         self, node: t.Union[nodes.Macro, nodes.CallBlock], frame: Frame

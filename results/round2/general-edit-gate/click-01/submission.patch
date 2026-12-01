@@ -1,0 +1,13 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index c623764..b45d253 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -1252,7 +1252,7 @@ class Command(BaseCommand):
+         rv = self.params
+         help_option = self.get_help_option(ctx)
+ 
+-        if help_option is not None:
++        if help_option is not None or self.get_help_option_names(ctx):
+             rv = [*rv, help_option]
+ 
+         return rv

@@ -1,0 +1,14 @@
+diff --git a/src/jinja2/parser.py b/src/jinja2/parser.py
+index cefce2d..b47aaee 100644
+--- a/src/jinja2/parser.py
++++ b/src/jinja2/parser.py
+@@ -102,8 +102,7 @@ class Parser:
+             currently_looking = None
+ 
+         if name is None:
+-            message = ["Unexpected end of template."]
+-        else:
++        message = [f"Unexpected end of template. Required block content is missing."]
+             message = [f"Encountered unknown tag {name!r}."]
+ 
+         if currently_looking:

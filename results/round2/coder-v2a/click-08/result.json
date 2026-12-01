@@ -1,0 +1,41 @@
+{
+  "arm": "coder-v2a",
+  "case": "click-08",
+  "elapsed_seconds": 72.53953449998517,
+  "group": "A",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_paramtype_no_name ____________________________\ntests/test_info_dict.py:275: in test_paramtype_no_name\n    assert TestType().to_info_dict()[\"name\"] == \"TestType\"\nE   AssertionError: assert None == 'TestType'\n=========================== short test summary info ============================\nFAILED tests/test_info_dict.py::test_paramtype_no_name - AssertionError: asse...\n1 failed in 0.01s\n",
+      "seconds": 0.3542
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 15
+      },
+      "output": "...............                                                          [100%]\n15 passed in 0.05s\n",
+      "seconds": 0.3531
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T02:43:41.618037+00:00",
+  "submission_sha256": "473b20c6854722faae5cd2e7d81e3b0c7ce7812f06f02a4fedda75d0ab845cd7",
+  "summary": {
+    "changed_paths": [
+      "src/click/types.py"
+    ],
+    "gate_checks": 0,
+    "input_tokens": 46973,
+    "output_tokens": 731,
+    "reflection_count": 0,
+    "seconds": 71.6696,
+    "status": "step_limit",
+    "tokens": 47704,
+    "turns": 24
+  },
+  "trajectory_sha256": "9a95ec226780dfb84c0d2a89bb3ac4141a3e931e40ae229b5f4749e57ade3fbf"
+}

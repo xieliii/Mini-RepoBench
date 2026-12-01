@@ -1,0 +1,41 @@
+{
+  "arm": "general-edit-gate",
+  "case": "jinja-08",
+  "elapsed_seconds": 31.255171667027753,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________________ TestBug.test_nested_loop_scoping _______________________\ntests/test_regression.py:750: in test_nested_loop_scoping\n    tmpl = env.from_string(\nsrc/jinja2/environment.py:1092: in from_string\n    return cls.from_code(self, self.compile(source), gs, None)\nsrc/jinja2/environment.py:750: in compile\n    source = self._generate(source, name, filename, defer_init=defer_init)\nsrc/jinja2/environment.py:678: in _generate\n    return generate(  # type: ignore\nsrc/jinja2/compiler.py:117: in generate\n    generator.visit(node)\nsrc/jinja2/visitor.py:40: in visit\n    return f(node, *args, **kwargs)\nsrc/jinja2/compiler.py:888: in visit_Template\n    self.blockvisit(node.body, frame)\nsrc/jinja2/compiler.py:449: in blockvisit\n    self.visit(node, frame)\nsrc/jinja2/visitor.py:40: in visit\n    return f(node, *args, **kwargs)\nsrc/jinja2/compiler.py:1582: in visit_AssignBlock\n    self.pop_assign_tracking(frame)\nsrc/jinja2/compiler.py:813: in pop_assign_tracking\n    ref = frame.symbols.ref(name)\nsrc/jinja2/idtracking.py:80: in ref\n    raise AssertionError(\nE   AssertionError: Tried to resolve a name to a reference that was unknown to the frame ('x')\n=========================== short test summary info ============================\nFAILED tests/test_regression.py::TestBug::test_nested_loop_scoping - Assertio...\n1 failed in 0.09s\n",
+      "seconds": 0.4058
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 12
+      },
+      "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+      "seconds": 0.4083
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T02:13:09.647712+00:00",
+  "submission_sha256": "3a0129151508f2d246cbb7b669d8203d4ae65415d85cd51d1ce314d1410013a7",
+  "summary": {
+    "changed_paths": [
+      "src/jinja2/environment.py"
+    ],
+    "gate_checks": 3,
+    "input_tokens": 49824,
+    "output_tokens": 333,
+    "reflection_count": 1,
+    "seconds": 30.2954,
+    "status": "step_limit",
+    "tokens": 50157,
+    "turns": 24
+  },
+  "trajectory_sha256": "e4413049cfa2d67f5ae44fc6bf02b5fcf00e66a0f76027d013baac8ebf248805"
+}

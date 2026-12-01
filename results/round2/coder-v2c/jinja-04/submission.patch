@@ -1,0 +1,13 @@
+diff --git a/src/jinja2/nodes.py b/src/jinja2/nodes.py
+index 226e729..a1fc7ee 100644
+--- a/src/jinja2/nodes.py
++++ b/src/jinja2/nodes.py
+@@ -130,7 +130,7 @@ class Node(metaclass=NodeType):
+         if fields:
+             if len(fields) != len(self.fields):
+                 if not self.fields:
+-                    raise TypeError(f"{type(self).__name__!r} takes 0 arguments")
++                    raise TypeError(f"{type(self).__name__!r} takes {len(self.fields)} argument{'s' if len(self.fields) != 1 else ''}")
+                 raise TypeError(
+                     f"{type(self).__name__!r} takes 0 or {len(self.fields)}"
+                     f" argument{'s' if len(self.fields) != 1 else ''}"

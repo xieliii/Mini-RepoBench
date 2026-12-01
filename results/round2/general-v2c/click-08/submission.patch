@@ -1,0 +1,13 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index 263a5ff..5276da8 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -2018,7 +2018,7 @@ class Parameter:
+         raise a warning to give you a chance to migrate the code easier.
+     """
+ 
+-    param_type_name = "parameter"
++    param_type_name: t.Optional[str] = None
+ 
+     def __init__(
+         self,

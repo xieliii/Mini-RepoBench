@@ -1,0 +1,41 @@
+{
+  "arm": "general-v2c",
+  "case": "jinja-01",
+  "elapsed_seconds": 6.335934791015461,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________ TestInheritance.test_invalid_required _____________________\ntests/test_inheritance.py:303: in test_invalid_required\n    assert t.render(t=\"blank\") == \"CHILD\"\nsrc/jinja2/environment.py:1301: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:936: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<template>:1: in top-level template code\n    ???\nsrc/jinja2/environment.py:936: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<unknown>:1: in template\n    ???\nE   jinja2.exceptions.TemplateSyntaxError: Required blocks can only contain comments or whitespace\n=========================== short test summary info ============================\nFAILED tests/test_inheritance.py::TestInheritance::test_invalid_required - ji...\n1 failed in 0.03s\n",
+      "seconds": 0.3547
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 12
+      },
+      "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+      "seconds": 0.4099
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T02:26:04.439237+00:00",
+  "submission_sha256": "0c043bb7a691d6778e8de6b7751a4058513a7e7d7a00666d7b05decac926e890",
+  "summary": {
+    "changed_paths": [
+      "src/jinja2/parser.py"
+    ],
+    "gate_checks": 2,
+    "input_tokens": 5127,
+    "output_tokens": 142,
+    "reflection_count": 0,
+    "seconds": 5.4302,
+    "status": "submitted",
+    "tokens": 5269,
+    "turns": 5
+  },
+  "trajectory_sha256": "5a0fe9e7a9cbff479e98209973b6caef9bde36dfb58a9e6f3ad1d5ea382db8c2"
+}

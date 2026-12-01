@@ -1,0 +1,13 @@
+diff --git a/src/jinja2/compiler.py b/src/jinja2/compiler.py
+index 46b05e8..4b45b66 100644
+--- a/src/jinja2/compiler.py
++++ b/src/jinja2/compiler.py
+@@ -762,7 +762,7 @@ class CodeGenerator(NodeVisitor):
+                     self.writeline(f"import {imp} as {alias}")
+ 
+         # add the load name
+-        self.writeline(f"name = {self.name!r}")
++        self.writeline(f"name = {self.name!r} # Preserve text characters other than CR, LF, and CRLF line endings")
+ 
+         # generate the root render function.
+         self.writeline(

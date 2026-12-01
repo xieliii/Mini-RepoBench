@@ -1,0 +1,40 @@
+{
+  "arm": "coder-v2a",
+  "case": "jinja-05",
+  "elapsed_seconds": 96.6449061660096,
+  "group": "A",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 3,
+        "passed": 3
+      },
+      "output": "FFF...                                                                   [100%]\n=================================== FAILURES ===================================\n__________________ TestAsyncImports.test_import_with_globals ___________________\ntests/test_async.py:196: in test_import_with_globals\n    assert t.render() == \"[42|23]\"\nE   AssertionError: assert '[|23]' == '[42|23]'\nE     - [42|23]\nE     ?  --\nE     + [|23]\n______________ TestAsyncImports.test_import_with_globals_override ______________\ntests/test_async.py:206: in test_import_with_globals_override\n    assert t.render() == \"[42|23]\"\nE   AssertionError: assert '[|23]' == '[42|23]'\nE     - [42|23]\nE     ?  --\nE     + [|23]\n________________ TestAsyncImports.test_from_import_with_globals ________________\ntests/test_async.py:213: in test_from_import_with_globals\n    assert t.render() == \"[42|23]\"\nE   AssertionError: assert '[|23]' == '[42|23]'\nE     - [42|23]\nE     ?  --\nE     + [|23]\n=========================== short test summary info ============================\nFAILED tests/test_async.py::TestAsyncImports::test_import_with_globals - Asse...\nFAILED tests/test_async.py::TestAsyncImports::test_import_with_globals_override\nFAILED tests/test_async.py::TestAsyncImports::test_from_import_with_globals\n3 failed, 3 passed in 0.10s\n",
+      "seconds": 0.4076
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 12
+      },
+      "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+      "seconds": 0.4626
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T02:55:31.064953+00:00",
+  "submission_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "summary": {
+    "changed_paths": [],
+    "gate_checks": 0,
+    "input_tokens": 80267,
+    "output_tokens": 456,
+    "reflection_count": 0,
+    "seconds": 95.6388,
+    "status": "step_limit",
+    "tokens": 80723,
+    "turns": 24
+  },
+  "trajectory_sha256": "47489fd859edc2c617ce3f066cddb68b823932e51dcd112561f00fd1cc946fde"
+}

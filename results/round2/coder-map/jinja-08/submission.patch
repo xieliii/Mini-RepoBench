@@ -1,0 +1,18 @@
+diff --git a/src/jinja2/runtime.py b/src/jinja2/runtime.py
+index 87bb132..ccc64e0 100644
+--- a/src/jinja2/runtime.py
++++ b/src/jinja2/runtime.py
+@@ -449,7 +449,12 @@ class LoopContext:
+     _before: t.Any = missing
+     _last_changed_value: t.Any = missing
+ 
+-    def __init__(
++        self.index0 = -1
++        self._length = None
++        self._after = missing
++        self._current = missing
++        self._before = missing
++        self._last_changed_value = missing
+         self,
+         iterable: t.Iterable[V],
+         undefined: t.Type["Undefined"],

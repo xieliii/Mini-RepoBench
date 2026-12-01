@@ -1,0 +1,13 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index 77a536a..b20edf3 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -1558,7 +1558,7 @@ class MultiCommand(Command):
+                 return f
+ 
+             def function(__value, *args, **kwargs):  # type: ignore
+-                inner = old_callback(__value, *args, **kwargs)  # type: ignore
++                inner = old_callback(__value, *args, **kwargs)
+                 return f(inner, *args, **kwargs)
+ 
+             self._result_callback = rv = update_wrapper(t.cast(F, function), f)

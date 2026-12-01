@@ -1,0 +1,16 @@
+diff --git a/src/jinja2/environment.py b/src/jinja2/environment.py
+index ccc7837..8eb6952 100644
+--- a/src/jinja2/environment.py
++++ b/src/jinja2/environment.py
+@@ -1136,9 +1136,8 @@ class Template:
+         and it should have access to only the current template's globals.
+         """
+         if ctx is not None:
+-            globals = {
+-                key: ctx.parent[key] for key in ctx.globals_keys - self.globals.keys()
+-            }
++            globals = ctx.globals.copy()
++            globals.update(vars or {})
+             if globals:
+                 return self.make_module(globals)
+         if self._module is not None:

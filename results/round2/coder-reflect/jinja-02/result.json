@@ -1,0 +1,37 @@
+{
+  "arm": "coder-reflect",
+  "case": "jinja-02",
+  "elapsed_seconds": 126.41307116602547,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 4,
+      "counts": {},
+      "output": "/Users/shirley/Documents/ChatGPT/开源/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: SyntaxError: unmatched ')' (parser.py, line 117) (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:5: in <module>\n    from jinja2 import loaders\nsrc/jinja2/__init__.py:8: in <module>\n    from .environment import Environment as Environment\nsrc/jinja2/environment.py:44: in <module>\n    from .parser import Parser\nE     File \"src/jinja2/parser.py\", line 117\nE       )\nE       ^\nE   SyntaxError: unmatched ')'\n",
+      "seconds": 0.3284
+    },
+    "public": {
+      "code": 4,
+      "counts": {},
+      "output": "/Users/shirley/Documents/ChatGPT/开源/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: SyntaxError: unmatched ')' (parser.py, line 117) (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:5: in <module>\n    from jinja2 import loaders\nsrc/jinja2/__init__.py:8: in <module>\n    from .environment import Environment as Environment\nsrc/jinja2/environment.py:44: in <module>\n    from .parser import Parser\nE     File \"src/jinja2/parser.py\", line 117\nE       )\nE       ^\nE   SyntaxError: unmatched ')'\n",
+      "seconds": 0.3193
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T05:10:41.818310+00:00",
+  "submission_sha256": "63e4272cc04319d645250cc7ad921ff5a23c1d45932e16cfc5251353b268a5fd",
+  "summary": {
+    "changed_paths": [
+      "src/jinja2/parser.py"
+    ],
+    "gate_checks": 0,
+    "input_tokens": 94578,
+    "output_tokens": 823,
+    "reflection_count": 1,
+    "seconds": 125.6315,
+    "status": "token_limit",
+    "tokens": 95401,
+    "turns": 21
+  },
+  "trajectory_sha256": "dacabedc05729c8f5133b27e986bf72e39a2810909a600d83587c6e802cfd403"
+}

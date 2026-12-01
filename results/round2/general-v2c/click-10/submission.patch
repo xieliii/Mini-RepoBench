@@ -1,0 +1,29 @@
+diff --git a/src/click/parser.py b/src/click/parser.py
+index 2d5a2ed..4e09274 100644
+--- a/src/click/parser.py
++++ b/src/click/parser.py
+@@ -458,8 +458,22 @@ class OptionParser:
+         if self.ignore_unknown_options and unknown_options:
+             state.largs.append(f"{prefix}{''.join(unknown_options)}")
+ 
+-    def _get_value_from_state(
+-        self, option_name: str, option: Option, state: ParsingState
++        if option.obj._flag_needs_value and not state._value_stack:
++            raise NoSuchOption(f'Option {option_name!r} does not take a value.')
++            raise NoSuchOption(f'Option {option_name!r} does not take a value.')
++            raise NoSuchOption(f'Option {option_name!r} does not take a value.')
++            raise NoSuchOption(f'Option {option_name!r} does not take a value.')
++            raise NoSuchOption(f'Option {option_name!r} does not take a value.')
++            raise NoSuchOption(f'Option {option_name!r} does not take a value.')
++            raise NoSuchOption(f'Option {option_name!r} does not take a value.')
++            raise NoSuchOption(f'Option {option_name!r} does not take a value.')
++            raise NoSuchOption(f'Option {option_name!r} does not take a value.')
++            raise NoSuchOption(f'Option {option_name!r} does not take a value.')
++            raise NoSuchOption(f'Option {option_name!r} does not take a value.')
++            raise NoSuchOption(f'Option {option_name!r} does not take a value.')
++            raise NoSuchOption(f'Option {option_name!r} does not take a value.')
++        if option.obj._flag_needs_value and not state._value_stack:
++            raise NoSuchOption(f'Option {option_name!r} does not take a value.')
+     ) -> t.Any:
+         nargs = option.nargs
+ 

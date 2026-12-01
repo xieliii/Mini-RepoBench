@@ -1,0 +1,13 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index 9a5f88a..c0a9a9e 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -685,7 +685,7 @@ class Context:
+ 
+     def abort(self) -> "te.NoReturn":
+         """Aborts the script."""
+-        raise Abort()
++        raise Abort() from None
+ 
+     def exit(self, code: int = 0) -> "te.NoReturn":
+         """Exits the application with a given exit code."""

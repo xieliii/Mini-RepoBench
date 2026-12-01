@@ -1,0 +1,42 @@
+{
+  "arm": "coder-map",
+  "case": "click-10",
+  "elapsed_seconds": 116.92357920802897,
+  "group": "B",
+  "judge": {
+    "hidden": {
+      "code": 4,
+      "counts": {
+        "error": 1
+      },
+      "output": "ERROR: not found: tests/test_options.py::test_missing_required_flag\n(no name 'tests/test_options.py::test_missing_required_flag' in any of [<Module tests/test_options.py>])\n\n\n==================================== ERRORS ====================================\n____________________ ERROR collecting tests/test_options.py ____________________\ntests/test_options.py:900: in <module>\n    pytest.param(Option([\"-a/-A\"]), True, id=\"secondary option [implicit flag]\"),\nsrc/click/core.py:2551: in __init__\n    raise TypeError(\"Secondary flag is not valid for non-boolean flag.\")\nE   TypeError: Secondary flag is not valid for non-boolean flag.\n=========================== short test summary info ============================\nERROR tests/test_options.py - TypeError: Secondary flag is not valid for non-...\n1 error in 0.07s\n",
+      "seconds": 0.4332
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 15
+      },
+      "output": "...............                                                          [100%]\n15 passed in 0.05s\n",
+      "seconds": 0.4097
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T03:25:36.394177+00:00",
+  "submission_sha256": "cb4446077bb6505d251aeb34ce065a8d89394fd9c72502dde75d602b00bc313f",
+  "summary": {
+    "changed_paths": [
+      "src/click/core.py",
+      "src/click/parser.py"
+    ],
+    "gate_checks": 0,
+    "input_tokens": 85499,
+    "output_tokens": 648,
+    "reflection_count": 0,
+    "seconds": 115.8828,
+    "status": "submitted",
+    "tokens": 86147,
+    "turns": 24
+  },
+  "trajectory_sha256": "85772eb8e67ad56b84810dc736bbf6c1f41f9e32d02bbb92698947f6206f6838"
+}

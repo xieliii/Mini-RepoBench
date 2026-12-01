@@ -1,0 +1,41 @@
+{
+  "arm": "coder-reflect",
+  "case": "click-12",
+  "elapsed_seconds": 124.3047709169914,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n___________________ test_other_command_invoke_with_defaults ____________________\ntests/test_commands.py:259: in test_other_command_invoke_with_defaults\n    assert result.return_value == (\"other-cmd\", 42, 15, ())\nE   assert None == ('other-cmd', 42, 15, ())\nE    +  where None = <Result TypeError(\"get_default() got an unexpected keyword argument 'default_type'\")>.return_value\n=========================== short test summary info ============================\nFAILED tests/test_commands.py::test_other_command_invoke_with_defaults - asse...\n1 failed in 0.02s\n",
+      "seconds": 0.3307
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 13
+      },
+      "output": ".............                                                            [100%]\n13 passed in 0.05s\n",
+      "seconds": 0.363
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T05:05:02.555365+00:00",
+  "submission_sha256": "516f4e0cb7e1b6f86fd967e54236a20cebf91da197c79b825be110a3fa81b3d1",
+  "summary": {
+    "changed_paths": [
+      "src/click/core.py"
+    ],
+    "gate_checks": 0,
+    "input_tokens": 94667,
+    "output_tokens": 772,
+    "reflection_count": 0,
+    "seconds": 123.4495,
+    "status": "token_limit",
+    "tokens": 95439,
+    "turns": 19
+  },
+  "trajectory_sha256": "59102422820644509d39cd639ab4562cdf263e234492c88e00bc0d7b5151c0b4"
+}

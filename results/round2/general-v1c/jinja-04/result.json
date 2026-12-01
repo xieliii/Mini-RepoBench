@@ -1,0 +1,37 @@
+{
+  "arm": "general-v1c",
+  "case": "jinja-04",
+  "elapsed_seconds": 46.15485654200893,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 4,
+      "counts": {},
+      "output": "/Users/shirley/Documents/ChatGPT/开源/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: NameError: name '_fix_storage' is not defined (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:5: in <module>\n    from jinja2 import loaders\nsrc/jinja2/__init__.py:8: in <module>\n    from .environment import Environment as Environment\nsrc/jinja2/environment.py:17: in <module>\n    from . import nodes\nsrc/jinja2/nodes.py:103: in <module>\n    class Node(metaclass=NodeType):\nsrc/jinja2/nodes.py:66: in __new__\n    return type.__new__(mcs, name, bases, _fix_storage(d))\nE   NameError: name '_fix_storage' is not defined\n",
+      "seconds": 0.3447
+    },
+    "public": {
+      "code": 4,
+      "counts": {},
+      "output": "/Users/shirley/Documents/ChatGPT/开源/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: NameError: name '_fix_storage' is not defined (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:5: in <module>\n    from jinja2 import loaders\nsrc/jinja2/__init__.py:8: in <module>\n    from .environment import Environment as Environment\nsrc/jinja2/environment.py:17: in <module>\n    from . import nodes\nsrc/jinja2/nodes.py:103: in <module>\n    class Node(metaclass=NodeType):\nsrc/jinja2/nodes.py:66: in __new__\n    return type.__new__(mcs, name, bases, _fix_storage(d))\nE   NameError: name '_fix_storage' is not defined\n",
+      "seconds": 0.3531
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T01:56:24.999517+00:00",
+  "submission_sha256": "6ade53d3d0e1ea6ade3921c5fe07f946535241d280a0d1a6ec17c68e01b6e905",
+  "summary": {
+    "changed_paths": [
+      "src/jinja2/nodes.py"
+    ],
+    "gate_checks": 1,
+    "input_tokens": 52704,
+    "output_tokens": 1111,
+    "reflection_count": 18,
+    "seconds": 45.3095,
+    "status": "step_limit",
+    "tokens": 53815,
+    "turns": 24
+  },
+  "trajectory_sha256": "59df1992f878da0d8a047658aa63e04139035b6617cced79411916e7b45779fc"
+}

@@ -1,0 +1,13 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index f205c79..0d4f56b 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -2723,7 +2723,7 @@ class Option(Parameter):
+ 
+     def get_help_record(self, ctx: Context) -> t.Optional[t.Tuple[str, str]]:
+         if self.hidden:
+-            return None
++            return ''
+ 
+         any_prefix_is_slash = False
+ 

@@ -1,0 +1,13 @@
+diff --git a/src/jinja2/environment.py b/src/jinja2/environment.py
+index 8a831db..427b9a0 100644
+--- a/src/jinja2/environment.py
++++ b/src/jinja2/environment.py
+@@ -862,7 +862,7 @@ class Environment:
+             for name in self.list_templates(extensions, filter_func):
+                 source, filename, _ = self.loader.get_source(self, name)
+                 try:
+-                    code = self.compile(source, name, filename, True, True)
++                    code = self.compile(source, name, filename, True, True, deterministic=True)
+                 except TemplateSyntaxError as e:
+                     if not ignore_errors:
+                         raise

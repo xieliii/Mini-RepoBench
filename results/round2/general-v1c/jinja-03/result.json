@@ -1,0 +1,37 @@
+{
+  "arm": "general-v1c",
+  "case": "jinja-03",
+  "elapsed_seconds": 49.81749358295929,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 4,
+      "counts": {},
+      "output": "/Users/shirley/Documents/ChatGPT/开源/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: NameError: name 'sync_variant' is not defined (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:5: in <module>\n    from jinja2 import loaders\nsrc/jinja2/__init__.py:8: in <module>\n    from .environment import Environment as Environment\nsrc/jinja2/environment.py:19: in <module>\n    from .defaults import BLOCK_END_STRING\nsrc/jinja2/defaults.py:3: in <module>\n    from .filters import FILTERS as DEFAULT_FILTERS  # noqa: F401\nsrc/jinja2/filters.py:592: in <module>\n    @sync_variant(sync_do_first)  # type: ignore\nE   NameError: name 'sync_variant' is not defined\n",
+      "seconds": 0.3508
+    },
+    "public": {
+      "code": 4,
+      "counts": {},
+      "output": "/Users/shirley/Documents/ChatGPT/开源/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: NameError: name 'sync_variant' is not defined (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:5: in <module>\n    from jinja2 import loaders\nsrc/jinja2/__init__.py:8: in <module>\n    from .environment import Environment as Environment\nsrc/jinja2/environment.py:19: in <module>\n    from .defaults import BLOCK_END_STRING\nsrc/jinja2/defaults.py:3: in <module>\n    from .filters import FILTERS as DEFAULT_FILTERS  # noqa: F401\nsrc/jinja2/filters.py:592: in <module>\n    @sync_variant(sync_do_first)  # type: ignore\nE   NameError: name 'sync_variant' is not defined\n",
+      "seconds": 0.3452
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T01:55:35.181096+00:00",
+  "submission_sha256": "7515b2031c3126f09531a8e663ea3ce896d66a4baba76f62f90f5b2d4ac77a68",
+  "summary": {
+    "changed_paths": [
+      "src/jinja2/filters.py"
+    ],
+    "gate_checks": 0,
+    "input_tokens": 52437,
+    "output_tokens": 1273,
+    "reflection_count": 2,
+    "seconds": 48.9856,
+    "status": "step_limit",
+    "tokens": 53710,
+    "turns": 24
+  },
+  "trajectory_sha256": "fde3de2269f7bf493f6e8b313216550f6d77d8435353e2592c4b31e12b9056a3"
+}

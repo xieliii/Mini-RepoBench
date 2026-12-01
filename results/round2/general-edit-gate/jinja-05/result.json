@@ -1,0 +1,42 @@
+{
+  "arm": "general-edit-gate",
+  "case": "jinja-05",
+  "elapsed_seconds": 11.862531916995067,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 3,
+        "passed": 3
+      },
+      "output": "FFF...                                                                   [100%]\n=================================== FAILURES ===================================\n__________________ TestAsyncImports.test_import_with_globals ___________________\ntests/test_async.py:196: in test_import_with_globals\n    assert t.render() == \"[42|23]\"\nE   AssertionError: assert '[|23]' == '[42|23]'\nE     - [42|23]\nE     ?  --\nE     + [|23]\n______________ TestAsyncImports.test_import_with_globals_override ______________\ntests/test_async.py:206: in test_import_with_globals_override\n    assert t.render() == \"[42|23]\"\nE   AssertionError: assert '[|23]' == '[42|23]'\nE     - [42|23]\nE     ?  --\nE     + [|23]\n________________ TestAsyncImports.test_from_import_with_globals ________________\ntests/test_async.py:213: in test_from_import_with_globals\n    assert t.render() == \"[42|23]\"\nE   AssertionError: assert '[|23]' == '[42|23]'\nE     - [42|23]\nE     ?  --\nE     + [|23]\n=========================== short test summary info ============================\nFAILED tests/test_async.py::TestAsyncImports::test_import_with_globals - Asse...\nFAILED tests/test_async.py::TestAsyncImports::test_import_with_globals_override\nFAILED tests/test_async.py::TestAsyncImports::test_from_import_with_globals\n3 failed, 3 passed in 0.10s\n",
+      "seconds": 0.5058
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 12
+      },
+      "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+      "seconds": 0.4614
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T02:12:26.456425+00:00",
+  "submission_sha256": "36cb99a0a8045d0927adaac94426904f7c1a8fed47c227621f7e4c0d731b04a9",
+  "summary": {
+    "changed_paths": [
+      "src/jinja2/environment.py"
+    ],
+    "gate_checks": 2,
+    "input_tokens": 10398,
+    "output_tokens": 242,
+    "reflection_count": 0,
+    "seconds": 10.7298,
+    "status": "submitted",
+    "tokens": 10640,
+    "turns": 7
+  },
+  "trajectory_sha256": "3670047365d387394909e4d8ed760d49f54de3d6a353b508658b29a9bef81d4a"
+}

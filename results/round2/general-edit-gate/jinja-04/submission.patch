@@ -1,0 +1,13 @@
+diff --git a/src/jinja2/nodes.py b/src/jinja2/nodes.py
+index 226e729..cc60746 100644
+--- a/src/jinja2/nodes.py
++++ b/src/jinja2/nodes.py
+@@ -63,7 +63,7 @@ class NodeType(type):
+             assert len(storage) == len(set(storage)), "layout conflict"
+             d[attr] = tuple(storage)
+         d.setdefault("abstract", False)
+-        return type.__new__(mcs, name, bases, d)
++        return type.__new__(mcs, name, bases, dict(d))
+ 
+ 
+ class EvalContext:

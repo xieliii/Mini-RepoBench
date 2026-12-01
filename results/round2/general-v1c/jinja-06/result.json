@@ -1,0 +1,42 @@
+{
+  "arm": "general-v1c",
+  "case": "jinja-06",
+  "elapsed_seconds": 14.769999458047096,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1,
+        "passed": 1
+      },
+      "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n_____________________ TestUndefined.test_default_undefined _____________________\ntests/test_api.py:319: in test_default_undefined\n    assert env.from_string(\"{{ 'foo' in missing }}\").render() == \"False\"\nsrc/jinja2/environment.py:1304: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:925: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<template>:1: in top-level template code\n    ???\nE   jinja2.exceptions.UndefinedError: 'missing' is undefined\n=========================== short test summary info ============================\nFAILED tests/test_api.py::TestUndefined::test_default_undefined - jinja2.exce...\n1 failed, 1 passed in 0.06s\n",
+      "seconds": 0.4047
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 12
+      },
+      "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+      "seconds": 0.4518
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T01:57:56.670244+00:00",
+  "submission_sha256": "98c36e1fc1e6b708961354fe26caa54d34d8413f39e283dd652ee1fc54562a4e",
+  "summary": {
+    "changed_paths": [
+      "src/jinja2/runtime.py"
+    ],
+    "gate_checks": 1,
+    "input_tokens": 19994,
+    "output_tokens": 170,
+    "reflection_count": 0,
+    "seconds": 13.7799,
+    "status": "submitted",
+    "tokens": 20164,
+    "turns": 12
+  },
+  "trajectory_sha256": "d269de6e947422e55525a181b18e79b730a4117e26858442a29b0067f518398a"
+}

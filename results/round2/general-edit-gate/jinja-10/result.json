@@ -1,0 +1,42 @@
+{
+  "arm": "general-edit-gate",
+  "case": "jinja-10",
+  "elapsed_seconds": 27.318553499993868,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 2
+      },
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_________________________ TestBug.test_cached_extends __________________________\ntests/test_regression.py:727: in test_cached_extends\n    assert tmpl.render() == \"bar\"\nsrc/jinja2/environment.py:1048: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:790: in handle_exception\n    raise rewrite_traceback_stack(source=source)\nE   AttributeError: 'Template' object has no attribute 'new_context'\n_________________________ TestBug.test_cached_includes _________________________\ntests/test_regression.py:743: in test_cached_includes\n    assert tmpl.render() == \"bar\"\nsrc/jinja2/environment.py:1048: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:790: in handle_exception\n    raise rewrite_traceback_stack(source=source)\nE   AttributeError: 'Template' object has no attribute 'new_context'\n=========================== short test summary info ============================\nFAILED tests/test_regression.py::TestBug::test_cached_extends - AttributeErro...\nFAILED tests/test_regression.py::TestBug::test_cached_includes - AttributeErr...\n2 failed in 0.05s\n",
+      "seconds": 0.3516
+    },
+    "public": {
+      "code": 1,
+      "counts": {
+        "failed": 10,
+        "passed": 2
+      },
+      "output": ".FFFFFFFF.FF                                                             [100%]\n=================================== FAILURES ===================================\n__________________________ TestFilter.test_capitalize __________________________\ntests/test_filters.py:36: in test_capitalize\n    assert tmpl.render() == \"Foo bar\"\nsrc/jinja2/environment.py:1048: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:790: in handle_exception\n    raise rewrite_traceback_stack(source=source)\nE   AttributeError: 'Template' object has no attribute 'new_context'\n___________________________ TestFilter.test_default ____________________________\ntests/test_filters.py:47: in test_default\n    assert tmpl.render(given=\"yes\") == \"no|False|no|yes\"\nsrc/jinja2/environment.py:1048: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:790: in handle_exception\n    raise rewrite_traceback_stack(source=source)\nE   AttributeError: 'Template' object has no attribute 'new_context'\n____________________________ TestFilter.test_batch _____________________________\ntests/test_filters.py:65: in test_batch\n    out = tmpl.render(foo=list(range(10)))\nsrc/jinja2/environment.py:1048: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:790: in handle_exception\n    raise rewrite_traceback_stack(source=source)\nE   AttributeError: 'Template' object has no attribute 'new_context'\n____________________________ TestFilter.test_format ____________________________\ntests/test_filters.py:154: in test_format\n    out = tmpl.render()\nsrc/jinja2/environment.py:1048: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:790: in handle_exception\n    raise rewrite_traceback_stack(source=source)\nE   AttributeError: 'Template' object has no attribute 'new_context'\n_____________________________ TestFilter.test_join _____________________________\ntests/test_filters.py:221: in test_join\n    out = tmpl.render()\nsrc/jinja2/environment.py:1048: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:790: in handle_exception\n    raise rewrite_traceback_stack(source=source)\nE   AttributeError: 'Template' object has no attribute 'new_context'\n____________________________ TestFilter.test_length ____________________________\ntests/test_filters.py:240: in test_length\n    out = tmpl.render()\nsrc/jinja2/environment.py:1048: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:790: in handle_exception\n    raise rewrite_traceback_stack(source=source)\nE   AttributeError: 'Template' object has no attribute 'new_context'\n_________________________ TestInheritance.test_layout __________________________\ntests/test_inheritance.py:80: in test_layout\n    assert tmpl.render() == (\nsrc/jinja2/environment.py:1048: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:790: in handle_exception\n    raise rewrite_traceback_stack(source=source)\nE   AttributeError: 'Template' object has no attribute 'new_context'\n__________________________ TestInheritance.test_super __________________________\ntests/test_inheritance.py:124: in test_super\n    assert tmpl.render() == \"--INTRO--|BEFORE|[(INNER)]|AFTER\"\nsrc/jinja2/environment.py:1048: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:790: in handle_exception\n    raise rewrite_traceback_stack(source=source)\nE   AttributeError: 'Template' object has no attribute 'new_context'\n___________________________ TestLexer.test_comments ____________________________\ntests/test_lexnparse.py:89: in test_comments\n    assert tmpl.render(seq=list(range(3))) == (\nsrc/jinja2/environment.py:1048: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:790: in handle_exception\n    raise rewrite_traceback_stack(source=source)\nE   AttributeError: 'Template' object has no attribute 'new_context'\n__________________________ TestParser.test_balancing ___________________________\ntests/test_lexnparse.py:221: in test_balancing\n    assert tmpl.render() == \"bar\"\nsrc/jinja2/environment.py:1048: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:790: in handle_exception\n    raise rewrite_traceback_stack(source=source)\nE   AttributeError: 'Template' object has no attribute 'new_context'\n=========================== short test summary info ============================\nFAILED tests/test_filters.py::TestFilter::test_capitalize - AttributeError: '...\nFAILED tests/test_filters.py::TestFilter::test_default - AttributeError: 'Tem...\nFAILED tests/test_filters.py::TestFilter::test_batch - AttributeError: 'Templ...\nFAILED tests/test_filters.py::TestFilter::test_format - AttributeError: 'Temp...\nFAILED tests/test_filters.py::TestFilter::test_join - AttributeError: 'Templa...\nFAILED tests/test_filters.py::TestFilter::test_length - AttributeError: 'Temp...\nFAILED tests/test_inheritance.py::TestInheritance::test_layout - AttributeErr...\nFAILED tests/test_inheritance.py::TestInheritance::test_super - AttributeErro...\nFAILED tests/test_lexnparse.py::TestLexer::test_comments - AttributeError: 'T...\nFAILED tests/test_lexnparse.py::TestParser::test_balancing - AttributeError: ...\n10 failed, 2 passed in 0.20s\n",
+      "seconds": 0.5133
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T02:14:17.602959+00:00",
+  "submission_sha256": "5e020497f87f520ed4c655539a958e7509652e62e4b7c194cae491c9e0baa4b0",
+  "summary": {
+    "changed_paths": [
+      "src/jinja2/environment.py"
+    ],
+    "gate_checks": 3,
+    "input_tokens": 33719,
+    "output_tokens": 503,
+    "reflection_count": 1,
+    "seconds": 26.311,
+    "status": "step_limit",
+    "tokens": 34222,
+    "turns": 24
+  },
+  "trajectory_sha256": "bb0907d89b16a9fd44447333b6b080dd711c17255f073957a54cfdd71af87950"
+}

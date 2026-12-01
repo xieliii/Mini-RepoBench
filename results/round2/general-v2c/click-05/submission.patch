@@ -1,0 +1,23 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index 9a5f88a..6d5af7f 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -1086,13 +1086,13 @@ class BaseCommand:
+                     # even always obvious that `rv` indicates success/failure
+                     # by its truthiness/falsiness
+                     ctx.exit()
+-            except (EOFError, KeyboardInterrupt):
++            except (EOFError, KeyboardInterrupt) as e:
+                 echo(file=sys.stderr)
+-                raise Abort() from None
++                raise Abort(e) from None
+             except ClickException as e:
+-                if not standalone_mode:
+-                    raise
+-                e.show()
++            except (EOFError, KeyboardInterrupt) as e:
++                echo(file=sys.stderr)
++                raise Abort(e) from None
+                 sys.exit(e.exit_code)
+             except OSError as e:
+                 if e.errno == errno.EPIPE:

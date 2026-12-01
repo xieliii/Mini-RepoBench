@@ -1,0 +1,41 @@
+{
+  "arm": "general-edit-gate",
+  "case": "jinja-02",
+  "elapsed_seconds": 15.66476887499448,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 2
+      },
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_______________ TestInternationalization.test_nested_trans_error _______________\ntests/test_ext.py:475: in test_nested_trans_error\n    i18n_env.from_string(s)\nsrc/jinja2/environment.py:1105: in from_string\n    return cls.from_code(self, self.compile(source), gs, None)\nsrc/jinja2/environment.py:760: in compile\n    source = self._parse(source, name, filename)\nsrc/jinja2/environment.py:617: in _parse\n    return Parser(self, source, name, filename).parse()\nsrc/jinja2/parser.py:1032: in parse\n    result = nodes.Template(self.subparse(), lineno=1)\nsrc/jinja2/parser.py:1015: in subparse\n    rv = self.parse_statement()\nsrc/jinja2/parser.py:182: in parse_statement\n    return ext(self)\nsrc/jinja2/ext.py:416: in parse\n    singular_names, singular = self._parse_block(parser, True)\nsrc/jinja2/ext.py:506: in _parse_block\n    parser.fail(\nsrc/jinja2/parser.py:86: in fail\n    raise exc(msg, lineno, self.name, self.filename, source=self.source)\nE   AttributeError: 'Parser' object has no attribute 'source'\n_______________ TestInternationalization.test_trans_block_error ________________\ntests/test_ext.py:481: in test_trans_block_error\n    i18n_env.from_string(s)\nsrc/jinja2/environment.py:1105: in from_string\n    return cls.from_code(self, self.compile(source), gs, None)\nsrc/jinja2/environment.py:760: in compile\n    source = self._parse(source, name, filename)\nsrc/jinja2/environment.py:617: in _parse\n    return Parser(self, source, name, filename).parse()\nsrc/jinja2/parser.py:1032: in parse\n    result = nodes.Template(self.subparse(), lineno=1)\nsrc/jinja2/parser.py:1015: in subparse\n    rv = self.parse_statement()\nsrc/jinja2/parser.py:182: in parse_statement\n    return ext(self)\nsrc/jinja2/ext.py:416: in parse\n    singular_names, singular = self._parse_block(parser, True)\nsrc/jinja2/ext.py:506: in _parse_block\n    parser.fail(\nsrc/jinja2/parser.py:86: in fail\n    raise exc(msg, lineno, self.name, self.filename, source=self.source)\nE   AttributeError: 'Parser' object has no attribute 'source'\n=========================== short test summary info ============================\nFAILED tests/test_ext.py::TestInternationalization::test_nested_trans_error\nFAILED tests/test_ext.py::TestInternationalization::test_trans_block_error - ...\n2 failed in 0.11s\n",
+      "seconds": 0.4652
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 12
+      },
+      "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+      "seconds": 0.4624
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T02:11:37.238831+00:00",
+  "submission_sha256": "7f9336df652ea86d7058a073a85c72197ef67201cff178b08ef2a1fcd052550e",
+  "summary": {
+    "changed_paths": [
+      "src/jinja2/parser.py"
+    ],
+    "gate_checks": 2,
+    "input_tokens": 18477,
+    "output_tokens": 275,
+    "reflection_count": 2,
+    "seconds": 14.594,
+    "status": "submitted",
+    "tokens": 18752,
+    "turns": 9
+  },
+  "trajectory_sha256": "2eb8fa91919732928ce5f83370e698678554700d922536af785d5163d485ab89"
+}

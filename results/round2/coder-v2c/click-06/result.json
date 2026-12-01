@@ -1,0 +1,41 @@
+{
+  "arm": "coder-v2c",
+  "case": "click-06",
+  "elapsed_seconds": 6.712834457983263,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_truncating_docstring_no_help _______________________\ntests/test_formatting.py:311: in test_truncating_docstring_no_help\n    assert result.output.splitlines() == [\nE   AssertionError: assert ['Usage: cli ...ge and exit.'] == ['Usage: cli ...ge and exit.']\nE     At index 2 diff: '' != 'Options:'\nE     Left contains one more item: '  --help  Show this message and exit.'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_formatting.py::test_truncating_docstring_no_help - Assertio...\n1 failed in 0.02s\n",
+      "seconds": 0.32
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 15
+      },
+      "output": "...............                                                          [100%]\n15 passed in 0.08s\n",
+      "seconds": 0.3911
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T05:43:16.756793+00:00",
+  "submission_sha256": "a5c36b3101aa771981fdb763b1731f56844a8228533ea41049b59d11cd3b776a",
+  "summary": {
+    "changed_paths": [
+      "src/click/core.py"
+    ],
+    "gate_checks": 2,
+    "input_tokens": 2851,
+    "output_tokens": 77,
+    "reflection_count": 0,
+    "seconds": 5.8594,
+    "status": "submitted",
+    "tokens": 2928,
+    "turns": 3
+  },
+  "trajectory_sha256": "f7ba4471ab713c079cd4bad7b4fb7c6dde7ca7c1fd64fc1979a16c64a9b258d8"
+}

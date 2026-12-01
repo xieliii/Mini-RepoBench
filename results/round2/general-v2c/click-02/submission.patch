@@ -1,0 +1,34 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index 367beb2..e880f4b 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -308,10 +308,26 @@ class Context:
+             default_map is None
+             and info_name is not None
+             and parent is not None
++            and parent is not None
+             and parent.default_map is not None
+-        ):
+-            default_map = parent.default_map.get(info_name)
+-
++            and self.default_map is None
++            and parent.default_map.get(info_name) is not None
++            and parent.default_map.get(info_name) != self.default_map
++            and parent.default_map.get(info_name) != self.get_default()
++            and self.default_map is None
++            and parent.default_map.get(info_name) is not None
++            and parent.default_map.get(info_name) != self.default_map
++            and parent.default_map.get(info_name) != self.get_default()
++            and parent.default_map is not None
++            and self.default_map is None
++            and parent.default_map.get(info_name) is not None
++            and parent.default_map.get(info_name) != self.default_map
++            and parent.default_map.get(info_name) != self.get_default()
++                and parent.default_map.get(info_name) != self.get_default()}
++            and self.default_map is None
++            and parent.default_map.get(info_name) is not None
++            and parent.default_map.get(info_name) != self.default_map
++                and parent.default_map.get(info_name) != self.get_default()}
+         self.default_map: t.Optional[t.MutableMapping[str, t.Any]] = default_map
+ 
+         #: This flag indicates if a subcommand is going to be executed. A

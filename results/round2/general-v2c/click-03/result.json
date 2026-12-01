@@ -1,0 +1,42 @@
+{
+  "arm": "general-v2c",
+  "case": "click-03",
+  "elapsed_seconds": 62.78274633298861,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_show_default_with_empty_string ______________________\ntests/test_options.py:794: in test_show_default_with_empty_string\n    assert '[default: \"\"]' in message\nE   assert '[default: \"\"]' in ''\n=========================== short test summary info ============================\nFAILED tests/test_options.py::test_show_default_with_empty_string - assert '[...\n1 failed in 0.05s\n",
+      "seconds": 0.3461
+    },
+    "public": {
+      "code": 1,
+      "counts": {
+        "failed": 1,
+        "passed": 14
+      },
+      "output": ".F.............                                                          [100%]\n=================================== FAILURES ===================================\n_______________________________ test_basic_group _______________________________\ntests/test_basic.py:71: in test_basic_group\n    assert \"This is a subcommand.\" in result.output\nE   AssertionError: assert 'This is a subcommand.' in 'Usage: cli [OPTIONS] COMMAND [ARGS]...\\n\\n  This is the root.\\n\\nOptions:\\n  --help  Show this message and exit.\\n\\nCommands:\\n  subcommand  This is a...\\n'\nE    +  where 'Usage: cli [OPTIONS] COMMAND [ARGS]...\\n\\n  This is the root.\\n\\nOptions:\\n  --help  Show this message and exit.\\n\\nCommands:\\n  subcommand  This is a...\\n' = <Result okay>.output\n=========================== short test summary info ============================\nFAILED tests/test_basic.py::test_basic_group - AssertionError: assert 'This i...\n1 failed, 14 passed in 0.10s\n",
+      "seconds": 0.4054
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T02:18:10.339175+00:00",
+  "submission_sha256": "2e354e617a82fe10ed2fa4180ed32047b881cae44bd7ff839fdafd5665b914d0",
+  "summary": {
+    "changed_paths": [
+      "src/click/utils.py"
+    ],
+    "gate_checks": 7,
+    "input_tokens": 89706,
+    "output_tokens": 966,
+    "reflection_count": 13,
+    "seconds": 61.8767,
+    "status": "token_limit",
+    "tokens": 90672,
+    "turns": 22
+  },
+  "trajectory_sha256": "dc5519d894933824d2489f180326299e36e77aa8a2d9bc09097a24f8deb3e36c"
+}

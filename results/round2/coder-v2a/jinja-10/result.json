@@ -1,0 +1,39 @@
+{
+  "arm": "coder-v2a",
+  "case": "jinja-10",
+  "elapsed_seconds": 112.58749741601059,
+  "group": "A",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 2
+      },
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_________________________ TestBug.test_cached_extends __________________________\ntests/test_regression.py:730: in test_cached_extends\n    assert tmpl.render() == \"42\"\nE   AssertionError: assert '' == '42'\nE     - 42\n_________________________ TestBug.test_cached_includes _________________________\ntests/test_regression.py:746: in test_cached_includes\n    assert tmpl.render() == \"42\"\nE   AssertionError: assert '' == '42'\nE     - 42\n=========================== short test summary info ============================\nFAILED tests/test_regression.py::TestBug::test_cached_extends - AssertionErro...\nFAILED tests/test_regression.py::TestBug::test_cached_includes - AssertionErr...\n2 failed in 0.04s\n",
+      "seconds": 0.3522
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 12
+      },
+      "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+      "seconds": 0.4636
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T03:05:52.929235+00:00",
+  "submission_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "summary": {
+    "changed_paths": [],
+    "gate_checks": 0,
+    "input_tokens": 90030,
+    "output_tokens": 425,
+    "reflection_count": 0,
+    "seconds": 111.6342,
+    "status": "token_limit",
+    "tokens": 90455,
+    "turns": 17
+  },
+  "trajectory_sha256": "37980d1056115e7f65949a901d85ce17f30442f4e257263b3d517b60c524f47d"
+}

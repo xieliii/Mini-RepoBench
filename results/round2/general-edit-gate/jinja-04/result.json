@@ -1,0 +1,41 @@
+{
+  "arm": "general-edit-gate",
+  "case": "jinja-04",
+  "elapsed_seconds": 5.350856833974831,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________________ test_template_hash ______________________________\ntests/test_nodes.py:3: in test_template_hash\n    hash(template)\nsrc/jinja2/nodes.py:245: in __hash__\n    return hash(tuple(self.iter_fields()))\nE   TypeError: unhashable type: 'list'\n=========================== short test summary info ============================\nFAILED tests/test_nodes.py::test_template_hash - TypeError: unhashable type: ...\n1 failed in 0.02s\n",
+      "seconds": 0.3554
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 12
+      },
+      "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+      "seconds": 0.4573
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T02:12:21.104753+00:00",
+  "submission_sha256": "cd294ef353efc4d724054995f84c074211dfcdf1472a107108a786ee6154214a",
+  "summary": {
+    "changed_paths": [
+      "src/jinja2/nodes.py"
+    ],
+    "gate_checks": 2,
+    "input_tokens": 4366,
+    "output_tokens": 95,
+    "reflection_count": 0,
+    "seconds": 4.3934,
+    "status": "submitted",
+    "tokens": 4461,
+    "turns": 4
+  },
+  "trajectory_sha256": "9a23cb3a340062fcd57464b60579d68f58d96396a4d4c033b0756e1c346046a8"
+}

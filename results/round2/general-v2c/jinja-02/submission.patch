@@ -1,0 +1,59 @@
+diff --git a/src/jinja2/environment.py b/src/jinja2/environment.py
+index 185d332..d2a6191 100644
+--- a/src/jinja2/environment.py
++++ b/src/jinja2/environment.py
+@@ -607,8 +607,8 @@ class Environment:
+         """
+         try:
+             return self._parse(source, name, filename)
+-        except TemplateSyntaxError:
+-            self.handle_exception(source=source)
++        except TemplateSyntaxError as exc:
++            raise exc from None
+ 
+     def _parse(
+         self, source: str, name: t.Optional[str], filename: t.Optional[str]
+@@ -635,7 +635,7 @@ class Environment:
+         try:
+             return self.lexer.tokeniter(source, name, filename)
+         except TemplateSyntaxError:
+-            self.handle_exception(source=source)
++            self.handle_exception(source=source, exc=exc, name=name, filename=filename, exc_args=(name, filename))
+ 
+     def preprocess(
+         self,
+@@ -765,7 +765,7 @@ class Environment:
+                 filename = "<template>"
+             return self._compile(source, filename)
+         except TemplateSyntaxError:
+-            self.handle_exception(source=source_hint)
++            self.handle_exception(source=source, exc=exc, name=name, filename=filename, exc_args=(name, filename))
+ 
+     def compile_expression(
+         self, source: str, undefined_to_none: bool = True
+@@ -806,11 +806,7 @@ class Environment:
+                 )
+             expr.set_environment(self)
+         except TemplateSyntaxError:
+-            self.handle_exception(source=source)
+-
+-        body = [nodes.Assign(nodes.Name("result", "store"), expr, lineno=1)]
+-        template = self.from_string(nodes.Template(body, lineno=1))
+-        return TemplateExpression(template, undefined_to_none)
++            self.handle_exception(source=source, exc=exc, name=name, filename=filename, exc_args=(name, filename))
+ 
+     def compile_templates(
+         self,
+diff --git a/src/jinja2/parser.py b/src/jinja2/parser.py
+index 12703a9..c017803 100644
+--- a/src/jinja2/parser.py
++++ b/src/jinja2/parser.py
+@@ -83,7 +83,7 @@ class Parser:
+         """
+         if lineno is None:
+             lineno = self.stream.current.lineno
+-        raise exc(msg, lineno, self.name, self.filename)
++        raise exc(msg, lineno, self.name, self.filename, exc_args=(self.name, self.filename))
+ 
+     def _fail_ut_eof(
+         self,

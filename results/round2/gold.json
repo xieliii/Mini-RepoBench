@@ -1,0 +1,1514 @@
+[
+  [
+    "click-01",
+    true,
+    [
+      {
+        "phase": "public_parent",
+        "code": 0,
+        "output": "...............                                                          [100%]\n15 passed in 0.12s\n",
+        "seconds": 0.5752,
+        "counts": {
+          "passed": 15
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "..................................F                                      [100%]\n=================================== FAILURES ===================================\n___________________________ test_help_param_priority ___________________________\ntests/test_commands.py:435: in test_help_param_priority\n    assert \"Value of b is: True\" not in result.stdout\nE   AssertionError: assert 'Value of b is: True' not in 'Value of b is: True\\n'\nE     'Value of b is: True' is contained here:\nE     Strings contain only whitespace, escaping them using repr()\nE       'Value of b is: True\\n'\n=========================== short test summary info ============================\nFAILED tests/test_commands.py::test_help_param_priority - AssertionError: ass...\n1 failed, 34 passed in 0.05s\n",
+        "seconds": 0.4049,
+        "counts": {
+          "failed": 1,
+          "passed": 34
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "..................................F                                      [100%]\n=================================== FAILURES ===================================\n___________________________ test_help_param_priority ___________________________\ntests/test_commands.py:435: in test_help_param_priority\n    assert \"Value of b is: True\" not in result.stdout\nE   AssertionError: assert 'Value of b is: True' not in 'Value of b is: True\\n'\nE     'Value of b is: True' is contained here:\nE     Strings contain only whitespace, escaping them using repr()\nE       'Value of b is: True\\n'\n=========================== short test summary info ============================\nFAILED tests/test_commands.py::test_help_param_priority - AssertionError: ass...\n1 failed, 34 passed in 0.05s\n",
+        "seconds": 0.4595,
+        "counts": {
+          "failed": 1,
+          "passed": 34
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": "...................................                                      [100%]\n35 passed in 0.03s\n",
+        "seconds": 0.4081,
+        "counts": {
+          "passed": 35
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": "...................................                                      [100%]\n35 passed in 0.03s\n",
+        "seconds": 0.3551,
+        "counts": {
+          "passed": 35
+        }
+      },
+      {
+        "phase": "public_fixed",
+        "code": 0,
+        "output": "...............                                                          [100%]\n15 passed in 0.09s\n",
+        "seconds": 0.4075,
+        "counts": {
+          "passed": 15
+        }
+      }
+    ]
+  ],
+  [
+    "click-02",
+    true,
+    [
+      {
+        "phase": "public_parent",
+        "code": 0,
+        "output": "...............                                                          [100%]\n15 passed in 0.12s\n",
+        "seconds": 0.5854,
+        "counts": {
+          "passed": 15
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_flag_default_map _____________________________\ntests/test_defaults.py:86: in test_flag_default_map\n    assert \"default: name\" in result.output\nE   AssertionError: assert 'default: name' in 'Usage: cli foo [OPTIONS]\\n\\nOptions:\\n  --name / --no-name  name flag  [default: no-name]\\n  --help              Show this message and exit.\\n'\nE    +  where 'Usage: cli foo [OPTIONS]\\n\\nOptions:\\n  --name / --no-name  name flag  [default: no-name]\\n  --help              Show this message and exit.\\n' = <Result okay>.output\n=========================== short test summary info ============================\nFAILED tests/test_defaults.py::test_flag_default_map - AssertionError: assert...\n1 failed in 0.02s\n",
+        "seconds": 0.4008,
+        "counts": {
+          "failed": 1
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_flag_default_map _____________________________\ntests/test_defaults.py:86: in test_flag_default_map\n    assert \"default: name\" in result.output\nE   AssertionError: assert 'default: name' in 'Usage: cli foo [OPTIONS]\\n\\nOptions:\\n  --name / --no-name  name flag  [default: no-name]\\n  --help              Show this message and exit.\\n'\nE    +  where 'Usage: cli foo [OPTIONS]\\n\\nOptions:\\n  --name / --no-name  name flag  [default: no-name]\\n  --help              Show this message and exit.\\n' = <Result okay>.output\n=========================== short test summary info ============================\nFAILED tests/test_defaults.py::test_flag_default_map - AssertionError: assert...\n1 failed in 0.02s\n",
+        "seconds": 0.4527,
+        "counts": {
+          "failed": 1
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.01s\n",
+        "seconds": 0.3447,
+        "counts": {
+          "passed": 1
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.01s\n",
+        "seconds": 0.3469,
+        "counts": {
+          "passed": 1
+        }
+      },
+      {
+        "phase": "public_fixed",
+        "code": 0,
+        "output": "...............                                                          [100%]\n15 passed in 0.09s\n",
+        "seconds": 0.4034,
+        "counts": {
+          "passed": 15
+        }
+      }
+    ]
+  ],
+  [
+    "click-03",
+    true,
+    [
+      {
+        "phase": "public_parent",
+        "code": 0,
+        "output": "...............                                                          [100%]\n15 passed in 0.12s\n",
+        "seconds": 0.5826,
+        "counts": {
+          "passed": 15
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_show_default_with_empty_string ______________________\ntests/test_options.py:794: in test_show_default_with_empty_string\n    assert '[default: \"\"]' in message\nE   assert '[default: \"\"]' in ''\n=========================== short test summary info ============================\nFAILED tests/test_options.py::test_show_default_with_empty_string - assert '[...\n1 failed in 0.06s\n",
+        "seconds": 0.4051,
+        "counts": {
+          "failed": 1
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_show_default_with_empty_string ______________________\ntests/test_options.py:794: in test_show_default_with_empty_string\n    assert '[default: \"\"]' in message\nE   assert '[default: \"\"]' in ''\n=========================== short test summary info ============================\nFAILED tests/test_options.py::test_show_default_with_empty_string - assert '[...\n1 failed in 0.06s\n",
+        "seconds": 0.4625,
+        "counts": {
+          "failed": 1
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.04s\n",
+        "seconds": 0.4052,
+        "counts": {
+          "passed": 1
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.04s\n",
+        "seconds": 0.402,
+        "counts": {
+          "passed": 1
+        }
+      },
+      {
+        "phase": "public_fixed",
+        "code": 0,
+        "output": "...............                                                          [100%]\n15 passed in 0.09s\n",
+        "seconds": 0.4476,
+        "counts": {
+          "passed": 15
+        }
+      }
+    ]
+  ],
+  [
+    "click-04",
+    true,
+    [
+      {
+        "phase": "public_parent",
+        "code": 0,
+        "output": "...............                                                          [100%]\n15 passed in 0.12s\n",
+        "seconds": 0.567,
+        "counts": {
+          "passed": 15
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________________ test_path_type_with_esc_sequence _______________________\ntests/test_types.py:243: in test_path_type_with_esc_sequence\n    assert expected in exc_info.value.message\nE   assert 'my\\\\\\\\ndir' in \"File '<tmp>/my\\\\ndirbbona_pz' is a directory.\"\nE    +  where \"File '<tmp>/my\\\\ndirbbona_pz' is a directory.\" = BadParameter(\"File '<tmp>/my\\\\ndirbbona_pz' is a directory.\").message\nE    +    where BadParameter(\"File '<tmp>/my\\\\ndirbbona_pz' is a directory.\") = <ExceptionInfo BadParameter(\"File '<tmp>/my\\\\ndirbbona_pz' is a directory.\") tblen=3>.value\n=========================== short test summary info ============================\nFAILED tests/test_types.py::test_path_type_with_esc_sequence - assert 'my\\\\\\\\...\n1 failed in 0.02s\n",
+        "seconds": 0.3905,
+        "counts": {
+          "failed": 1
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________________ test_path_type_with_esc_sequence _______________________\ntests/test_types.py:243: in test_path_type_with_esc_sequence\n    assert expected in exc_info.value.message\nE   assert 'my\\\\\\\\ndir' in \"File '<tmp>/my\\\\ndirb08nz8vv' is a directory.\"\nE    +  where \"File '<tmp>/my\\\\ndirb08nz8vv' is a directory.\" = BadParameter(\"File '<tmp>/my\\\\ndirb08nz8vv' is a directory.\").message\nE    +    where BadParameter(\"File '<tmp>/my\\\\ndirb08nz8vv' is a directory.\") = <ExceptionInfo BadParameter(\"File '<tmp>/my\\\\ndirb08nz8vv' is a directory.\") tblen=3>.value\n=========================== short test summary info ============================\nFAILED tests/test_types.py::test_path_type_with_esc_sequence - assert 'my\\\\\\\\...\n1 failed in 0.03s\n",
+        "seconds": 0.4636,
+        "counts": {
+          "failed": 1
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.01s\n",
+        "seconds": 0.3504,
+        "counts": {
+          "passed": 1
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.01s\n",
+        "seconds": 0.3493,
+        "counts": {
+          "passed": 1
+        }
+      },
+      {
+        "phase": "public_fixed",
+        "code": 0,
+        "output": "...............                                                          [100%]\n15 passed in 0.09s\n",
+        "seconds": 0.4569,
+        "counts": {
+          "passed": 15
+        }
+      }
+    ]
+  ],
+  [
+    "click-05",
+    true,
+    [
+      {
+        "phase": "public_parent",
+        "code": 0,
+        "output": "...............                                                          [100%]\n15 passed in 0.10s\n",
+        "seconds": 0.457,
+        "counts": {
+          "passed": 15
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n________ test_abort_exceptions_with_disabled_standalone_mode[EOFError] _________\ntests/test_commands.py:410: in test_abort_exceptions_with_disabled_standalone_mode\n    assert isinstance(rv.exception.__cause__, exc)\nE   AssertionError: assert False\nE    +  where False = isinstance(None, <class 'EOFError'>)\nE    +    where None = Abort().__cause__\nE    +      where Abort() = <Result Abort()>.exception\n____ test_abort_exceptions_with_disabled_standalone_mode[KeyboardInterrupt] ____\ntests/test_commands.py:410: in test_abort_exceptions_with_disabled_standalone_mode\n    assert isinstance(rv.exception.__cause__, exc)\nE   AssertionError: assert False\nE    +  where False = isinstance(None, <class 'KeyboardInterrupt'>)\nE    +    where None = Abort().__cause__\nE    +      where Abort() = <Result Abort()>.exception\n=========================== short test summary info ============================\nFAILED tests/test_commands.py::test_abort_exceptions_with_disabled_standalone_mode[EOFError]\nFAILED tests/test_commands.py::test_abort_exceptions_with_disabled_standalone_mode[KeyboardInterrupt]\n2 failed in 0.03s\n",
+        "seconds": 0.3541,
+        "counts": {
+          "failed": 2
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n________ test_abort_exceptions_with_disabled_standalone_mode[EOFError] _________\ntests/test_commands.py:410: in test_abort_exceptions_with_disabled_standalone_mode\n    assert isinstance(rv.exception.__cause__, exc)\nE   AssertionError: assert False\nE    +  where False = isinstance(None, <class 'EOFError'>)\nE    +    where None = Abort().__cause__\nE    +      where Abort() = <Result Abort()>.exception\n____ test_abort_exceptions_with_disabled_standalone_mode[KeyboardInterrupt] ____\ntests/test_commands.py:410: in test_abort_exceptions_with_disabled_standalone_mode\n    assert isinstance(rv.exception.__cause__, exc)\nE   AssertionError: assert False\nE    +  where False = isinstance(None, <class 'KeyboardInterrupt'>)\nE    +    where None = Abort().__cause__\nE    +      where Abort() = <Result Abort()>.exception\n=========================== short test summary info ============================\nFAILED tests/test_commands.py::test_abort_exceptions_with_disabled_standalone_mode[EOFError]\nFAILED tests/test_commands.py::test_abort_exceptions_with_disabled_standalone_mode[KeyboardInterrupt]\n2 failed in 0.03s\n",
+        "seconds": 0.4028,
+        "counts": {
+          "failed": 2
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": "..                                                                       [100%]\n2 passed in 0.01s\n",
+        "seconds": 0.3525,
+        "counts": {
+          "passed": 2
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": "..                                                                       [100%]\n2 passed in 0.02s\n",
+        "seconds": 0.4056,
+        "counts": {
+          "passed": 2
+        }
+      },
+      {
+        "phase": "public_fixed",
+        "code": 0,
+        "output": "...............                                                          [100%]\n15 passed in 0.11s\n",
+        "seconds": 0.5127,
+        "counts": {
+          "passed": 15
+        }
+      }
+    ]
+  ],
+  [
+    "click-06",
+    true,
+    [
+      {
+        "phase": "public_parent",
+        "code": 0,
+        "output": "...............                                                          [100%]\n15 passed in 0.10s\n",
+        "seconds": 0.4536,
+        "counts": {
+          "passed": 15
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_truncating_docstring_no_help _______________________\ntests/test_formatting.py:311: in test_truncating_docstring_no_help\n    assert result.output.splitlines() == [\nE   AssertionError: assert ['Usage: cli ...ge and exit.'] == ['Usage: cli ...ge and exit.']\nE     At index 2 diff: '' != 'Options:'\nE     Left contains 2 more items, first extra item: 'Options:'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_formatting.py::test_truncating_docstring_no_help - Assertio...\n1 failed in 0.02s\n",
+        "seconds": 0.3455,
+        "counts": {
+          "failed": 1
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_truncating_docstring_no_help _______________________\ntests/test_formatting.py:311: in test_truncating_docstring_no_help\n    assert result.output.splitlines() == [\nE   AssertionError: assert ['Usage: cli ...ge and exit.'] == ['Usage: cli ...ge and exit.']\nE     At index 2 diff: '' != 'Options:'\nE     Left contains 2 more items, first extra item: 'Options:'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_formatting.py::test_truncating_docstring_no_help - Assertio...\n1 failed in 0.03s\n",
+        "seconds": 0.4038,
+        "counts": {
+          "failed": 1
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.01s\n",
+        "seconds": 0.3432,
+        "counts": {
+          "passed": 1
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.01s\n",
+        "seconds": 0.3984,
+        "counts": {
+          "passed": 1
+        }
+      },
+      {
+        "phase": "public_fixed",
+        "code": 0,
+        "output": "...............                                                          [100%]\n15 passed in 0.11s\n",
+        "seconds": 0.5042,
+        "counts": {
+          "passed": 15
+        }
+      }
+    ]
+  ],
+  [
+    "click-07",
+    true,
+    [
+      {
+        "phase": "public_parent",
+        "code": 0,
+        "output": "...............                                                          [100%]\n15 passed in 0.05s\n",
+        "seconds": 0.4079,
+        "counts": {
+          "passed": 15
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": ".F                                                                       [100%]\n=================================== FAILURES ===================================\n________________________ test_empty_envvar[AUTO_MYPATH] ________________________\ntests/test_options.py:164: in test_empty_envvar\n    assert result.exception is None\nE   assert SystemExit(2) is None\nE    +  where SystemExit(2) = <Result SystemExit(2)>.exception\n=========================== short test summary info ============================\nFAILED tests/test_options.py::test_empty_envvar[AUTO_MYPATH] - assert SystemE...\n1 failed, 1 passed in 0.06s\n",
+        "seconds": 0.4085,
+        "counts": {
+          "failed": 1,
+          "passed": 1
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": ".F                                                                       [100%]\n=================================== FAILURES ===================================\n________________________ test_empty_envvar[AUTO_MYPATH] ________________________\ntests/test_options.py:164: in test_empty_envvar\n    assert result.exception is None\nE   assert SystemExit(2) is None\nE    +  where SystemExit(2) = <Result SystemExit(2)>.exception\n=========================== short test summary info ============================\nFAILED tests/test_options.py::test_empty_envvar[AUTO_MYPATH] - assert SystemE...\n1 failed, 1 passed in 0.06s\n",
+        "seconds": 0.459,
+        "counts": {
+          "failed": 1,
+          "passed": 1
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": "..                                                                       [100%]\n2 passed in 0.04s\n",
+        "seconds": 0.3984,
+        "counts": {
+          "passed": 2
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": "..                                                                       [100%]\n2 passed in 0.04s\n",
+        "seconds": 0.4045,
+        "counts": {
+          "passed": 2
+        }
+      },
+      {
+        "phase": "public_fixed",
+        "code": 0,
+        "output": "...............                                                          [100%]\n15 passed in 0.05s\n",
+        "seconds": 0.4545,
+        "counts": {
+          "passed": 15
+        }
+      }
+    ]
+  ],
+  [
+    "click-08",
+    true,
+    [
+      {
+        "phase": "public_parent",
+        "code": 0,
+        "output": "...............                                                          [100%]\n15 passed in 0.05s\n",
+        "seconds": 0.4001,
+        "counts": {
+          "passed": 15
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_paramtype_no_name ____________________________\ntests/test_info_dict.py:275: in test_paramtype_no_name\n    assert TestType().to_info_dict()[\"name\"] == \"TestType\"\nsrc/click/types.py:66: in to_info_dict\n    return {\"param_type\": param_type, \"name\": self.name}\nE   AttributeError: 'TestType' object has no attribute 'name'\n=========================== short test summary info ============================\nFAILED tests/test_info_dict.py::test_paramtype_no_name - AttributeError: 'Tes...\n1 failed in 0.02s\n",
+        "seconds": 0.4022,
+        "counts": {
+          "failed": 1
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_paramtype_no_name ____________________________\ntests/test_info_dict.py:275: in test_paramtype_no_name\n    assert TestType().to_info_dict()[\"name\"] == \"TestType\"\nsrc/click/types.py:66: in to_info_dict\n    return {\"param_type\": param_type, \"name\": self.name}\nE   AttributeError: 'TestType' object has no attribute 'name'\n=========================== short test summary info ============================\nFAILED tests/test_info_dict.py::test_paramtype_no_name - AttributeError: 'Tes...\n1 failed in 0.02s\n",
+        "seconds": 0.4012,
+        "counts": {
+          "failed": 1
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.00s\n",
+        "seconds": 0.3466,
+        "counts": {
+          "passed": 1
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.00s\n",
+        "seconds": 0.407,
+        "counts": {
+          "passed": 1
+        }
+      },
+      {
+        "phase": "public_fixed",
+        "code": 0,
+        "output": "...............                                                          [100%]\n15 passed in 0.05s\n",
+        "seconds": 0.4586,
+        "counts": {
+          "passed": 15
+        }
+      }
+    ]
+  ],
+  [
+    "click-09",
+    true,
+    [
+      {
+        "phase": "public_parent",
+        "code": 0,
+        "output": "...............                                                          [100%]\n15 passed in 0.05s\n",
+        "seconds": 0.4583,
+        "counts": {
+          "passed": 15
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n___________________ test_no_command_result_callback[False-1] ___________________\ntests/test_chain.py:104: in test_no_command_result_callback\n    assert result.output == expect\nE   AssertionError: assert '' == '1'\nE     - 1\n=========================== short test summary info ============================\nFAILED tests/test_chain.py::test_no_command_result_callback[False-1] - Assert...\n1 failed, 1 passed in 0.03s\n",
+        "seconds": 0.4077,
+        "counts": {
+          "failed": 1,
+          "passed": 1
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n___________________ test_no_command_result_callback[False-1] ___________________\ntests/test_chain.py:104: in test_no_command_result_callback\n    assert result.output == expect\nE   AssertionError: assert '' == '1'\nE     - 1\n=========================== short test summary info ============================\nFAILED tests/test_chain.py::test_no_command_result_callback[False-1] - Assert...\n1 failed, 1 passed in 0.02s\n",
+        "seconds": 0.4043,
+        "counts": {
+          "failed": 1,
+          "passed": 1
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": "..                                                                       [100%]\n2 passed in 0.01s\n",
+        "seconds": 0.4021,
+        "counts": {
+          "passed": 2
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": "..                                                                       [100%]\n2 passed in 0.01s\n",
+        "seconds": 0.3472,
+        "counts": {
+          "passed": 2
+        }
+      },
+      {
+        "phase": "public_fixed",
+        "code": 0,
+        "output": "...............                                                          [100%]\n15 passed in 0.05s\n",
+        "seconds": 0.4032,
+        "counts": {
+          "passed": 15
+        }
+      }
+    ]
+  ],
+  [
+    "click-10",
+    true,
+    [
+      {
+        "phase": "public_parent",
+        "code": 0,
+        "output": "...............                                                          [100%]\n15 passed in 0.05s\n",
+        "seconds": 0.451,
+        "counts": {
+          "passed": 15
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________ test_missing_required_flag __________________________\ntests/test_options.py:510: in test_missing_required_flag\n    assert result.exit_code == 2\nE   assert 0 == 2\nE    +  where 0 = <Result okay>.exit_code\n=========================== short test summary info ============================\nFAILED tests/test_options.py::test_missing_required_flag - assert 0 == 2\n1 failed in 0.07s\n",
+        "seconds": 0.4561,
+        "counts": {
+          "failed": 1
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________ test_missing_required_flag __________________________\ntests/test_options.py:510: in test_missing_required_flag\n    assert result.exit_code == 2\nE   assert 0 == 2\nE    +  where 0 = <Result okay>.exit_code\n=========================== short test summary info ============================\nFAILED tests/test_options.py::test_missing_required_flag - assert 0 == 2\n1 failed in 0.06s\n",
+        "seconds": 0.4536,
+        "counts": {
+          "failed": 1
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.04s\n",
+        "seconds": 0.401,
+        "counts": {
+          "passed": 1
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.04s\n",
+        "seconds": 0.3973,
+        "counts": {
+          "passed": 1
+        }
+      },
+      {
+        "phase": "public_fixed",
+        "code": 0,
+        "output": "...............                                                          [100%]\n15 passed in 0.05s\n",
+        "seconds": 0.4014,
+        "counts": {
+          "passed": 15
+        }
+      }
+    ]
+  ],
+  [
+    "click-11",
+    true,
+    [
+      {
+        "phase": "public_parent",
+        "code": 0,
+        "output": "...............                                                          [100%]\n15 passed in 0.05s\n",
+        "seconds": 0.4542,
+        "counts": {
+          "passed": 15
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "........F..                                                              [100%]\n=================================== FAILURES ===================================\n________________ test_show_default_precedence[True-False-False] ________________\ntests/test_options.py:816: in test_show_default_precedence\n    assert (\"default:\" in help) is expect\nE   AssertionError: assert ('default:' in 'value  [default: 1]') is False\n=========================== short test summary info ============================\nFAILED tests/test_options.py::test_show_default_precedence[True-False-False]\n1 failed, 10 passed in 0.06s\n",
+        "seconds": 0.4559,
+        "counts": {
+          "failed": 1,
+          "passed": 10
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "........F..                                                              [100%]\n=================================== FAILURES ===================================\n________________ test_show_default_precedence[True-False-False] ________________\ntests/test_options.py:816: in test_show_default_precedence\n    assert (\"default:\" in help) is expect\nE   AssertionError: assert ('default:' in 'value  [default: 1]') is False\n=========================== short test summary info ============================\nFAILED tests/test_options.py::test_show_default_precedence[True-False-False]\n1 failed, 10 passed in 0.06s\n",
+        "seconds": 0.4586,
+        "counts": {
+          "failed": 1,
+          "passed": 10
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": "...........                                                              [100%]\n11 passed in 0.04s\n",
+        "seconds": 0.4041,
+        "counts": {
+          "passed": 11
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": "...........                                                              [100%]\n11 passed in 0.04s\n",
+        "seconds": 0.4028,
+        "counts": {
+          "passed": 11
+        }
+      },
+      {
+        "phase": "public_fixed",
+        "code": 0,
+        "output": "...............                                                          [100%]\n15 passed in 0.05s\n",
+        "seconds": 0.41,
+        "counts": {
+          "passed": 15
+        }
+      }
+    ]
+  ],
+  [
+    "click-12",
+    true,
+    [
+      {
+        "phase": "public_parent",
+        "code": 0,
+        "output": ".............                                                            [100%]\n13 passed in 0.05s\n",
+        "seconds": 0.4486,
+        "counts": {
+          "passed": 13
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n___________________ test_other_command_invoke_with_defaults ____________________\ntests/test_commands.py:259: in test_other_command_invoke_with_defaults\n    assert result.return_value == (\"other-cmd\", 42, 15, ())\nE   AssertionError: assert ('other-cmd', 42, '15', None) == ('other-cmd', 42, 15, ())\nE     At index 2 diff: '15' != 15\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_commands.py::test_other_command_invoke_with_defaults - Asse...\n1 failed in 0.03s\n",
+        "seconds": 0.4018,
+        "counts": {
+          "failed": 1
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n___________________ test_other_command_invoke_with_defaults ____________________\ntests/test_commands.py:259: in test_other_command_invoke_with_defaults\n    assert result.return_value == (\"other-cmd\", 42, 15, ())\nE   AssertionError: assert ('other-cmd', 42, '15', None) == ('other-cmd', 42, 15, ())\nE     At index 2 diff: '15' != 15\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_commands.py::test_other_command_invoke_with_defaults - Asse...\n1 failed in 0.03s\n",
+        "seconds": 0.3928,
+        "counts": {
+          "failed": 1
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.01s\n",
+        "seconds": 0.4013,
+        "counts": {
+          "passed": 1
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.01s\n",
+        "seconds": 0.3534,
+        "counts": {
+          "passed": 1
+        }
+      },
+      {
+        "phase": "public_fixed",
+        "code": 0,
+        "output": ".............                                                            [100%]\n13 passed in 0.05s\n",
+        "seconds": 0.4001,
+        "counts": {
+          "passed": 13
+        }
+      }
+    ]
+  ],
+  [
+    "click-13",
+    true,
+    [
+      {
+        "phase": "public_parent",
+        "code": 0,
+        "output": ".............                                                            [100%]\n13 passed in 0.05s\n",
+        "seconds": 0.403,
+        "counts": {
+          "passed": 13
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________ test_nargs_envvar_only_if_values_empty ____________________\ntests/test_arguments.py:204: in test_nargs_envvar_only_if_values_empty\n    assert result.return_value == (\"a\", \"b\")\nE   AssertionError: assert () == ('a', 'b')\nE     Right contains 2 more items, first extra item: 'a'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_arguments.py::test_nargs_envvar_only_if_values_empty - Asse...\n1 failed in 0.03s\n",
+        "seconds": 0.4051,
+        "counts": {
+          "failed": 1
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________ test_nargs_envvar_only_if_values_empty ____________________\ntests/test_arguments.py:204: in test_nargs_envvar_only_if_values_empty\n    assert result.return_value == (\"a\", \"b\")\nE   AssertionError: assert () == ('a', 'b')\nE     Right contains 2 more items, first extra item: 'a'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_arguments.py::test_nargs_envvar_only_if_values_empty - Asse...\n1 failed in 0.03s\n",
+        "seconds": 0.4514,
+        "counts": {
+          "failed": 1
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.01s\n",
+        "seconds": 0.3498,
+        "counts": {
+          "passed": 1
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.01s\n",
+        "seconds": 0.3424,
+        "counts": {
+          "passed": 1
+        }
+      },
+      {
+        "phase": "public_fixed",
+        "code": 0,
+        "output": ".............                                                            [100%]\n13 passed in 0.06s\n",
+        "seconds": 0.4029,
+        "counts": {
+          "passed": 13
+        }
+      }
+    ]
+  ],
+  [
+    "jinja-01",
+    true,
+    [
+      {
+        "phase": "public_parent",
+        "code": 0,
+        "output": "............                                                             [100%]\n12 passed in 0.10s\n",
+        "seconds": 0.455,
+        "counts": {
+          "passed": 12
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________ TestInheritance.test_invalid_required _____________________\ntests/test_inheritance.py:314: in test_invalid_required\n    t.render(t=\"block\")\nsrc/jinja2/environment.py:1301: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:936: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<template>:1: in top-level template code\n    ???\nsrc/jinja2/environment.py:617: in _parse\n    return Parser(self, source, name, filename).parse()\nsrc/jinja2/parser.py:1030: in parse\n    result = nodes.Template(self.subparse(), lineno=1)\nsrc/jinja2/parser.py:1013: in subparse\n    rv = self.parse_statement()\nsrc/jinja2/parser.py:175: in parse_statement\n    return f()  # type: ignore\nsrc/jinja2/parser.py:314: in parse_block\n    if node.required and not all(\nsrc/jinja2/parser.py:317: in <genexpr>\n    for child in body.nodes  # type: ignore\nE   AttributeError: 'Block' object has no attribute 'nodes'\n=========================== short test summary info ============================\nFAILED tests/test_inheritance.py::TestInheritance::test_invalid_required - At...\n1 failed in 0.07s\n",
+        "seconds": 0.4557,
+        "counts": {
+          "failed": 1
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________ TestInheritance.test_invalid_required _____________________\ntests/test_inheritance.py:314: in test_invalid_required\n    t.render(t=\"block\")\nsrc/jinja2/environment.py:1301: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:936: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<template>:1: in top-level template code\n    ???\nsrc/jinja2/environment.py:617: in _parse\n    return Parser(self, source, name, filename).parse()\nsrc/jinja2/parser.py:1030: in parse\n    result = nodes.Template(self.subparse(), lineno=1)\nsrc/jinja2/parser.py:1013: in subparse\n    rv = self.parse_statement()\nsrc/jinja2/parser.py:175: in parse_statement\n    return f()  # type: ignore\nsrc/jinja2/parser.py:314: in parse_block\n    if node.required and not all(\nsrc/jinja2/parser.py:317: in <genexpr>\n    for child in body.nodes  # type: ignore\nE   AttributeError: 'Block' object has no attribute 'nodes'\n=========================== short test summary info ============================\nFAILED tests/test_inheritance.py::TestInheritance::test_invalid_required - At...\n1 failed in 0.06s\n",
+        "seconds": 0.4551,
+        "counts": {
+          "failed": 1
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.01s\n",
+        "seconds": 0.3516,
+        "counts": {
+          "passed": 1
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.01s\n",
+        "seconds": 0.3493,
+        "counts": {
+          "passed": 1
+        }
+      },
+      {
+        "phase": "public_fixed",
+        "code": 0,
+        "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+        "seconds": 0.4589,
+        "counts": {
+          "passed": 12
+        }
+      }
+    ]
+  ],
+  [
+    "jinja-02",
+    true,
+    [
+      {
+        "phase": "public_parent",
+        "code": 0,
+        "output": "............                                                             [100%]\n12 passed in 0.10s\n",
+        "seconds": 0.4534,
+        "counts": {
+          "passed": 12
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_______________ TestInternationalization.test_nested_trans_error _______________\ntests/test_ext.py:476: in test_nested_trans_error\n    assert \"trans blocks can't be nested\" in str(excinfo.value)\nE   assert \"trans blocks can't be nested\" in 'control structures in translatable sections are not allowed'\nE    +  where 'control structures in translatable sections are not allowed' = str(TemplateSyntaxError('control structures in translatable sections are not allowed'))\nE    +    where TemplateSyntaxError('control structures in translatable sections are not allowed') = <ExceptionInfo TemplateSyntaxError('control structures in translatable sections are not allowed') tblen=5>.value\n_______________ TestInternationalization.test_trans_block_error ________________\ntests/test_ext.py:482: in test_trans_block_error\n    assert \"saw `wibble`\" in str(excinfo.value)\nE   AssertionError: assert 'saw `wibble`' in 'control structures in translatable sections are not allowed'\nE    +  where 'control structures in translatable sections are not allowed' = str(TemplateSyntaxError('control structures in translatable sections are not allowed'))\nE    +    where TemplateSyntaxError('control structures in translatable sections are not allowed') = <ExceptionInfo TemplateSyntaxError('control structures in translatable sections are not allowed') tblen=5>.value\n=========================== short test summary info ============================\nFAILED tests/test_ext.py::TestInternationalization::test_nested_trans_error\nFAILED tests/test_ext.py::TestInternationalization::test_trans_block_error - ...\n2 failed in 0.06s\n",
+        "seconds": 0.4605,
+        "counts": {
+          "failed": 2
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_______________ TestInternationalization.test_nested_trans_error _______________\ntests/test_ext.py:476: in test_nested_trans_error\n    assert \"trans blocks can't be nested\" in str(excinfo.value)\nE   assert \"trans blocks can't be nested\" in 'control structures in translatable sections are not allowed'\nE    +  where 'control structures in translatable sections are not allowed' = str(TemplateSyntaxError('control structures in translatable sections are not allowed'))\nE    +    where TemplateSyntaxError('control structures in translatable sections are not allowed') = <ExceptionInfo TemplateSyntaxError('control structures in translatable sections are not allowed') tblen=5>.value\n_______________ TestInternationalization.test_trans_block_error ________________\ntests/test_ext.py:482: in test_trans_block_error\n    assert \"saw `wibble`\" in str(excinfo.value)\nE   AssertionError: assert 'saw `wibble`' in 'control structures in translatable sections are not allowed'\nE    +  where 'control structures in translatable sections are not allowed' = str(TemplateSyntaxError('control structures in translatable sections are not allowed'))\nE    +    where TemplateSyntaxError('control structures in translatable sections are not allowed') = <ExceptionInfo TemplateSyntaxError('control structures in translatable sections are not allowed') tblen=5>.value\n=========================== short test summary info ============================\nFAILED tests/test_ext.py::TestInternationalization::test_nested_trans_error\nFAILED tests/test_ext.py::TestInternationalization::test_trans_block_error - ...\n2 failed in 0.05s\n",
+        "seconds": 0.4029,
+        "counts": {
+          "failed": 2
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": "..                                                                       [100%]\n2 passed in 0.02s\n",
+        "seconds": 0.3514,
+        "counts": {
+          "passed": 2
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": "..                                                                       [100%]\n2 passed in 0.02s\n",
+        "seconds": 0.3495,
+        "counts": {
+          "passed": 2
+        }
+      },
+      {
+        "phase": "public_fixed",
+        "code": 0,
+        "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+        "seconds": 0.4563,
+        "counts": {
+          "passed": 12
+        }
+      }
+    ]
+  ],
+  [
+    "jinja-03",
+    true,
+    [
+      {
+        "phase": "public_parent",
+        "code": 0,
+        "output": "............                                                             [100%]\n12 passed in 0.10s\n",
+        "seconds": 0.4542,
+        "counts": {
+          "passed": 12
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________________________ test_environment _______________________________\ntests/test_pickle.py:5: in test_environment\n    env = pickle.loads(pickle.dumps(env))\nE   _pickle.PicklingError: Can't pickle <function sync_do_first at 0x108adfd30>: it's not the same object as jinja2.filters.sync_do_first\n=========================== short test summary info ============================\nFAILED tests/test_pickle.py::test_environment - _pickle.PicklingError: Can't ...\n1 failed in 0.02s\n",
+        "seconds": 0.4573,
+        "counts": {
+          "failed": 1
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________________________ test_environment _______________________________\ntests/test_pickle.py:5: in test_environment\n    env = pickle.loads(pickle.dumps(env))\nE   _pickle.PicklingError: Can't pickle <function sync_do_first at 0x106683d30>: it's not the same object as jinja2.filters.sync_do_first\n=========================== short test summary info ============================\nFAILED tests/test_pickle.py::test_environment - _pickle.PicklingError: Can't ...\n1 failed in 0.01s\n",
+        "seconds": 0.3509,
+        "counts": {
+          "failed": 1
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.00s\n",
+        "seconds": 0.35,
+        "counts": {
+          "passed": 1
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.00s\n",
+        "seconds": 0.3536,
+        "counts": {
+          "passed": 1
+        }
+      },
+      {
+        "phase": "public_fixed",
+        "code": 0,
+        "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+        "seconds": 0.461,
+        "counts": {
+          "passed": 12
+        }
+      }
+    ]
+  ],
+  [
+    "jinja-04",
+    true,
+    [
+      {
+        "phase": "public_parent",
+        "code": 0,
+        "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+        "seconds": 0.4573,
+        "counts": {
+          "passed": 12
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________________ test_template_hash ______________________________\ntests/test_nodes.py:3: in test_template_hash\n    hash(template)\nsrc/jinja2/nodes.py:245: in __hash__\n    return hash(tuple(self.iter_fields()))\nE   TypeError: unhashable type: 'list'\n=========================== short test summary info ============================\nFAILED tests/test_nodes.py::test_template_hash - TypeError: unhashable type: ...\n1 failed in 0.02s\n",
+        "seconds": 0.3502,
+        "counts": {
+          "failed": 1
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________________ test_template_hash ______________________________\ntests/test_nodes.py:3: in test_template_hash\n    hash(template)\nsrc/jinja2/nodes.py:245: in __hash__\n    return hash(tuple(self.iter_fields()))\nE   TypeError: unhashable type: 'list'\n=========================== short test summary info ============================\nFAILED tests/test_nodes.py::test_template_hash - TypeError: unhashable type: ...\n1 failed in 0.02s\n",
+        "seconds": 0.35,
+        "counts": {
+          "failed": 1
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.00s\n",
+        "seconds": 0.3534,
+        "counts": {
+          "passed": 1
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.00s\n",
+        "seconds": 0.3511,
+        "counts": {
+          "passed": 1
+        }
+      },
+      {
+        "phase": "public_fixed",
+        "code": 0,
+        "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+        "seconds": 0.4589,
+        "counts": {
+          "passed": 12
+        }
+      }
+    ]
+  ],
+  [
+    "jinja-05",
+    true,
+    [
+      {
+        "phase": "public_parent",
+        "code": 0,
+        "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+        "seconds": 0.4628,
+        "counts": {
+          "passed": 12
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "FFF...                                                                   [100%]\n=================================== FAILURES ===================================\n__________________ TestAsyncImports.test_import_with_globals ___________________\ntests/test_async.py:196: in test_import_with_globals\n    assert t.render() == \"[42|23]\"\nE   AssertionError: assert '[|23]' == '[42|23]'\nE     - [42|23]\nE     ?  --\nE     + [|23]\n______________ TestAsyncImports.test_import_with_globals_override ______________\ntests/test_async.py:206: in test_import_with_globals_override\n    assert t.render() == \"[42|23]\"\nE   AssertionError: assert '[|23]' == '[42|23]'\nE     - [42|23]\nE     ?  --\nE     + [|23]\n________________ TestAsyncImports.test_from_import_with_globals ________________\ntests/test_async.py:213: in test_from_import_with_globals\n    assert t.render() == \"[42|23]\"\nE   AssertionError: assert '[|23]' == '[42|23]'\nE     - [42|23]\nE     ?  --\nE     + [|23]\n=========================== short test summary info ============================\nFAILED tests/test_async.py::TestAsyncImports::test_import_with_globals - Asse...\nFAILED tests/test_async.py::TestAsyncImports::test_import_with_globals_override\nFAILED tests/test_async.py::TestAsyncImports::test_from_import_with_globals\n3 failed, 3 passed in 0.09s\n",
+        "seconds": 0.4567,
+        "counts": {
+          "failed": 3,
+          "passed": 3
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "FFF...                                                                   [100%]\n=================================== FAILURES ===================================\n__________________ TestAsyncImports.test_import_with_globals ___________________\ntests/test_async.py:196: in test_import_with_globals\n    assert t.render() == \"[42|23]\"\nE   AssertionError: assert '[|23]' == '[42|23]'\nE     - [42|23]\nE     ?  --\nE     + [|23]\n______________ TestAsyncImports.test_import_with_globals_override ______________\ntests/test_async.py:206: in test_import_with_globals_override\n    assert t.render() == \"[42|23]\"\nE   AssertionError: assert '[|23]' == '[42|23]'\nE     - [42|23]\nE     ?  --\nE     + [|23]\n________________ TestAsyncImports.test_from_import_with_globals ________________\ntests/test_async.py:213: in test_from_import_with_globals\n    assert t.render() == \"[42|23]\"\nE   AssertionError: assert '[|23]' == '[42|23]'\nE     - [42|23]\nE     ?  --\nE     + [|23]\n=========================== short test summary info ============================\nFAILED tests/test_async.py::TestAsyncImports::test_import_with_globals - Asse...\nFAILED tests/test_async.py::TestAsyncImports::test_import_with_globals_override\nFAILED tests/test_async.py::TestAsyncImports::test_from_import_with_globals\n3 failed, 3 passed in 0.10s\n",
+        "seconds": 0.457,
+        "counts": {
+          "failed": 3,
+          "passed": 3
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": "......                                                                   [100%]\n6 passed in 0.07s\n",
+        "seconds": 0.4051,
+        "counts": {
+          "passed": 6
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": "......                                                                   [100%]\n6 passed in 0.07s\n",
+        "seconds": 0.4085,
+        "counts": {
+          "passed": 6
+        }
+      },
+      {
+        "phase": "public_fixed",
+        "code": 0,
+        "output": "............                                                             [100%]\n12 passed in 0.11s\n",
+        "seconds": 0.4631,
+        "counts": {
+          "passed": 12
+        }
+      }
+    ]
+  ],
+  [
+    "jinja-06",
+    true,
+    [
+      {
+        "phase": "public_parent",
+        "code": 0,
+        "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+        "seconds": 0.4538,
+        "counts": {
+          "passed": 12
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n_____________________ TestUndefined.test_default_undefined _____________________\ntests/test_api.py:319: in test_default_undefined\n    assert env.from_string(\"{{ 'foo' in missing }}\").render() == \"False\"\nsrc/jinja2/environment.py:1304: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:925: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<template>:1: in top-level template code\n    ???\nE   jinja2.exceptions.UndefinedError: 'missing' is undefined\n=========================== short test summary info ============================\nFAILED tests/test_api.py::TestUndefined::test_default_undefined - jinja2.exce...\n1 failed, 1 passed in 0.06s\n",
+        "seconds": 0.4084,
+        "counts": {
+          "failed": 1,
+          "passed": 1
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n_____________________ TestUndefined.test_default_undefined _____________________\ntests/test_api.py:319: in test_default_undefined\n    assert env.from_string(\"{{ 'foo' in missing }}\").render() == \"False\"\nsrc/jinja2/environment.py:1304: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:925: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<template>:1: in top-level template code\n    ???\nE   jinja2.exceptions.UndefinedError: 'missing' is undefined\n=========================== short test summary info ============================\nFAILED tests/test_api.py::TestUndefined::test_default_undefined - jinja2.exce...\n1 failed, 1 passed in 0.06s\n",
+        "seconds": 0.4051,
+        "counts": {
+          "failed": 1,
+          "passed": 1
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": "..                                                                       [100%]\n2 passed in 0.03s\n",
+        "seconds": 0.3524,
+        "counts": {
+          "passed": 2
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": "..                                                                       [100%]\n2 passed in 0.03s\n",
+        "seconds": 0.3539,
+        "counts": {
+          "passed": 2
+        }
+      },
+      {
+        "phase": "public_fixed",
+        "code": 0,
+        "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+        "seconds": 0.461,
+        "counts": {
+          "passed": 12
+        }
+      }
+    ]
+  ],
+  [
+    "jinja-07",
+    true,
+    [
+      {
+        "phase": "public_parent",
+        "code": 0,
+        "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+        "seconds": 0.4591,
+        "counts": {
+          "passed": 12
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n__________________________ test_filters_deterministic __________________________\ntests/test_compile.py:17: in test_filters_deterministic\n    assert found == expect\nE   assert [\"filters['fi...lter1']\", ...] == [\"filters['fi...lter5']\", ...]\nE     At index 0 diff: \"filters['filter5']\" != \"filters['filter0']\"\nE     Use -v to get more diff\n__________________ test_import_as_with_context_deterministic ___________________\ntests/test_compile.py:28: in test_import_as_with_context_deterministic\n    assert found == expect\nE   assert [\"'bar1': \", ...bar0': \", ...] == [\"'bar0': \", ...bar5': \", ...]\nE     At index 0 diff: \"'bar1': \" != \"'bar0': \"\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_compile.py::test_filters_deterministic - assert [\"filters['...\nFAILED tests/test_compile.py::test_import_as_with_context_deterministic - ass...\n2 failed in 0.02s\n",
+        "seconds": 0.3517,
+        "counts": {
+          "failed": 2
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n__________________________ test_filters_deterministic __________________________\ntests/test_compile.py:17: in test_filters_deterministic\n    assert found == expect\nE   assert [\"filters['fi...lter1']\", ...] == [\"filters['fi...lter5']\", ...]\nE     At index 0 diff: \"filters['filter5']\" != \"filters['filter0']\"\nE     Use -v to get more diff\n__________________ test_import_as_with_context_deterministic ___________________\ntests/test_compile.py:28: in test_import_as_with_context_deterministic\n    assert found == expect\nE   assert [\"'bar1': \", ...bar0': \", ...] == [\"'bar0': \", ...bar5': \", ...]\nE     At index 0 diff: \"'bar1': \" != \"'bar0': \"\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_compile.py::test_filters_deterministic - assert [\"filters['...\nFAILED tests/test_compile.py::test_import_as_with_context_deterministic - ass...\n2 failed in 0.02s\n",
+        "seconds": 0.3485,
+        "counts": {
+          "failed": 2
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": "..                                                                       [100%]\n2 passed in 0.01s\n",
+        "seconds": 0.3543,
+        "counts": {
+          "passed": 2
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": "..                                                                       [100%]\n2 passed in 0.01s\n",
+        "seconds": 0.3527,
+        "counts": {
+          "passed": 2
+        }
+      },
+      {
+        "phase": "public_fixed",
+        "code": 0,
+        "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+        "seconds": 0.4642,
+        "counts": {
+          "passed": 12
+        }
+      }
+    ]
+  ],
+  [
+    "jinja-08",
+    true,
+    [
+      {
+        "phase": "public_parent",
+        "code": 0,
+        "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+        "seconds": 0.4573,
+        "counts": {
+          "passed": 12
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________________ TestBug.test_nested_loop_scoping _______________________\ntests/test_regression.py:750: in test_nested_loop_scoping\n    tmpl = env.from_string(\nsrc/jinja2/environment.py:1092: in from_string\n    return cls.from_code(self, self.compile(source), gs, None)\nsrc/jinja2/environment.py:750: in compile\n    source = self._generate(source, name, filename, defer_init=defer_init)\nsrc/jinja2/environment.py:678: in _generate\n    return generate(  # type: ignore\nsrc/jinja2/compiler.py:117: in generate\n    generator.visit(node)\nsrc/jinja2/visitor.py:40: in visit\n    return f(node, *args, **kwargs)\nsrc/jinja2/compiler.py:888: in visit_Template\n    self.blockvisit(node.body, frame)\nsrc/jinja2/compiler.py:449: in blockvisit\n    self.visit(node, frame)\nsrc/jinja2/visitor.py:40: in visit\n    return f(node, *args, **kwargs)\nsrc/jinja2/compiler.py:1582: in visit_AssignBlock\n    self.pop_assign_tracking(frame)\nsrc/jinja2/compiler.py:813: in pop_assign_tracking\n    ref = frame.symbols.ref(name)\nsrc/jinja2/idtracking.py:80: in ref\n    raise AssertionError(\nE   AssertionError: Tried to resolve a name to a reference that was unknown to the frame ('x')\n=========================== short test summary info ============================\nFAILED tests/test_regression.py::TestBug::test_nested_loop_scoping - Assertio...\n1 failed in 0.10s\n",
+        "seconds": 0.4954,
+        "counts": {
+          "failed": 1
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________________ TestBug.test_nested_loop_scoping _______________________\ntests/test_regression.py:750: in test_nested_loop_scoping\n    tmpl = env.from_string(\nsrc/jinja2/environment.py:1092: in from_string\n    return cls.from_code(self, self.compile(source), gs, None)\nsrc/jinja2/environment.py:750: in compile\n    source = self._generate(source, name, filename, defer_init=defer_init)\nsrc/jinja2/environment.py:678: in _generate\n    return generate(  # type: ignore\nsrc/jinja2/compiler.py:117: in generate\n    generator.visit(node)\nsrc/jinja2/visitor.py:40: in visit\n    return f(node, *args, **kwargs)\nsrc/jinja2/compiler.py:888: in visit_Template\n    self.blockvisit(node.body, frame)\nsrc/jinja2/compiler.py:449: in blockvisit\n    self.visit(node, frame)\nsrc/jinja2/visitor.py:40: in visit\n    return f(node, *args, **kwargs)\nsrc/jinja2/compiler.py:1582: in visit_AssignBlock\n    self.pop_assign_tracking(frame)\nsrc/jinja2/compiler.py:813: in pop_assign_tracking\n    ref = frame.symbols.ref(name)\nsrc/jinja2/idtracking.py:80: in ref\n    raise AssertionError(\nE   AssertionError: Tried to resolve a name to a reference that was unknown to the frame ('x')\n=========================== short test summary info ============================\nFAILED tests/test_regression.py::TestBug::test_nested_loop_scoping - Assertio...\n1 failed in 0.09s\n",
+        "seconds": 0.4554,
+        "counts": {
+          "failed": 1
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.02s\n",
+        "seconds": 0.3983,
+        "counts": {
+          "passed": 1
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": ".                                                                        [100%]\n1 passed in 0.02s\n",
+        "seconds": 0.3491,
+        "counts": {
+          "passed": 1
+        }
+      },
+      {
+        "phase": "public_fixed",
+        "code": 0,
+        "output": "............                                                             [100%]\n12 passed in 0.10s\n",
+        "seconds": 0.4637,
+        "counts": {
+          "passed": 12
+        }
+      }
+    ]
+  ],
+  [
+    "jinja-09",
+    true,
+    [
+      {
+        "phase": "public_parent",
+        "code": 0,
+        "output": "............                                                             [100%]\n12 passed in 0.10s\n",
+        "seconds": 0.5156,
+        "counts": {
+          "passed": 12
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n________________________ test_unicode_whitespace[\\x0c] _________________________\ntests/test_regression.py:754: in test_unicode_whitespace\n    assert tmpl.render() == content\nE   AssertionError: assert 'Lorem ipsum\\n\\n\\nMore text' == 'Lorem ipsum\\n\\x0c\\nMore text'\nE       Lorem ipsum\nE     - \f\nE     + \nE       \nE       More text\n________________________ test_unicode_whitespace[\\x85] _________________________\ntests/test_regression.py:754: in test_unicode_whitespace\n    assert tmpl.render() == content\nE   AssertionError: assert 'Lorem ipsum\\n\\n\\nMore text' == 'Lorem ipsum\\n\\x85\\nMore text'\nE       Lorem ipsum\nE     - \nE     + \nE       \nE       More text\n=========================== short test summary info ============================\nFAILED tests/test_regression.py::test_unicode_whitespace[\\x0c] - AssertionErr...\nFAILED tests/test_regression.py::test_unicode_whitespace[\\x85] - AssertionErr...\n2 failed in 0.03s\n",
+        "seconds": 0.4052,
+        "counts": {
+          "failed": 2
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n________________________ test_unicode_whitespace[\\x0c] _________________________\ntests/test_regression.py:754: in test_unicode_whitespace\n    assert tmpl.render() == content\nE   AssertionError: assert 'Lorem ipsum\\n\\n\\nMore text' == 'Lorem ipsum\\n\\x0c\\nMore text'\nE       Lorem ipsum\nE     - \f\nE     + \nE       \nE       More text\n________________________ test_unicode_whitespace[\\x85] _________________________\ntests/test_regression.py:754: in test_unicode_whitespace\n    assert tmpl.render() == content\nE   AssertionError: assert 'Lorem ipsum\\n\\n\\nMore text' == 'Lorem ipsum\\n\\x85\\nMore text'\nE       Lorem ipsum\nE     - \nE     + \nE       \nE       More text\n=========================== short test summary info ============================\nFAILED tests/test_regression.py::test_unicode_whitespace[\\x0c] - AssertionErr...\nFAILED tests/test_regression.py::test_unicode_whitespace[\\x85] - AssertionErr...\n2 failed in 0.04s\n",
+        "seconds": 0.4036,
+        "counts": {
+          "failed": 2
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": "..                                                                       [100%]\n2 passed in 0.02s\n",
+        "seconds": 0.3518,
+        "counts": {
+          "passed": 2
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": "..                                                                       [100%]\n2 passed in 0.02s\n",
+        "seconds": 0.3532,
+        "counts": {
+          "passed": 2
+        }
+      },
+      {
+        "phase": "public_fixed",
+        "code": 0,
+        "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+        "seconds": 0.4546,
+        "counts": {
+          "passed": 12
+        }
+      }
+    ]
+  ],
+  [
+    "jinja-10",
+    true,
+    [
+      {
+        "phase": "public_parent",
+        "code": 0,
+        "output": "............                                                             [100%]\n12 passed in 0.11s\n",
+        "seconds": 0.5015,
+        "counts": {
+          "passed": 12
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_________________________ TestBug.test_cached_extends __________________________\ntests/test_regression.py:730: in test_cached_extends\n    assert tmpl.render() == \"42\"\nE   AssertionError: assert '' == '42'\nE     - 42\n_________________________ TestBug.test_cached_includes _________________________\ntests/test_regression.py:746: in test_cached_includes\n    assert tmpl.render() == \"42\"\nE   AssertionError: assert '' == '42'\nE     - 42\n=========================== short test summary info ============================\nFAILED tests/test_regression.py::TestBug::test_cached_extends - AssertionErro...\nFAILED tests/test_regression.py::TestBug::test_cached_includes - AssertionErr...\n2 failed in 0.04s\n",
+        "seconds": 0.4051,
+        "counts": {
+          "failed": 2
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_________________________ TestBug.test_cached_extends __________________________\ntests/test_regression.py:730: in test_cached_extends\n    assert tmpl.render() == \"42\"\nE   AssertionError: assert '' == '42'\nE     - 42\n_________________________ TestBug.test_cached_includes _________________________\ntests/test_regression.py:746: in test_cached_includes\n    assert tmpl.render() == \"42\"\nE   AssertionError: assert '' == '42'\nE     - 42\n=========================== short test summary info ============================\nFAILED tests/test_regression.py::TestBug::test_cached_extends - AssertionErro...\nFAILED tests/test_regression.py::TestBug::test_cached_includes - AssertionErr...\n2 failed in 0.04s\n",
+        "seconds": 0.3991,
+        "counts": {
+          "failed": 2
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": "..                                                                       [100%]\n2 passed in 0.02s\n",
+        "seconds": 0.3522,
+        "counts": {
+          "passed": 2
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": "..                                                                       [100%]\n2 passed in 0.02s\n",
+        "seconds": 0.3529,
+        "counts": {
+          "passed": 2
+        }
+      },
+      {
+        "phase": "public_fixed",
+        "code": 0,
+        "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+        "seconds": 0.4522,
+        "counts": {
+          "passed": 12
+        }
+      }
+    ]
+  ],
+  [
+    "jinja-11",
+    true,
+    [
+      {
+        "phase": "public_parent",
+        "code": 0,
+        "output": "............                                                             [100%]\n12 passed in 0.10s\n",
+        "seconds": 0.4581,
+        "counts": {
+          "passed": 12
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "FFF                                                                      [100%]\n=================================== FAILURES ===================================\n___________________________ test_custom_async_filter ___________________________\ntests/test_asyncfilters.py:235: in test_custom_async_filter\n    assert out == \"static dynamic\"\nE   AssertionError: assert '<coroutine o...4540> dynamic' == 'static dynamic'\nE     - static dynamic\nE     + <coroutine object test_custom_async_filter.<locals>.customfilter at 0x10a164540> dynamic\n________________ test_custom_async_iteratable_filter[<lambda>0] ________________\ntests/test_asyncfilters.py:253: in test_custom_async_iteratable_filter\n    assert out == \"0,1,2 .. 3,4,5\"\nE   AssertionError: assert '0,1,2 .. <co... 0x10a28b0c0>' == '0,1,2 .. 3,4,5'\nE     - 0,1,2 .. 3,4,5\nE     + 0,1,2 .. <coroutine object test_custom_async_iteratable_filter.<locals>.customfilter at 0x10a28b0c0>\n________________ test_custom_async_iteratable_filter[<lambda>1] ________________\ntests/test_asyncfilters.py:253: in test_custom_async_iteratable_filter\n    assert out == \"0,1,2 .. 3,4,5\"\nE   AssertionError: assert '0,1,2 .. <co... 0x10a28b640>' == '0,1,2 .. 3,4,5'\nE     - 0,1,2 .. 3,4,5\nE     + 0,1,2 .. <coroutine object test_custom_async_iteratable_filter.<locals>.customfilter at 0x10a28b640>\n=============================== warnings summary ===============================\ntests/test_asyncfilters.py::test_custom_async_filter\n  src/jinja2/compiler.py:1317: RuntimeWarning: coroutine 'test_custom_async_filter.<locals>.customfilter' was never awaited\n    const = self._output_child_to_const(child, frame, finalize)\n  Enable tracemalloc to get traceback where the object was allocated.\n  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.\n\ntests/test_asyncfilters.py::test_custom_async_iteratable_filter[<lambda>0]\ntests/test_asyncfilters.py::test_custom_async_iteratable_filter[<lambda>1]\n  src/jinja2/compiler.py:1317: RuntimeWarning: coroutine 'test_custom_async_iteratable_filter.<locals>.customfilter' was never awaited\n    const = self._output_child_to_const(child, frame, finalize)\n  Enable tracemalloc to get traceback where the object was allocated.\n  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED tests/test_asyncfilters.py::test_custom_async_filter - AssertionError:...\nFAILED tests/test_asyncfilters.py::test_custom_async_iteratable_filter[<lambda>0]\nFAILED tests/test_asyncfilters.py::test_custom_async_iteratable_filter[<lambda>1]\n3 failed, 3 warnings in 0.07s\n",
+        "seconds": 0.407,
+        "counts": {
+          "failed": 3
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "FFF                                                                      [100%]\n=================================== FAILURES ===================================\n___________________________ test_custom_async_filter ___________________________\ntests/test_asyncfilters.py:235: in test_custom_async_filter\n    assert out == \"static dynamic\"\nE   AssertionError: assert '<coroutine o...0540> dynamic' == 'static dynamic'\nE     - static dynamic\nE     + <coroutine object test_custom_async_filter.<locals>.customfilter at 0x10aac0540> dynamic\n________________ test_custom_async_iteratable_filter[<lambda>0] ________________\ntests/test_asyncfilters.py:253: in test_custom_async_iteratable_filter\n    assert out == \"0,1,2 .. 3,4,5\"\nE   AssertionError: assert '0,1,2 .. <co... 0x10abe70c0>' == '0,1,2 .. 3,4,5'\nE     - 0,1,2 .. 3,4,5\nE     + 0,1,2 .. <coroutine object test_custom_async_iteratable_filter.<locals>.customfilter at 0x10abe70c0>\n________________ test_custom_async_iteratable_filter[<lambda>1] ________________\ntests/test_asyncfilters.py:253: in test_custom_async_iteratable_filter\n    assert out == \"0,1,2 .. 3,4,5\"\nE   AssertionError: assert '0,1,2 .. <co... 0x10abe7640>' == '0,1,2 .. 3,4,5'\nE     - 0,1,2 .. 3,4,5\nE     + 0,1,2 .. <coroutine object test_custom_async_iteratable_filter.<locals>.customfilter at 0x10abe7640>\n=============================== warnings summary ===============================\ntests/test_asyncfilters.py::test_custom_async_filter\n  src/jinja2/compiler.py:1317: RuntimeWarning: coroutine 'test_custom_async_filter.<locals>.customfilter' was never awaited\n    const = self._output_child_to_const(child, frame, finalize)\n  Enable tracemalloc to get traceback where the object was allocated.\n  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.\n\ntests/test_asyncfilters.py::test_custom_async_iteratable_filter[<lambda>0]\ntests/test_asyncfilters.py::test_custom_async_iteratable_filter[<lambda>1]\n  src/jinja2/compiler.py:1317: RuntimeWarning: coroutine 'test_custom_async_iteratable_filter.<locals>.customfilter' was never awaited\n    const = self._output_child_to_const(child, frame, finalize)\n  Enable tracemalloc to get traceback where the object was allocated.\n  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED tests/test_asyncfilters.py::test_custom_async_filter - AssertionError:...\nFAILED tests/test_asyncfilters.py::test_custom_async_iteratable_filter[<lambda>0]\nFAILED tests/test_asyncfilters.py::test_custom_async_iteratable_filter[<lambda>1]\n3 failed, 3 warnings in 0.07s\n",
+        "seconds": 0.408,
+        "counts": {
+          "failed": 3
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": "...                                                                      [100%]\n3 passed in 0.05s\n",
+        "seconds": 0.4059,
+        "counts": {
+          "passed": 3
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": "...                                                                      [100%]\n3 passed in 0.05s\n",
+        "seconds": 0.3931,
+        "counts": {
+          "passed": 3
+        }
+      },
+      {
+        "phase": "public_fixed",
+        "code": 0,
+        "output": "............                                                             [100%]\n12 passed in 0.08s\n",
+        "seconds": 0.4022,
+        "counts": {
+          "passed": 12
+        }
+      }
+    ]
+  ],
+  [
+    "jinja-12",
+    true,
+    [
+      {
+        "phase": "public_parent",
+        "code": 0,
+        "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+        "seconds": 0.406,
+        "counts": {
+          "passed": 12
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n__________________________ test_getitem_after_filter ___________________________\ntests/test_async.py:651: in test_getitem_after_filter\n    out = t.render(a=range(3))\nsrc/jinja2/environment.py:1281: in render\n    return loop.run_until_complete(self.render_async(*args, **kwargs))\n/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py:642: in run_until_complete\n    return future.result()\nsrc/jinja2/environment.py:1314: in render_async\n    return self.environment.handle_exception()\nsrc/jinja2/environment.py:926: in handle_exception\n    raise rewrite_traceback_stack(source=source)\nsrc/jinja2/environment.py:1311: in <listcomp>\n    [n async for n in self.root_render_func(ctx)]  # type: ignore\n<template>:1: in top-level template code\n    ???\nE   TypeError: 'coroutine' object is not subscriptable\n___________________________ test_getitem_after_call ____________________________\ntests/test_async.py:659: in test_getitem_after_call\n    out = t.render(a=range(3))\nsrc/jinja2/environment.py:1281: in render\n    return loop.run_until_complete(self.render_async(*args, **kwargs))\n/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py:642: in run_until_complete\n    return future.result()\nsrc/jinja2/environment.py:1314: in render_async\n    return self.environment.handle_exception()\nsrc/jinja2/environment.py:926: in handle_exception\n    raise rewrite_traceback_stack(source=source)\nsrc/jinja2/environment.py:1311: in <listcomp>\n    [n async for n in self.root_render_func(ctx)]  # type: ignore\n<template>:1: in top-level template code\n    ???\nE   TypeError: 'coroutine' object is not subscriptable\n=============================== warnings summary ===============================\ntests/test_async.py::test_getitem_after_filter\n  <template>:18: RuntimeWarning: coroutine 'auto_await' was never awaited\n  Enable tracemalloc to get traceback where the object was allocated.\n  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.\n\ntests/test_async.py::test_getitem_after_call\n  <template>:13: RuntimeWarning: coroutine 'auto_await' was never awaited\n  Enable tracemalloc to get traceback where the object was allocated.\n  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED tests/test_async.py::test_getitem_after_filter - TypeError: 'coroutine...\nFAILED tests/test_async.py::test_getitem_after_call - TypeError: 'coroutine' ...\n2 failed, 2 warnings in 0.12s\n",
+        "seconds": 0.4585,
+        "counts": {
+          "failed": 2
+        }
+      },
+      {
+        "phase": "red",
+        "code": 1,
+        "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n__________________________ test_getitem_after_filter ___________________________\ntests/test_async.py:651: in test_getitem_after_filter\n    out = t.render(a=range(3))\nsrc/jinja2/environment.py:1281: in render\n    return loop.run_until_complete(self.render_async(*args, **kwargs))\n/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py:642: in run_until_complete\n    return future.result()\nsrc/jinja2/environment.py:1314: in render_async\n    return self.environment.handle_exception()\nsrc/jinja2/environment.py:926: in handle_exception\n    raise rewrite_traceback_stack(source=source)\nsrc/jinja2/environment.py:1311: in <listcomp>\n    [n async for n in self.root_render_func(ctx)]  # type: ignore\n<template>:1: in top-level template code\n    ???\nE   TypeError: 'coroutine' object is not subscriptable\n___________________________ test_getitem_after_call ____________________________\ntests/test_async.py:659: in test_getitem_after_call\n    out = t.render(a=range(3))\nsrc/jinja2/environment.py:1281: in render\n    return loop.run_until_complete(self.render_async(*args, **kwargs))\n/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py:642: in run_until_complete\n    return future.result()\nsrc/jinja2/environment.py:1314: in render_async\n    return self.environment.handle_exception()\nsrc/jinja2/environment.py:926: in handle_exception\n    raise rewrite_traceback_stack(source=source)\nsrc/jinja2/environment.py:1311: in <listcomp>\n    [n async for n in self.root_render_func(ctx)]  # type: ignore\n<template>:1: in top-level template code\n    ???\nE   TypeError: 'coroutine' object is not subscriptable\n=============================== warnings summary ===============================\ntests/test_async.py::test_getitem_after_filter\n  <template>:18: RuntimeWarning: coroutine 'auto_await' was never awaited\n  Enable tracemalloc to get traceback where the object was allocated.\n  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.\n\ntests/test_async.py::test_getitem_after_call\n  <template>:13: RuntimeWarning: coroutine 'auto_await' was never awaited\n  Enable tracemalloc to get traceback where the object was allocated.\n  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED tests/test_async.py::test_getitem_after_filter - TypeError: 'coroutine...\nFAILED tests/test_async.py::test_getitem_after_call - TypeError: 'coroutine' ...\n2 failed, 2 warnings in 0.12s\n",
+        "seconds": 0.4542,
+        "counts": {
+          "failed": 2
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": "..                                                                       [100%]\n2 passed in 0.05s\n",
+        "seconds": 0.3528,
+        "counts": {
+          "passed": 2
+        }
+      },
+      {
+        "phase": "green",
+        "code": 0,
+        "output": "..                                                                       [100%]\n2 passed in 0.05s\n",
+        "seconds": 0.3475,
+        "counts": {
+          "passed": 2
+        }
+      },
+      {
+        "phase": "public_fixed",
+        "code": 0,
+        "output": "............                                                             [100%]\n12 passed in 0.08s\n",
+        "seconds": 0.4062,
+        "counts": {
+          "passed": 12
+        }
+      }
+    ]
+  ]
+]

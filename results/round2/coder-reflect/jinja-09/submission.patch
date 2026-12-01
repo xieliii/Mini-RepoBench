@@ -1,0 +1,13 @@
+diff --git a/src/jinja2/lexer.py b/src/jinja2/lexer.py
+index d992f0d..11ba60b 100644
+--- a/src/jinja2/lexer.py
++++ b/src/jinja2/lexer.py
+@@ -684,7 +684,7 @@ class Lexer:
+                     if isinstance(tokens, OptionalLStrip):
+                         # Rule supports lstrip. Match will look like
+                         # text, block type, whitespace control, type, control, ...
+-                        text = groups[0]
++    text = groups[0].replace('\u000b', '').replace('\u000c', '')
+ 
+                         # Skipping the text and first type, every other group is the
+                         # whitespace control for each type. One of the groups will be

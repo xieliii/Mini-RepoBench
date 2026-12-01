@@ -1,0 +1,41 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index 939ad81..30b684d 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -2730,7 +2730,7 @@ class Option(Parameter):
+             if show_default_is_str:
+                 default_string = f"({self.show_default})"
+             elif isinstance(default_value, (list, tuple)):
+-                default_string = ", ".join(str(d) for d in default_value)
++    default_string = ', '.join(str(d) for d in default_value) if default_value is not None else ''
+             elif inspect.isfunction(default_value):
+                 default_string = _("(dynamic)")
+             elif self.is_bool_flag and self.secondary_opts:
+diff --git a/src/click/parser.py b/src/click/parser.py
+index 2d5a2ed..d115ec7 100644
+--- a/src/click/parser.py
++++ b/src/click/parser.py
+@@ -464,7 +464,9 @@ class OptionParser:
+         nargs = option.nargs
+ 
+         if len(state.rargs) < nargs:
+-            if option.obj._flag_needs_value:
++            if option.obj._flag_needs_value and state.rargs and state.rargs[0] == '':
++                value = _flag_needs_value
++            else:
+                 # Option allows omitting the value.
+                 value = _flag_needs_value
+             else:
+diff --git a/src/click/types.py b/src/click/types.py
+index 3a78a3a..4a4b649 100644
+--- a/src/click/types.py
++++ b/src/click/types.py
+@@ -123,7 +123,7 @@ class ParamType:
+         then leading and trailing whitespace is ignored.  Otherwise, leading
+         and trailing splitters usually lead to empty items being included.
+         """
+-        return (rv or "").split(self.envvar_list_splitter)
++        return (rv or '').split(self.envvar_list_splitter) if rv != '' else []
+ 
+     def fail(
+         self,

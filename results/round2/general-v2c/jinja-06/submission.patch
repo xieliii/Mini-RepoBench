@@ -1,0 +1,40 @@
+diff --git a/src/jinja2/runtime.py b/src/jinja2/runtime.py
+index 87bb132..2ea652f 100644
+--- a/src/jinja2/runtime.py
++++ b/src/jinja2/runtime.py
+@@ -1025,7 +1025,6 @@ class ChainableUndefined(Undefined):
+     .. versionadded:: 2.11.0
+     """
+ 
+-    __slots__ = ()
+ 
+     def __html__(self) -> str:
+         return str(self)
+@@ -1085,12 +1084,14 @@ class StrictUndefined(Undefined):
+     >>> foo + 42
+     Traceback (most recent call last):
+       ...
+-    jinja2.exceptions.UndefinedError: 'foo' is undefined
+-    """
+ 
+-    __slots__ = ()
+-    __iter__ = __str__ = __len__ = Undefined._fail_with_undefined_error
+-    __eq__ = __ne__ = __bool__ = __hash__ = Undefined._fail_with_undefined_error
++    __iter__ = Undefined._fail_with_undefined_error
++    __str__ = Undefined._fail_with_undefined_error
++    __len__ = Undefined._fail_with_undefined_error
++    __eq__ = Undefined._fail_with_undefined_error
++    __ne__ = Undefined._fail_with_undefined_error
++    __bool__ = Undefined._fail_with_undefined_error
++    __hash__ = Undefined._fail_with_undefined_error
+ 
+ 
+ # Remove slots attributes, after the metaclass is applied they are
+@@ -1099,5 +1100,5 @@ del (
+     Undefined.__slots__,
+     ChainableUndefined.__slots__,
+     DebugUndefined.__slots__,
+-    StrictUndefined.__slots__,
+-)
++        )
++    }

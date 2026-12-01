@@ -1,0 +1,16 @@
+diff --git a/src/click/parser.py b/src/click/parser.py
+index c713a24..6d2e116 100644
+--- a/src/click/parser.py
++++ b/src/click/parser.py
+@@ -234,8 +234,9 @@ class Argument:
+                 )
+ 
+         if self.nargs == -1 and self.obj.envvar is not None:
+-            value = None
+-
++            value = self.get_env_value(self.obj.envvar)
++            if value is None:
++                value = None
+         state.opts[self.dest] = value  # type: ignore
+         state.order.append(self.obj)
+ 

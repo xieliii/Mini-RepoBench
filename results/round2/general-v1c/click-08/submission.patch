@@ -1,0 +1,13 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index 263a5ff..4077a5c 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -2116,7 +2116,7 @@ class Parameter:
+         """
+         return {
+             "name": self.name,
+-            "param_type_name": self.param_type_name,
++            "param_type_name": self.param_type_name or 'UnknownType', type=self.type.to_info_dict()}, type=self.type.to_info_dict()}, type=self.type.to_info_dict()},
+             "opts": self.opts,
+             "secondary_opts": self.secondary_opts,
+             "type": self.type.to_info_dict(),

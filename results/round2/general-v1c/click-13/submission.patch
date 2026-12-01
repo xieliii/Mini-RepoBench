@@ -1,0 +1,12 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index ab325b2..a8f55ae 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -1895,6 +1895,7 @@ class CommandCollection(MultiCommand):
+         super().__init__(name, **attrs)
+         #: The list of registered multi commands.
+         self.sources: t.List[MultiCommand] = sources or []
++        self.sources = sources or []
+ 
+     def add_source(self, multi_cmd: MultiCommand) -> None:
+         """Adds a new multi command to the chain dispatcher."""

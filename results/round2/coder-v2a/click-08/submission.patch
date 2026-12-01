@@ -1,0 +1,13 @@
+diff --git a/src/click/types.py b/src/click/types.py
+index aab0656..936a00e 100644
+--- a/src/click/types.py
++++ b/src/click/types.py
+@@ -41,7 +41,7 @@ class ParamType:
+     arity: t.ClassVar[int] = 1
+ 
+     #: the descriptive name of this type
+-    name: str
++    name: t.Optional[str] = None
+ 
+     #: if a list of this type is expected and the value is pulled from a
+     #: string environment variable, this is what splits it up.  `None`

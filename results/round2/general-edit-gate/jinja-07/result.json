@@ -1,0 +1,41 @@
+{
+  "arm": "general-edit-gate",
+  "case": "jinja-07",
+  "elapsed_seconds": 20.779519749979954,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 2
+      },
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n__________________________ test_filters_deterministic __________________________\ntests/test_compile.py:17: in test_filters_deterministic\n    assert found == expect\nE   assert [\"filters['fi...lter1']\", ...] == [\"filters['fi...lter5']\", ...]\nE     At index 0 diff: \"filters['filter5']\" != \"filters['filter0']\"\nE     Use -v to get more diff\n__________________ test_import_as_with_context_deterministic ___________________\ntests/test_compile.py:28: in test_import_as_with_context_deterministic\n    assert found == expect\nE   assert [\"'bar1': \", ...bar0': \", ...] == [\"'bar0': \", ...bar5': \", ...]\nE     At index 0 diff: \"'bar1': \" != \"'bar0': \"\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_compile.py::test_filters_deterministic - assert [\"filters['...\nFAILED tests/test_compile.py::test_import_as_with_context_deterministic - ass...\n2 failed in 0.02s\n",
+      "seconds": 0.3479
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 12
+      },
+      "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+      "seconds": 0.4096
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T02:12:48.867448+00:00",
+  "submission_sha256": "e8191d6ea98fb4fd60a418f04a64343c77760973b0650eae72b1ba5e39208045",
+  "summary": {
+    "changed_paths": [
+      "src/jinja2/environment.py"
+    ],
+    "gate_checks": 3,
+    "input_tokens": 25243,
+    "output_tokens": 346,
+    "reflection_count": 0,
+    "seconds": 19.8821,
+    "status": "submitted",
+    "tokens": 25589,
+    "turns": 24
+  },
+  "trajectory_sha256": "02e6a1b352092e1e4945ee0424aa69f83257dc1179d2c6608f095949783ac60b"
+}

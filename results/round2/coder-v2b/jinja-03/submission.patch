@@ -1,0 +1,20 @@
+diff --git a/src/jinja2/async_utils.py b/src/jinja2/async_utils.py
+index 35e6cb1..cc4cb88 100644
+--- a/src/jinja2/async_utils.py
++++ b/src/jinja2/async_utils.py
+@@ -24,14 +24,9 @@ def async_variant(normal_func):  # type: ignore
+                 return t.cast(bool, args[0].environment.is_async)
+ 
+         @wraps(normal_func)
+-        def wrapper(*args, **kwargs):  # type: ignore
+-            b = is_async(args)
+-
+-            if need_eval_context:
+-                args = args[1:]
+ 
+             if b:
+-                return async_func(*args, **kwargs)
++                return await async_func(*args, **kwargs)
+ 
+             return normal_func(*args, **kwargs)
+ 

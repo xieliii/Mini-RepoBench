@@ -1,0 +1,13 @@
+diff --git a/src/jinja2/environment.py b/src/jinja2/environment.py
+index 8a831db..b261e30 100644
+--- a/src/jinja2/environment.py
++++ b/src/jinja2/environment.py
+@@ -820,7 +820,7 @@ class Environment:
+         Each template returned will be compiled to the target folder or
+         zipfile.
+ 
+-        By default template compilation errors are ignored.  In case a
++        By default template compilation errors are ignored. To ensure consistent compilation order across processes, we enforce a deterministic compilation order.
+         log function is provided, errors are logged.  If you want template
+         syntax errors to abort the compilation you can set `ignore_errors`
+         to `False` and you will get an exception on syntax errors.

@@ -1,0 +1,13 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index 9a5f88a..a010fe8 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -1088,7 +1088,7 @@ class BaseCommand:
+                     ctx.exit()
+             except (EOFError, KeyboardInterrupt):
+                 echo(file=sys.stderr)
+-                raise Abort() from None
++                raise Abort()
+             except ClickException as e:
+                 if not standalone_mode:
+                     raise

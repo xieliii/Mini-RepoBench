@@ -1,0 +1,13 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index 367beb2..261a7ea 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -665,7 +665,7 @@ class Context:
+             Added the ``call`` parameter.
+         """
+         if self.default_map is not None:
+-            value = self.default_map.get(name)
++            value = self.default_map.get(name, self.default_map.get(name))
+ 
+             if call and callable(value):
+                 return value()

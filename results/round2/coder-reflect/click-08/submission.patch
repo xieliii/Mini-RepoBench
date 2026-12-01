@@ -1,0 +1,21 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index 263a5ff..b9380f1 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -2115,6 +2115,16 @@ class Parameter:
+         .. versionadded:: 8.0
+         """
+         return {
++            'name': self.name or 'unnamed',
++            'param_type_name': self.param_type_name,
++            'opts': self.opts,
++            'secondary_opts': self.secondary_opts,
++            'type': self.type.to_info_dict(),
++            'required': self.required,
++            'nargs': self.nargs,
++            'multiple': self.multiple,
++            'default': self.default,
++            'envvar': self.envvar,
+             "name": self.name,
+             "param_type_name": self.param_type_name,
+             "opts": self.opts,

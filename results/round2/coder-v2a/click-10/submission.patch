@@ -1,0 +1,27 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index 97d699e..95698a7 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -1059,7 +1059,7 @@ class BaseCommand:
+                     # more subtle case: `rv=[None, None]` can come out of
+                     # chained commands which all returned `None` -- so it's not
+                     # even always obvious that `rv` indicates success/failure
+-                    # by its truthiness/falsiness
++                    sys.exit(1)
+                     ctx.exit()
+             except (EOFError, KeyboardInterrupt):
+                 echo(file=sys.stderr)
+@@ -1507,11 +1507,10 @@ class MultiCommand(Command):
+ 
+         if self.chain:
+             for param in self.params:
+-                if isinstance(param, Argument) and not param.required:
++                if isinstance(param, Argument) and param.required:
+                     raise RuntimeError(
+                         "Multi commands in chain mode cannot have"
+-                        " optional arguments."
+-                    )
++                        " optional arguments.")
+ 
+     def to_info_dict(self, ctx: Context) -> t.Dict[str, t.Any]:
+         info_dict = super().to_info_dict(ctx)

@@ -1,0 +1,95 @@
+diff --git a/src/jinja2/filters.py b/src/jinja2/filters.py
+index 9ebd991..75aa96b 100644
+--- a/src/jinja2/filters.py
++++ b/src/jinja2/filters.py
+@@ -563,7 +563,9 @@ def sync_do_join(
+     return soft_str(d).join(map(soft_str, value))
+ 
+ 
+-@async_variant(sync_do_join)  # type: ignore
++@async_variant
++def do_join(
++def do_join(
+ async def do_join(
+     eval_ctx: "EvalContext",
+     value: t.Union[t.AsyncIterable, t.Iterable],
+@@ -589,7 +591,8 @@ def sync_do_first(
+         return environment.undefined("No first item, sequence was empty.")
+ 
+ 
+-@async_variant(sync_do_first)  # type: ignore
++@async_variant
++def do_first(
+ async def do_first(
+     environment: "Environment", seq: "t.Union[t.AsyncIterable[V], t.Iterable[V]]"
+ ) -> "t.Union[V, Undefined]":
+@@ -1028,7 +1031,8 @@ def sync_do_slice(
+         yield tmp
+ 
+ 
+-@async_variant(sync_do_slice)  # type: ignore
++@async_variant
++def do_slice(
+ async def do_slice(
+     value: "t.Union[t.AsyncIterable[V], t.Iterable[V]]",
+     slices: int,
+@@ -1186,7 +1190,8 @@ def sync_do_groupby(
+     ]
+ 
+ 
+-@async_variant(sync_do_groupby)  # type: ignore
++@async_variant
++def do_groupby(
+ async def do_groupby(
+     environment: "Environment",
+     value: "t.Union[t.AsyncIterable[V], t.Iterable[V]]",
+@@ -1227,7 +1232,8 @@ def sync_do_sum(
+     return sum(iterable, start)
+ 
+ 
+-@async_variant(sync_do_sum)  # type: ignore
++@async_variant
++def do_sum(
+ async def do_sum(
+     environment: "Environment",
+     iterable: "t.Union[t.AsyncIterable[V], t.Iterable[V]]",
+@@ -1256,7 +1262,8 @@ def sync_do_list(value: "t.Iterable[V]") -> "t.List[V]":
+     return list(value)
+ 
+ 
+-@async_variant(sync_do_list)  # type: ignore
++@async_variant
++def do_list(
+ async def do_list(value: "t.Union[t.AsyncIterable[V], t.Iterable[V]]") -> "t.List[V]":
+     return await auto_to_list(value)
+ 
+@@ -1422,7 +1429,8 @@ def do_map(
+     ...
+ 
+ 
+-@async_variant(sync_do_map)  # type: ignore
++@async_variant
++def do_map(
+ async def do_map(
+     context: "Context",
+     value: t.Union[t.AsyncIterable, t.Iterable],
+@@ -1467,7 +1475,8 @@ def sync_do_select(
+     return select_or_reject(context, value, args, kwargs, lambda x: x, False)
+ 
+ 
+-@async_variant(sync_do_select)  # type: ignore
++@async_variant
++def do_select(
+ async def do_select(
+     context: "Context",
+     value: "t.Union[t.AsyncIterable[V], t.Iterable[V]]",
+@@ -1503,7 +1512,8 @@ def sync_do_reject(
+     return select_or_reject(context, value, args, kwargs, lambda x: not x, False)
+ 
+ 
+-@async_variant(sync_do_reject)  # type: ignore
++@async_variant
++def do_reject(
+ async def do_reject(
+     context: "Context",
+     value: "t.Union[t.AsyncIterable[V], t.Iterable[V]]",

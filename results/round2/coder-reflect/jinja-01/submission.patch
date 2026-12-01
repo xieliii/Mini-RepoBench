@@ -1,0 +1,13 @@
+diff --git a/src/jinja2/parser.py b/src/jinja2/parser.py
+index cefce2d..db8e589 100644
+--- a/src/jinja2/parser.py
++++ b/src/jinja2/parser.py
+@@ -316,7 +316,7 @@ class Parser:
+             for body in node.body
+             for child in body.nodes  # type: ignore
+         ):
+-            self.fail("Required blocks can only contain comments or whitespace")
++            self.fail(f'Required block {node.name!r} contains meaningful content')
+ 
+         self.stream.skip_if("name:" + node.name)
+         return node

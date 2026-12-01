@@ -1,0 +1,42 @@
+{
+  "arm": "coder-v2c",
+  "case": "click-11",
+  "elapsed_seconds": 33.96511691703927,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 4,
+        "passed": 7
+      },
+      "output": "..F...FF.F.                                                              [100%]\n=================================== FAILURES ===================================\n________________ test_show_default_precedence[None-False-False] ________________\ntests/test_options.py:816: in test_show_default_precedence\n    assert (\"default:\" in help) is expect\nE   AssertionError: assert ('default:' in 'value  [default: 1]') is False\n________________ test_show_default_precedence[False-True-True] _________________\ntests/test_options.py:816: in test_show_default_precedence\n    assert (\"default:\" in help) is expect\nE   AssertionError: assert ('default:' in 'value') is True\n_________________ test_show_default_precedence[True-None-True] _________________\ntests/test_options.py:816: in test_show_default_precedence\n    assert (\"default:\" in help) is expect\nE   AssertionError: assert ('default:' in 'value') is True\n_________________ test_show_default_precedence[True-True-True] _________________\ntests/test_options.py:816: in test_show_default_precedence\n    assert (\"default:\" in help) is expect\nE   AssertionError: assert ('default:' in 'value') is True\n=========================== short test summary info ============================\nFAILED tests/test_options.py::test_show_default_precedence[None-False-False]\nFAILED tests/test_options.py::test_show_default_precedence[False-True-True]\nFAILED tests/test_options.py::test_show_default_precedence[True-None-True] - ...\nFAILED tests/test_options.py::test_show_default_precedence[True-True-True] - ...\n4 failed, 7 passed in 0.07s\n",
+      "seconds": 0.3804
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 15
+      },
+      "output": "...............                                                          [100%]\n15 passed in 0.04s\n",
+      "seconds": 0.3832
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T05:46:34.103231+00:00",
+  "submission_sha256": "e82ae195da45ca34ba41938290c892f38dd53680cdffe0ad181f5c300b7336de",
+  "summary": {
+    "changed_paths": [
+      "src/click/core.py"
+    ],
+    "gate_checks": 5,
+    "input_tokens": 21116,
+    "output_tokens": 322,
+    "reflection_count": 1,
+    "seconds": 33.053,
+    "status": "submitted",
+    "tokens": 21438,
+    "turns": 8
+  },
+  "trajectory_sha256": "28a1cfcba89758d171bfd6f3c32b55b58cc72bd82186bb6b13665cf8a4ee6da5"
+}

@@ -1,0 +1,13 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index 367beb2..b162ce5 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -2802,7 +2802,7 @@ class Option(Parameter):
+                 default_string = split_opt(
+                     (self.opts if self.default else self.secondary_opts)[0]
+                 )[1]
+-            elif self.is_bool_flag and not self.secondary_opts and not default_value:
++        elif self.is_bool_flag and not self.secondary_opts and default_value is not None:
+                 default_string = ""
+             elif default_value == "":
+                 default_string = '""'

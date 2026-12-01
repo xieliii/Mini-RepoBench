@@ -1,0 +1,42 @@
+{
+  "arm": "general-v2c",
+  "case": "click-11",
+  "elapsed_seconds": 61.77848512498895,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1,
+        "passed": 10
+      },
+      "output": "........F..                                                              [100%]\n=================================== FAILURES ===================================\n________________ test_show_default_precedence[True-False-False] ________________\ntests/test_options.py:816: in test_show_default_precedence\n    assert (\"default:\" in help) is expect\nE   AssertionError: assert ('default:' in 'value  [default: 1]') is False\n=========================== short test summary info ============================\nFAILED tests/test_options.py::test_show_default_precedence[True-False-False]\n1 failed, 10 passed in 0.05s\n",
+      "seconds": 0.3532
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 15
+      },
+      "output": "...............                                                          [100%]\n15 passed in 0.04s\n",
+      "seconds": 0.3546
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T02:24:39.959187+00:00",
+  "submission_sha256": "81a609e6a8a2c7cfc0231ba3a94b60ee6a3f4ce5261e90a215dd91ea1a29599b",
+  "summary": {
+    "changed_paths": [
+      "src/click/core.py"
+    ],
+    "gate_checks": 8,
+    "input_tokens": 88848,
+    "output_tokens": 883,
+    "reflection_count": 3,
+    "seconds": 60.903,
+    "status": "token_limit",
+    "tokens": 89731,
+    "turns": 22
+  },
+  "trajectory_sha256": "0cdc8f4e85c88d0ef239be254bf29ba0cfef1a2ebf743458ffe45dca5db3eb93"
+}

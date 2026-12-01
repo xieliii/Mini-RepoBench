@@ -1,0 +1,13 @@
+diff --git a/src/jinja2/environment.py b/src/jinja2/environment.py
+index 8a831db..cb7e7b3 100644
+--- a/src/jinja2/environment.py
++++ b/src/jinja2/environment.py
+@@ -1415,7 +1415,7 @@ class Template:
+         self,
+         vars: t.Optional[t.Dict[str, t.Any]] = None,
+         shared: bool = False,
+-        locals: t.Optional[t.Mapping[str, t.Any]] = None,
++        globals: t.Optional[t.Mapping[str, t.Any]] = None, locals: t.Optional[t.Mapping[str, t.Any]] = None,
+     ) -> "TemplateModule":
+         """As template module creation can invoke template code for
+         asynchronous executions this method must be used instead of the

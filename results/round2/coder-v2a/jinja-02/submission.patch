@@ -1,0 +1,13 @@
+diff --git a/src/jinja2/ext.py b/src/jinja2/ext.py
+index 354b406..79c9cf8 100644
+--- a/src/jinja2/ext.py
++++ b/src/jinja2/ext.py
+@@ -504,7 +504,7 @@ class InternationalizationExtension(Extension):
+                         "a translatable section can have only one pluralize section"
+                     )
+                 parser.fail(
+-                    "control structures in translatable sections are not allowed"
++                parser.fail('nested translation blocks are not allowed')
+                 )
+             elif parser.stream.eos:
+                 parser.fail("unclosed translation block")

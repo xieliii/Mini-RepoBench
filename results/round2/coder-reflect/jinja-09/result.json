@@ -1,0 +1,37 @@
+{
+  "arm": "coder-reflect",
+  "case": "jinja-09",
+  "elapsed_seconds": 123.7887607079465,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 4,
+      "counts": {},
+      "output": "/Users/shirley/Documents/ChatGPT/开源/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: IndentationError: expected an indented block (lexer.py, line 687) (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:5: in <module>\n    from jinja2 import Environment\nsrc/jinja2/__init__.py:11: in <module>\n    from .environment import Environment\nsrc/jinja2/environment.py:38: in <module>\n    from .lexer import get_lexer\nE     File \"src/jinja2/lexer.py\", line 687\nE       text = groups[0].replace('\\u000b', '').replace('\\u000c', '')\nE   IndentationError: expected an indented block\n",
+      "seconds": 0.313
+    },
+    "public": {
+      "code": 4,
+      "counts": {},
+      "output": "/Users/shirley/Documents/ChatGPT/开源/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: IndentationError: expected an indented block (lexer.py, line 687) (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:5: in <module>\n    from jinja2 import Environment\nsrc/jinja2/__init__.py:11: in <module>\n    from .environment import Environment\nsrc/jinja2/environment.py:38: in <module>\n    from .lexer import get_lexer\nE     File \"src/jinja2/lexer.py\", line 687\nE       text = groups[0].replace('\\u000b', '').replace('\\u000c', '')\nE   IndentationError: expected an indented block\n",
+      "seconds": 0.3328
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T05:24:17.001946+00:00",
+  "submission_sha256": "1d924eddf154c182693178ad45c7b846142be8a6e9cf3f7ae3c82a204e4333d5",
+  "summary": {
+    "changed_paths": [
+      "src/jinja2/lexer.py"
+    ],
+    "gate_checks": 0,
+    "input_tokens": 93826,
+    "output_tokens": 775,
+    "reflection_count": 0,
+    "seconds": 123.0006,
+    "status": "token_limit",
+    "tokens": 94601,
+    "turns": 21
+  },
+  "trajectory_sha256": "9a77021893884ccabe60ef48a4bf5d0e311f46e33b8c8a1caae51bdc3c7dc8ea"
+}

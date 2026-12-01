@@ -1,0 +1,41 @@
+{
+  "arm": "general-v2c",
+  "case": "click-06",
+  "elapsed_seconds": 8.04928687500069,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_truncating_docstring_no_help _______________________\ntests/test_formatting.py:311: in test_truncating_docstring_no_help\n    assert result.output.splitlines() == [\nE   AssertionError: assert ['Usage: cli ...ed.', '', ...] == ['Usage: cli ...ge and exit.']\nE     At index 2 diff: '' != 'Options:'\nE     Left contains 4 more items, first extra item: '          This text should be truncated.'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_formatting.py::test_truncating_docstring_no_help - Assertio...\n1 failed in 0.02s\n",
+      "seconds": 0.3514
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 15
+      },
+      "output": "...............                                                          [100%]\n15 passed in 0.08s\n",
+      "seconds": 0.4074
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T02:20:22.949695+00:00",
+  "submission_sha256": "d7978ad1e4a3781b28cdc652bca5740d48158e509741b6eaa5065c7a192e24a2",
+  "summary": {
+    "changed_paths": [
+      "src/click/core.py"
+    ],
+    "gate_checks": 2,
+    "input_tokens": 8150,
+    "output_tokens": 153,
+    "reflection_count": 0,
+    "seconds": 7.1287,
+    "status": "submitted",
+    "tokens": 8303,
+    "turns": 7
+  },
+  "trajectory_sha256": "b28d4be1205c6251e45937ff26aaae9e50b506eb141d8193ce552b392ca5d00a"
+}

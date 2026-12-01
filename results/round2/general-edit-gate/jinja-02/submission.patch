@@ -1,0 +1,13 @@
+diff --git a/src/jinja2/parser.py b/src/jinja2/parser.py
+index 12703a9..00e18cb 100644
+--- a/src/jinja2/parser.py
++++ b/src/jinja2/parser.py
+@@ -83,7 +83,7 @@ class Parser:
+         """
+         if lineno is None:
+             lineno = self.stream.current.lineno
+-        raise exc(msg, lineno, self.name, self.filename)
++        raise exc(msg, lineno, self.name, self.filename, source=self.source)
+ 
+     def _fail_ut_eof(
+         self,

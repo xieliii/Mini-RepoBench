@@ -1,0 +1,42 @@
+{
+  "arm": "coder-v2c",
+  "case": "click-07",
+  "elapsed_seconds": 21.661156499991193,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1,
+        "passed": 1
+      },
+      "output": ".F                                                                       [100%]\n=================================== FAILURES ===================================\n________________________ test_empty_envvar[AUTO_MYPATH] ________________________\ntests/test_options.py:164: in test_empty_envvar\n    assert result.exception is None\nE   assert SystemExit(2) is None\nE    +  where SystemExit(2) = <Result SystemExit(2)>.exception\n=========================== short test summary info ============================\nFAILED tests/test_options.py::test_empty_envvar[AUTO_MYPATH] - assert SystemE...\n1 failed, 1 passed in 0.05s\n",
+      "seconds": 0.3901
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 15
+      },
+      "output": "...............                                                          [100%]\n15 passed in 0.04s\n",
+      "seconds": 0.3897
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T05:43:23.470227+00:00",
+  "submission_sha256": "0eed041dbe25dee74a86ef9ff5a464529d13322a4ea08cee99b28fa7e7a4cd83",
+  "summary": {
+    "changed_paths": [
+      "src/click/core.py"
+    ],
+    "gate_checks": 4,
+    "input_tokens": 12326,
+    "output_tokens": 229,
+    "reflection_count": 1,
+    "seconds": 20.7349,
+    "status": "submitted",
+    "tokens": 12555,
+    "turns": 6
+  },
+  "trajectory_sha256": "0317a29d23f07196ea189b5958b3c18ea53f5b9f3774d468605e2f6c77b57d8b"
+}

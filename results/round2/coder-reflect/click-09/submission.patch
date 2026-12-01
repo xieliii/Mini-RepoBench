@@ -1,0 +1,13 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index 9ba738b..f8a56d1 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -1620,7 +1620,7 @@ class MultiCommand(Command):
+     def invoke(self, ctx: Context) -> t.Any:
+         def _process_result(value: t.Any) -> t.Any:
+             if self._result_callback is not None:
+-                value = ctx.invoke(self._result_callback, value, **ctx.params)
++                value = ctx.invoke(self._result_callback, value, **ctx.params) if value is not None else ctx.invoke(self._result_callback, **ctx.params)
+             return value
+ 
+         if not ctx.protected_args:

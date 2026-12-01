@@ -1,0 +1,41 @@
+{
+  "arm": "coder-v2c",
+  "case": "jinja-02",
+  "elapsed_seconds": 13.253441209031735,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 2
+      },
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_______________ TestInternationalization.test_nested_trans_error _______________\ntests/test_ext.py:476: in test_nested_trans_error\n    assert \"trans blocks can't be nested\" in str(excinfo.value)\nE   assert \"trans blocks can't be nested\" in 'nested translation blocks are not allowed'\nE    +  where 'nested translation blocks are not allowed' = str(TemplateSyntaxError('nested translation blocks are not allowed'))\nE    +    where TemplateSyntaxError('nested translation blocks are not allowed') = <ExceptionInfo TemplateSyntaxError('nested translation blocks are not allowed') tblen=5>.value\n_______________ TestInternationalization.test_trans_block_error ________________\ntests/test_ext.py:482: in test_trans_block_error\n    assert \"saw `wibble`\" in str(excinfo.value)\nE   AssertionError: assert 'saw `wibble`' in 'nested translation blocks are not allowed'\nE    +  where 'nested translation blocks are not allowed' = str(TemplateSyntaxError('nested translation blocks are not allowed'))\nE    +    where TemplateSyntaxError('nested translation blocks are not allowed') = <ExceptionInfo TemplateSyntaxError('nested translation blocks are not allowed') tblen=5>.value\n=========================== short test summary info ============================\nFAILED tests/test_ext.py::TestInternationalization::test_nested_trans_error\nFAILED tests/test_ext.py::TestInternationalization::test_trans_block_error - ...\n2 failed in 0.04s\n",
+      "seconds": 0.3903
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 12
+      },
+      "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+      "seconds": 0.4498
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T05:49:29.091855+00:00",
+  "submission_sha256": "e46929f179c6d589583256d4592d6a4e7439a51e8e8c9fe690c61eb81fe2a1ac",
+  "summary": {
+    "changed_paths": [
+      "src/jinja2/ext.py"
+    ],
+    "gate_checks": 2,
+    "input_tokens": 7754,
+    "output_tokens": 126,
+    "reflection_count": 0,
+    "seconds": 12.2796,
+    "status": "submitted",
+    "tokens": 7880,
+    "turns": 6
+  },
+  "trajectory_sha256": "a1f00d8a9344db812fbe06d1bcf36a5b77ad95b391d0896375c8fd2fc75ce9e5"
+}

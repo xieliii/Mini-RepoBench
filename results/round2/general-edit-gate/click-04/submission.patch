@@ -1,0 +1,13 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index f205c79..48c2b16 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -2943,7 +2943,7 @@ class Option(Parameter):
+         # The value wasn't set, or used the param's default, prompt if
+         # prompting is enabled.
+         elif (
+-            source in {None, ParameterSource.DEFAULT}
++            source in {ParameterSource.DEFAULT}
+             and self.prompt is not None
+             and (self.required or self.prompt_required)
+             and not ctx.resilient_parsing

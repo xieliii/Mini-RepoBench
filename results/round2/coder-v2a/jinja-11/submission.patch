@@ -1,0 +1,16 @@
+diff --git a/src/jinja2/nodes.py b/src/jinja2/nodes.py
+index 95e7b73..5b287f7 100644
+--- a/src/jinja2/nodes.py
++++ b/src/jinja2/nodes.py
+@@ -651,6 +651,11 @@ class Filter(Expr):
+ 
+         # We cannot constant handle async filters, so we need to make sure
+         # to not go down this path.
++        if eval_ctx.environment.is_async and getattr(
++            filter_, "asyncfiltervariant", False
++        ):
++            return filter_(*args, **kwargs)
++        # to not go down this path.
+         if eval_ctx.environment.is_async and getattr(
+             filter_, "asyncfiltervariant", False
+         ):

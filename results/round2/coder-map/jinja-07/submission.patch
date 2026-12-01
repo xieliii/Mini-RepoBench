@@ -1,0 +1,50 @@
+diff --git a/src/jinja2/compiler.py b/src/jinja2/compiler.py
+index 5fe9349..01dcdab 100644
+--- a/src/jinja2/compiler.py
++++ b/src/jinja2/compiler.py
+@@ -1428,7 +1428,7 @@ class CodeGenerator(NodeVisitor):
+         child nodes, produce a string to write to the template module
+         source.
+         """
+-        return repr(concat(group))
++        return repr(sorted(concat(group)))
+ 
+     def _output_child_to_const(
+         self, node: nodes.Expr, frame: Frame, finalize: _FinalizeInfo
+diff --git a/src/jinja2/environment.py b/src/jinja2/environment.py
+index 8a831db..4ca071b 100644
+--- a/src/jinja2/environment.py
++++ b/src/jinja2/environment.py
+@@ -881,8 +881,23 @@ class Environment:
+ 
+     def list_templates(
+         self,
++    def list_templates(
++        self,
++        extensions: t.Optional[t.Collection[str]] = None,
++        filter_func: t.Optional[t.Callable[[str], bool]] = None,
++    ) -> t.List[str]:
++        extensions: t.Optional[t.Collection[str]] = None,
++        filter_func: t.Optional[t.Callable[[str], bool]] = None,
++    ) -> t.List[str]:
+         extensions: t.Optional[t.Collection[str]] = None,
+         filter_func: t.Optional[t.Callable[[str], bool]] = None,
++    ) -> t.List[str]:
++        extensions: t.Optional[t.Collection[str]] = None,
++        filter_func: t.Optional[t.Callable[[str], bool]] = None,
++    ) -> t.List[str]:
++        extensions: t.Optional[t.Collection[str]] = None,
++        filter_func: t.Optional[t.Callable[[str], bool]] = None,
++    ) -> t.List[str]:
+     ) -> t.List[str]:
+         """Returns a list of templates for this environment.  This requires
+         that the loader supports the loader's
+@@ -897,7 +912,7 @@ class Environment:
+ 
+         If the loader does not support that, a :exc:`TypeError` is raised.
+ 
+-        .. versionadded:: 2.4
++        names = sorted(self.loader.list_templates())
+         """
+         assert self.loader is not None, "No loader configured."
+         names = self.loader.list_templates()

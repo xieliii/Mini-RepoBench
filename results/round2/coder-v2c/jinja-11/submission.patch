@@ -1,0 +1,13 @@
+diff --git a/src/jinja2/compiler.py b/src/jinja2/compiler.py
+index 251aec6..a908406 100644
+--- a/src/jinja2/compiler.py
++++ b/src/jinja2/compiler.py
+@@ -1242,7 +1242,7 @@ class CodeGenerator(NodeVisitor):
+         child nodes, produce a string to write to the template module
+         source.
+         """
+-        return repr(concat(group))
++        return repr(concat(group)).replace('\\', '\\\\')
+ 
+     def _output_child_to_const(self, node, frame, finalize):
+         """Try to optimize a child of an ``Output`` node by trying to

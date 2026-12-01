@@ -1,0 +1,41 @@
+{
+  "arm": "coder-reflect",
+  "case": "click-04",
+  "elapsed_seconds": 110.99742112500826,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________________ test_path_type_with_esc_sequence _______________________\ntests/test_types.py:243: in test_path_type_with_esc_sequence\n    assert expected in exc_info.value.message\nE   assert 'my\\\\\\\\ndir' in \"File '<tmp>/my\\\\ndir_66gqwos' is a directory.\"\nE    +  where \"File '<tmp>/my\\\\ndir_66gqwos' is a directory.\" = BadParameter(\"File '<tmp>/my\\\\ndir_66gqwos' is a directory.\").message\nE    +    where BadParameter(\"File '<tmp>/my\\\\ndir_66gqwos' is a directory.\") = <ExceptionInfo BadParameter(\"File '<tmp>/my\\\\ndir_66gqwos' is a directory.\") tblen=3>.value\n=========================== short test summary info ============================\nFAILED tests/test_types.py::test_path_type_with_esc_sequence - assert 'my\\\\\\\\...\n1 failed in 0.02s\n",
+      "seconds": 0.3216
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 15
+      },
+      "output": "...............                                                          [100%]\n15 passed in 0.08s\n",
+      "seconds": 0.3837
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T04:50:43.465521+00:00",
+  "submission_sha256": "18fe54f978248ba1c199455eda23b23986db177bb2d47f9cbd7a64cc23001a4f",
+  "summary": {
+    "changed_paths": [
+      "src/click/exceptions.py"
+    ],
+    "gate_checks": 0,
+    "input_tokens": 83089,
+    "output_tokens": 801,
+    "reflection_count": 0,
+    "seconds": 110.1403,
+    "status": "submitted",
+    "tokens": 83890,
+    "turns": 24
+  },
+  "trajectory_sha256": "997cdaf8616adb3b914eddfa4bae1a0c8accd04cfd01e7aca609bcb55998357f"
+}

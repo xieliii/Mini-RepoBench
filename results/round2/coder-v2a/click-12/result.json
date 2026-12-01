@@ -1,0 +1,41 @@
+{
+  "arm": "coder-v2a",
+  "case": "click-12",
+  "elapsed_seconds": 102.42395016702358,
+  "group": "A",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n___________________ test_other_command_invoke_with_defaults ____________________\ntests/test_commands.py:259: in test_other_command_invoke_with_defaults\n    assert result.return_value == (\"other-cmd\", 42, 15, ())\nE   AssertionError: assert ('other-cmd', 42, '15', None) == ('other-cmd', 42, 15, ())\nE     At index 2 diff: '15' != 15\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_commands.py::test_other_command_invoke_with_defaults - Asse...\n1 failed in 0.02s\n",
+      "seconds": 0.3554
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 13
+      },
+      "output": ".............                                                            [100%]\n13 passed in 0.05s\n",
+      "seconds": 0.404
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T02:47:06.195443+00:00",
+  "submission_sha256": "d086289d03a2dde3cf6d9423b8adaf4fffc6acef73f85cc392af14058ae69a37",
+  "summary": {
+    "changed_paths": [
+      "src/click/core.py"
+    ],
+    "gate_checks": 0,
+    "input_tokens": 55180,
+    "output_tokens": 1286,
+    "reflection_count": 0,
+    "seconds": 101.4877,
+    "status": "submitted",
+    "tokens": 56466,
+    "turns": 24
+  },
+  "trajectory_sha256": "818760ccead199396dc40c29117154e869b5642a84e9b76d3830d22e0470c8be"
+}

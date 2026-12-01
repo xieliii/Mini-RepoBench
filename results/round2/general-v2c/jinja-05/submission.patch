@@ -1,0 +1,14 @@
+diff --git a/src/jinja2/compiler.py b/src/jinja2/compiler.py
+index b629720..6e66196 100644
+--- a/src/jinja2/compiler.py
++++ b/src/jinja2/compiler.py
+@@ -611,8 +611,7 @@ class CodeGenerator(NodeVisitor):
+     def macro_body(
+         self, node: t.Union[nodes.Macro, nodes.CallBlock], frame: Frame
+     ) -> t.Tuple[Frame, MacroRef]:
+-        """Dump the function def of a macro or call block."""
+-        frame = frame.inner()
++        macro_ref = MacroRef(node, template.globals.copy())
+         frame.symbols.analyze_node(node)
+         macro_ref = MacroRef(node)
+ 

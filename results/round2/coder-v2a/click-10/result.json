@@ -1,0 +1,42 @@
+{
+  "arm": "coder-v2a",
+  "case": "click-10",
+  "elapsed_seconds": 101.71470045798924,
+  "group": "A",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________ test_missing_required_flag __________________________\ntests/test_options.py:510: in test_missing_required_flag\n    assert result.exit_code == 2\nE   assert 1 == 2\nE    +  where 1 = <Result SystemExit(1)>.exit_code\n=========================== short test summary info ============================\nFAILED tests/test_options.py::test_missing_required_flag - assert 1 == 2\n1 failed in 0.05s\n",
+      "seconds": 0.5644
+    },
+    "public": {
+      "code": 1,
+      "counts": {
+        "failed": 7,
+        "passed": 8
+      },
+      "output": "FFFF.F.FF......                                                          [100%]\n=================================== FAILURES ===================================\n___________________________ test_basic_functionality ___________________________\ntests/test_basic.py:23: in test_basic_functionality\n    assert not result.exception\nE   assert not SystemExit(1)\nE    +  where SystemExit(1) = <Result SystemExit(1)>.exception\n_______________________________ test_basic_group _______________________________\ntests/test_basic.py:76: in test_basic_group\n    assert not result.exception\nE   assert not SystemExit(1)\nE    +  where SystemExit(1) = <Result SystemExit(1)>.exception\n________________________ test_int_option[args0-I:[84]] _________________________\ntests/test_basic.py:151: in test_int_option\n    assert result.exception is None\nE   assert SystemExit(1) is None\nE    +  where SystemExit(1) = <Result SystemExit(1)>.exception\n________________________ test_int_option[args1-I:[46]] _________________________\ntests/test_basic.py:151: in test_int_option\n    assert result.exception is None\nE   assert SystemExit(1) is None\nE    +  where SystemExit(1) = <Result SystemExit(1)>.exception\n______________________________ test_choice_option ______________________________\ntests/test_basic.py:371: in test_choice_option\n    assert not result.exception\nE   assert not SystemExit(1)\nE    +  where SystemExit(1) = <Result SystemExit(1)>.exception\n_______________________________ test_nargs_star ________________________________\ntests/test_arguments.py:17: in test_nargs_star\n    assert not result.exception\nE   assert not SystemExit(1)\nE    +  where SystemExit(1) = <Result SystemExit(1)>.exception\n________________________________ test_file_args ________________________________\ntests/test_arguments.py:114: in test_file_args\n    assert result.exit_code == 0\nE   assert 1 == 0\nE    +  where 1 = <Result SystemExit(1)>.exit_code\n=========================== short test summary info ============================\nFAILED tests/test_basic.py::test_basic_functionality - assert not SystemExit(1)\nFAILED tests/test_basic.py::test_basic_group - assert not SystemExit(1)\nFAILED tests/test_basic.py::test_int_option[args0-I:[84]] - assert SystemExit...\nFAILED tests/test_basic.py::test_int_option[args1-I:[46]] - assert SystemExit...\nFAILED tests/test_basic.py::test_choice_option - assert not SystemExit(1)\nFAILED tests/test_arguments.py::test_nargs_star - assert not SystemExit(1)\nFAILED tests/test_arguments.py::test_file_args - assert 1 == 0\n7 failed, 8 passed in 0.08s\n",
+      "seconds": 0.4562
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T02:45:12.931263+00:00",
+  "submission_sha256": "279ead8b65618f2c24bd101218993ac2a3654f1b2c10220654fe9e0420c0ec83",
+  "summary": {
+    "changed_paths": [
+      "src/click/core.py"
+    ],
+    "gate_checks": 0,
+    "input_tokens": 78178,
+    "output_tokens": 667,
+    "reflection_count": 0,
+    "seconds": 100.5073,
+    "status": "submitted",
+    "tokens": 78845,
+    "turns": 23
+  },
+  "trajectory_sha256": "0230a52c1c9d30ae52c66f9b1271de58c8239e7e3409d6395aca16058bbad522"
+}

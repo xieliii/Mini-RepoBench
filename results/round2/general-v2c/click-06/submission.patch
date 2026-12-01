@@ -1,0 +1,14 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index d61f7ba..4c8c7a4 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -1365,8 +1365,7 @@ class Command(BaseCommand):
+         if self.deprecated:
+             text = _("(Deprecated) {text}").format(text=text)
+ 
+-        if text:
+-            text = inspect.cleandoc(text).partition("\f")[0]
++        if text and text.strip():
+             formatter.write_paragraph()
+ 
+             with formatter.indentation():

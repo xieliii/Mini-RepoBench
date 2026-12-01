@@ -1,0 +1,42 @@
+{
+  "arm": "coder-v2a",
+  "case": "click-04",
+  "elapsed_seconds": 122.59101437497884,
+  "group": "A",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________________ test_path_type_with_esc_sequence _______________________\ntests/test_types.py:243: in test_path_type_with_esc_sequence\n    assert expected in exc_info.value.message\nE   assert 'my\\\\\\\\ndir' in \"File '<tmp>/my\\\\ndirzftt__if' is a directory.\"\nE    +  where \"File '<tmp>/my\\\\ndirzftt__if' is a directory.\" = BadParameter(\"File '<tmp>/my\\\\ndirzftt__if' is a directory.\").message\nE    +    where BadParameter(\"File '<tmp>/my\\\\ndirzftt__if' is a directory.\") = <ExceptionInfo BadParameter(\"File '<tmp>/my\\\\ndirzftt__if' is a directory.\") tblen=3>.value\n=========================== short test summary info ============================\nFAILED tests/test_types.py::test_path_type_with_esc_sequence - assert 'my\\\\\\\\...\n1 failed in 0.02s\n",
+      "seconds": 0.3293
+    },
+    "public": {
+      "code": 1,
+      "counts": {
+        "failed": 10,
+        "passed": 5
+      },
+      "output": "FFFFFFFFFF.....                                                          [100%]\n=================================== FAILURES ===================================\n___________________________ test_basic_functionality ___________________________\ntests/test_basic.py:23: in test_basic_functionality\n    assert not result.exception\nE   assert not UnboundLocalError(\"local variable 'e' referenced before assignment\")\nE    +  where UnboundLocalError(\"local variable 'e' referenced before assignment\") = <Result UnboundLocalError(\"local variable 'e' referenced before assignment\")>.exception\n_______________________________ test_basic_group _______________________________\ntests/test_basic.py:76: in test_basic_group\n    assert not result.exception\nE   assert not UnboundLocalError(\"local variable 'e' referenced before assignment\")\nE    +  where UnboundLocalError(\"local variable 'e' referenced before assignment\") = <Result UnboundLocalError(\"local variable 'e' referenced before assignment\")>.exception\n________________________ test_int_option[args0-I:[84]] _________________________\ntests/test_basic.py:146: in test_int_option\n    assert expect in result.output\nE   assert 'I:[84]' in ''\nE    +  where '' = <Result UnboundLocalError(\"local variable 'e' referenced before assignment\")>.output\n________________________ test_int_option[args1-I:[46]] _________________________\ntests/test_basic.py:146: in test_int_option\n    assert expect in result.output\nE   assert 'I:[46]' in ''\nE    +  where '' = <Result UnboundLocalError(\"local variable 'e' referenced before assignment\")>.output\n_ test_int_option[args2-Error: Invalid value for '--i': 'x' is not a valid integer.] _\ntests/test_basic.py:146: in test_int_option\n    assert expect in result.output\nE   assert \"Error: Invalid value for '--i': 'x' is not a valid integer.\" in ''\nE    +  where '' = <Result UnboundLocalError(\"local variable 'e' referenced before assignment\")>.output\n______________________________ test_choice_option ______________________________\ntests/test_basic.py:371: in test_choice_option\n    assert not result.exception\nE   assert not UnboundLocalError(\"local variable 'e' referenced before assignment\")\nE    +  where UnboundLocalError(\"local variable 'e' referenced before assignment\") = <Result UnboundLocalError(\"local variable 'e' referenced before assignment\")>.exception\n_____________________________ test_required_option _____________________________\ntests/test_basic.py:451: in test_required_option\n    assert result.exit_code == 2\nE   assert 1 == 2\nE    +  where 1 = <Result UnboundLocalError(\"local variable 'e' referenced before assignment\")>.exit_code\n_______________________________ test_nargs_star ________________________________\ntests/test_arguments.py:18: in test_nargs_star\n    assert not result.exception\nE   assert not UnboundLocalError(\"local variable 'e' referenced before assignment\")\nE    +  where UnboundLocalError(\"local variable 'e' referenced before assignment\") = <Result UnboundLocalError(\"local variable 'e' referenced before assignment\")>.exception\n________________________________ test_file_args ________________________________\ntests/test_arguments.py:118: in test_file_args\n    assert result.exit_code == 0\nE   assert 1 == 0\nE    +  where 1 = <Result UnboundLocalError(\"local variable 'e' referenced before assignment\")>.exit_code\n_______________________________ test_missing_arg _______________________________\ntests/test_arguments.py:241: in test_missing_arg\n    assert result.exit_code == 2\nE   assert 1 == 2\nE    +  where 1 = <Result UnboundLocalError(\"local variable 'e' referenced before assignment\")>.exit_code\n=========================== short test summary info ============================\nFAILED tests/test_basic.py::test_basic_functionality - assert not UnboundLoca...\nFAILED tests/test_basic.py::test_basic_group - assert not UnboundLocalError(\"...\nFAILED tests/test_basic.py::test_int_option[args0-I:[84]] - assert 'I:[84]' i...\nFAILED tests/test_basic.py::test_int_option[args1-I:[46]] - assert 'I:[46]' i...\nFAILED tests/test_basic.py::test_int_option[args2-Error: Invalid value for '--i': 'x' is not a valid integer.]\nFAILED tests/test_basic.py::test_choice_option - assert not UnboundLocalError...\nFAILED tests/test_basic.py::test_required_option - assert 1 == 2\nFAILED tests/test_arguments.py::test_nargs_star - assert not UnboundLocalErro...\nFAILED tests/test_arguments.py::test_file_args - assert 1 == 0\nFAILED tests/test_arguments.py::test_missing_arg - assert 1 == 2\n10 failed, 5 passed in 0.12s\n",
+      "seconds": 0.4461
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T02:39:36.055941+00:00",
+  "submission_sha256": "36400ae3dc8dc98c9c023d3bd4ad8bac04e5113f732c4809b142d5b31d818550",
+  "summary": {
+    "changed_paths": [
+      "src/click/core.py"
+    ],
+    "gate_checks": 0,
+    "input_tokens": 77904,
+    "output_tokens": 1414,
+    "reflection_count": 0,
+    "seconds": 121.643,
+    "status": "submitted",
+    "tokens": 79318,
+    "turns": 24
+  },
+  "trajectory_sha256": "bd9151e5e8b4d27b0bae29ca1d79308917db50a4a9f6ce1eff9b000f67f8ffb7"
+}

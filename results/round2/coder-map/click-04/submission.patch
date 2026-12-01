@@ -1,0 +1,18 @@
+diff --git a/src/click/exceptions.py b/src/click/exceptions.py
+index c5edb6a..eaccbd0 100644
+--- a/src/click/exceptions.py
++++ b/src/click/exceptions.py
+@@ -120,11 +120,8 @@ class BadParameter(UsageError):
+         else:
+             return _("Invalid value: {message}").format(message=self.message)
+ 
+-        return _("Invalid value for {param_hint}: {message}").format(
+-            param_hint=_join_param_hints(param_hint), message=self.message
+-        )
+-
+-
++        return _('Invalid value for {param_hint}: {message}').format(
++            param_hint=_join_param_hints(param_hint), message=self.message.replace('\n', ' '))
+ class MissingParameter(BadParameter):
+     """Raised if click required an option or argument but it was not
+     provided when invoking the script.

@@ -1,0 +1,13 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index f205c79..bfa0327 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -2804,7 +2804,7 @@ class Option(Parameter):
+                 )[1]
+             elif self.is_bool_flag and not self.secondary_opts and not default_value:
+                 default_string = ""
+-            else:
++                default_string = "(no default)"
+                 default_string = str(default_value)
+ 
+             if default_string:

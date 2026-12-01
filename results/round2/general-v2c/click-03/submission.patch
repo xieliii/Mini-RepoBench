@@ -1,0 +1,21 @@
+diff --git a/src/click/utils.py b/src/click/utils.py
+index b3cc94e..ef5d2c5 100644
+--- a/src/click/utils.py
++++ b/src/click/utils.py
+@@ -80,14 +80,9 @@ def make_default_short_help(help: str, max_length: int = 45) -> str:
+         if total_length > max_length:  # too long, truncate
+             break
+ 
+-        if word[-1] == ".":  # sentence end, truncate without "..."
+-            return " ".join(words[: i + 1])
+-
++    if word[-1] == "." or word == "":  # sentence end or empty, truncate without "..."
+         if total_length == max_length and i != last_index:
+-            break  # not at sentence end, truncate with "..."
+-    else:
+-        return " ".join(words)  # no truncation needed
+-
++            return "..."  # not at sentence end, truncate with "..."
+     # Account for the length of the suffix.
+     total_length += len("...")
+ 

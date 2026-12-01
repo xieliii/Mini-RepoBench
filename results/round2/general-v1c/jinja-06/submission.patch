@@ -1,0 +1,13 @@
+diff --git a/src/jinja2/runtime.py b/src/jinja2/runtime.py
+index 87bb132..cbf5743 100644
+--- a/src/jinja2/runtime.py
++++ b/src/jinja2/runtime.py
+@@ -370,7 +370,7 @@ class Context:
+     items = _dict_method_all(dict.items)
+ 
+     def __contains__(self, name: str) -> bool:
+-        return name in self.vars or name in self.parent
++        return name in self.vars and name in self.parent
+ 
+     def __getitem__(self, key: str) -> t.Any:
+         """Look up a variable by name with ``[]`` syntax, or raise a

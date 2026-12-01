@@ -1,0 +1,13 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index 939ad81..423cce7 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -2730,7 +2730,7 @@ class Option(Parameter):
+             if show_default_is_str:
+                 default_string = f"({self.show_default})"
+             elif isinstance(default_value, (list, tuple)):
+-                default_string = ", ".join(str(d) for d in default_value)
++                default_string = ', '.join(str(d) for d in default_value) if default_value is not None else ''
+             elif inspect.isfunction(default_value):
+                 default_string = _("(dynamic)")
+             elif self.is_bool_flag and self.secondary_opts:

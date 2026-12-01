@@ -1,0 +1,39 @@
+{
+  "arm": "coder-v2b",
+  "case": "jinja-12",
+  "elapsed_seconds": 182.02014012500877,
+  "group": "B",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 2
+      },
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n__________________________ test_getitem_after_filter ___________________________\ntests/test_async.py:651: in test_getitem_after_filter\n    out = t.render(a=range(3))\nsrc/jinja2/environment.py:1281: in render\n    return loop.run_until_complete(self.render_async(*args, **kwargs))\n/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py:642: in run_until_complete\n    return future.result()\nsrc/jinja2/environment.py:1314: in render_async\n    return self.environment.handle_exception()\nsrc/jinja2/environment.py:926: in handle_exception\n    raise rewrite_traceback_stack(source=source)\nsrc/jinja2/environment.py:1311: in <listcomp>\n    [n async for n in self.root_render_func(ctx)]  # type: ignore\n<template>:1: in top-level template code\n    ???\nE   TypeError: 'coroutine' object is not subscriptable\n___________________________ test_getitem_after_call ____________________________\ntests/test_async.py:659: in test_getitem_after_call\n    out = t.render(a=range(3))\nsrc/jinja2/environment.py:1281: in render\n    return loop.run_until_complete(self.render_async(*args, **kwargs))\n/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py:642: in run_until_complete\n    return future.result()\nsrc/jinja2/environment.py:1314: in render_async\n    return self.environment.handle_exception()\nsrc/jinja2/environment.py:926: in handle_exception\n    raise rewrite_traceback_stack(source=source)\nsrc/jinja2/environment.py:1311: in <listcomp>\n    [n async for n in self.root_render_func(ctx)]  # type: ignore\n<template>:1: in top-level template code\n    ???\nE   TypeError: 'coroutine' object is not subscriptable\n=============================== warnings summary ===============================\ntests/test_async.py::test_getitem_after_filter\n  <template>:18: RuntimeWarning: coroutine 'auto_await' was never awaited\n  Enable tracemalloc to get traceback where the object was allocated.\n  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.\n\ntests/test_async.py::test_getitem_after_call\n  <template>:13: RuntimeWarning: coroutine 'auto_await' was never awaited\n  Enable tracemalloc to get traceback where the object was allocated.\n  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED tests/test_async.py::test_getitem_after_filter - TypeError: 'coroutine...\nFAILED tests/test_async.py::test_getitem_after_call - TypeError: 'coroutine' ...\n2 failed, 2 warnings in 0.13s\n",
+      "seconds": 0.4936
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 12
+      },
+      "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+      "seconds": 0.4455
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T04:43:50.838766+00:00",
+  "submission_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "summary": {
+    "changed_paths": [],
+    "gate_checks": 0,
+    "input_tokens": 87812,
+    "output_tokens": 2498,
+    "reflection_count": 0,
+    "seconds": 180.9441,
+    "status": "token_limit",
+    "tokens": 90310,
+    "turns": 15
+  },
+  "trajectory_sha256": "cea77cf8f89d7141e0f8203bdab260a31493e0ed433fcdd4cff35a1c4b236988"
+}

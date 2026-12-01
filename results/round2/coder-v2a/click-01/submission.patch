@@ -1,0 +1,13 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index c623764..f873c32 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -376,7 +376,7 @@ class Context:
+             else:
+                 help_option_names = ["--help"]
+ 
+-        #: The names for the help options.
++        self.help_option_names: t.List[str] = help_option_names or ['--help']
+         self.help_option_names: t.List[str] = help_option_names
+ 
+         if token_normalize_func is None and parent is not None:

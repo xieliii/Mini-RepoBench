@@ -1,0 +1,39 @@
+{
+  "arm": "general-v1c",
+  "case": "jinja-02",
+  "elapsed_seconds": 54.81043416704051,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 2
+      },
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_______________ TestInternationalization.test_nested_trans_error _______________\ntests/test_ext.py:476: in test_nested_trans_error\n    assert \"trans blocks can't be nested\" in str(excinfo.value)\nE   assert \"trans blocks can't be nested\" in 'control structures in translatable sections are not allowed'\nE    +  where 'control structures in translatable sections are not allowed' = str(TemplateSyntaxError('control structures in translatable sections are not allowed'))\nE    +    where TemplateSyntaxError('control structures in translatable sections are not allowed') = <ExceptionInfo TemplateSyntaxError('control structures in translatable sections are not allowed') tblen=5>.value\n_______________ TestInternationalization.test_trans_block_error ________________\ntests/test_ext.py:482: in test_trans_block_error\n    assert \"saw `wibble`\" in str(excinfo.value)\nE   AssertionError: assert 'saw `wibble`' in 'control structures in translatable sections are not allowed'\nE    +  where 'control structures in translatable sections are not allowed' = str(TemplateSyntaxError('control structures in translatable sections are not allowed'))\nE    +    where TemplateSyntaxError('control structures in translatable sections are not allowed') = <ExceptionInfo TemplateSyntaxError('control structures in translatable sections are not allowed') tblen=5>.value\n=========================== short test summary info ============================\nFAILED tests/test_ext.py::TestInternationalization::test_nested_trans_error\nFAILED tests/test_ext.py::TestInternationalization::test_trans_block_error - ...\n2 failed in 0.04s\n",
+      "seconds": 0.3548
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 12
+      },
+      "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+      "seconds": 0.4062
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T01:54:40.369766+00:00",
+  "submission_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "summary": {
+    "changed_paths": [],
+    "gate_checks": 0,
+    "input_tokens": 77048,
+    "output_tokens": 927,
+    "reflection_count": 8,
+    "seconds": 53.9294,
+    "status": "step_limit",
+    "tokens": 77975,
+    "turns": 24
+  },
+  "trajectory_sha256": "65760e426a82727c28f827eb8bdba11e69a6349d4f311861ac1c35ac6f444f8e"
+}

@@ -1,0 +1,41 @@
+{
+  "arm": "coder-reflect",
+  "case": "jinja-01",
+  "elapsed_seconds": 101.01113699999405,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________ TestInheritance.test_invalid_required _____________________\ntests/test_inheritance.py:311: in test_invalid_required\n    t.render(t=\"text\")\nsrc/jinja2/environment.py:1301: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:936: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<template>:1: in top-level template code\n    ???\nsrc/jinja2/environment.py:936: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<unknown>:1: in template\n    ???\nE   jinja2.exceptions.TemplateSyntaxError: Required block 'x' contains meaningful content\n\nDuring handling of the above exception, another exception occurred:\ntests/test_inheritance.py:311: in test_invalid_required\n    t.render(t=\"text\")\nE   AssertionError: Regex pattern did not match.\nE    Regex: 'Required blocks can only contain comments or whitespace'\nE    Input: \"Required block 'x' contains meaningful content\"\n=========================== short test summary info ============================\nFAILED tests/test_inheritance.py::TestInheritance::test_invalid_required - As...\n1 failed in 0.04s\n",
+      "seconds": 0.3911
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 12
+      },
+      "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+      "seconds": 0.453
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T05:09:00.806851+00:00",
+  "submission_sha256": "8b6e3bbab050ec42db1d64d0f97015fff2eb55e865d0c66715ed4bf0109f20ca",
+  "summary": {
+    "changed_paths": [
+      "src/jinja2/parser.py"
+    ],
+    "gate_checks": 0,
+    "input_tokens": 55149,
+    "output_tokens": 1420,
+    "reflection_count": 4,
+    "seconds": 100.0272,
+    "status": "submitted",
+    "tokens": 56569,
+    "turns": 24
+  },
+  "trajectory_sha256": "ef57695df0979de1ee696829ed18588a1994d93a7788b697d2ce6980e55b1784"
+}

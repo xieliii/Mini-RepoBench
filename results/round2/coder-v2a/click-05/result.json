@@ -1,0 +1,41 @@
+{
+  "arm": "coder-v2a",
+  "case": "click-05",
+  "elapsed_seconds": 21.78365916700568,
+  "group": "A",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 2
+      },
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n________ test_abort_exceptions_with_disabled_standalone_mode[EOFError] _________\ntests/test_commands.py:410: in test_abort_exceptions_with_disabled_standalone_mode\n    assert isinstance(rv.exception.__cause__, exc)\nE   AssertionError: assert False\nE    +  where False = isinstance(None, <class 'EOFError'>)\nE    +    where None = Abort().__cause__\nE    +      where Abort() = <Result Abort()>.exception\n____ test_abort_exceptions_with_disabled_standalone_mode[KeyboardInterrupt] ____\ntests/test_commands.py:410: in test_abort_exceptions_with_disabled_standalone_mode\n    assert isinstance(rv.exception.__cause__, exc)\nE   AssertionError: assert False\nE    +  where False = isinstance(None, <class 'KeyboardInterrupt'>)\nE    +    where None = Abort().__cause__\nE    +      where Abort() = <Result Abort()>.exception\n=========================== short test summary info ============================\nFAILED tests/test_commands.py::test_abort_exceptions_with_disabled_standalone_mode[EOFError]\nFAILED tests/test_commands.py::test_abort_exceptions_with_disabled_standalone_mode[KeyboardInterrupt]\n2 failed in 0.02s\n",
+      "seconds": 0.3264
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 15
+      },
+      "output": "...............                                                          [100%]\n15 passed in 0.08s\n",
+      "seconds": 0.3921
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T02:41:38.648217+00:00",
+  "submission_sha256": "196f31526aa72e87fe87223ab09f5c08976f0d6ac514d5e03871d0a091c40f85",
+  "summary": {
+    "changed_paths": [
+      "src/click/core.py"
+    ],
+    "gate_checks": 0,
+    "input_tokens": 13038,
+    "output_tokens": 251,
+    "reflection_count": 0,
+    "seconds": 20.912,
+    "status": "submitted",
+    "tokens": 13289,
+    "turns": 11
+  },
+  "trajectory_sha256": "54a62754a62e37fee4860c535441e79ffed8840ec98c866e379ef7759897b248"
+}

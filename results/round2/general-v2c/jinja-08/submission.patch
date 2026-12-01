@@ -1,0 +1,26 @@
+diff --git a/src/jinja2/runtime.py b/src/jinja2/runtime.py
+index 87bb132..c5b14f4 100644
+--- a/src/jinja2/runtime.py
++++ b/src/jinja2/runtime.py
+@@ -435,10 +435,17 @@ class BlockReference:
+         return rv
+ 
+ 
+-class LoopContext:
+-    """A wrapper iterable for dynamic ``for`` loops, with information
+-    about the loop and iteration.
+-    """
++class LoopContext(object):
++    index0 = -1
++    _current: t.Any = missing
++    _current: t.Any = missing
++    _before: t.Any = missing
++    _before: t.Any = missing
++    _last_changed_value: t.Any = missing
++    _last_changed_value: t.Any = missing
++    _before: t.Any = missing
++    _before: t.Any = missing
++    _last_changed_value: t.Any = missing
+ 
+     #: Current iteration of the loop, starting at 0.
+     index0 = -1

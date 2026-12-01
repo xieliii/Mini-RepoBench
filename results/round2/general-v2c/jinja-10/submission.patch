@@ -1,0 +1,13 @@
+diff --git a/src/jinja2/environment.py b/src/jinja2/environment.py
+index ccc7837..7860df3 100644
+--- a/src/jinja2/environment.py
++++ b/src/jinja2/environment.py
+@@ -1238,7 +1238,7 @@ class TemplateExpression:
+         self._undefined_to_none = undefined_to_none
+ 
+     def __call__(self, *args, **kwargs):
+-        context = self._template.new_context(dict(*args, **kwargs))
++        context = self._template.new_context(globals=dict(*args, **kwargs))
+         consume(self._template.root_render_func(context))
+         rv = context.vars["result"]
+         if self._undefined_to_none and isinstance(rv, Undefined):

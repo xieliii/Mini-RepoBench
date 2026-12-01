@@ -1,0 +1,41 @@
+{
+  "arm": "coder-reflect",
+  "case": "click-03",
+  "elapsed_seconds": 82.98735483299242,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_show_default_with_empty_string ______________________\ntests/test_options.py:793: in test_show_default_with_empty_string\n    message = opt.get_help_record(ctx)[1]\nsrc/click/core.py:2810: in get_help_record\n    if default_string:\nE   UnboundLocalError: local variable 'default_string' referenced before assignment\n=========================== short test summary info ============================\nFAILED tests/test_options.py::test_show_default_with_empty_string - UnboundLo...\n1 failed in 0.06s\n",
+      "seconds": 0.3907
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 15
+      },
+      "output": "...............                                                          [100%]\n15 passed in 0.08s\n",
+      "seconds": 0.389
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T04:49:20.477850+00:00",
+  "submission_sha256": "525b15ce40fb9b04f79b7b4902a45968516435b07f88921a5a62c4bf35491ee5",
+  "summary": {
+    "changed_paths": [
+      "src/click/core.py"
+    ],
+    "gate_checks": 0,
+    "input_tokens": 55505,
+    "output_tokens": 750,
+    "reflection_count": 0,
+    "seconds": 82.0531,
+    "status": "step_limit",
+    "tokens": 56255,
+    "turns": 24
+  },
+  "trajectory_sha256": "6466934c5c941745b9871db3d7a7f94f8018a6ff019af9c9ef44cf8e2df9c587"
+}

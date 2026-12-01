@@ -1,0 +1,41 @@
+{
+  "arm": "coder-v2a",
+  "case": "click-06",
+  "elapsed_seconds": 82.89656750002177,
+  "group": "A",
+  "judge": {
+    "hidden": {
+      "code": 0,
+      "counts": {
+        "passed": 1
+      },
+      "output": ".                                                                        [100%]\n1 passed in 0.01s\n",
+      "seconds": 0.3319
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 15
+      },
+      "output": "...............                                                          [100%]\n15 passed in 0.08s\n",
+      "seconds": 0.392
+    },
+    "resolved": true
+  },
+  "started_utc": "2026-12-01T02:42:00.432559+00:00",
+  "submission_sha256": "d4e340370144119ec3b89dd4aebe5f1d99e2651d7b0e6959b5064fcb67cbac27",
+  "summary": {
+    "changed_paths": [
+      "src/click/core.py"
+    ],
+    "gate_checks": 0,
+    "input_tokens": 46914,
+    "output_tokens": 1170,
+    "reflection_count": 0,
+    "seconds": 82.007,
+    "status": "submitted",
+    "tokens": 48084,
+    "turns": 24
+  },
+  "trajectory_sha256": "79e956b1e06803a902b8dc8d1f752f5c90edd172abadd710f64e2cc55d8be99e"
+}

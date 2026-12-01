@@ -1,0 +1,38 @@
+{
+  "arm": "coder-map",
+  "case": "jinja-07",
+  "elapsed_seconds": 124.75059083296219,
+  "group": "B",
+  "judge": {
+    "hidden": {
+      "code": 4,
+      "counts": {},
+      "output": "/Users/shirley/Documents/ChatGPT/开源/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: SyntaxError: invalid syntax (environment.py, line 884) (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:5: in <module>\n    from jinja2 import loaders\nsrc/jinja2/__init__.py:8: in <module>\n    from .environment import Environment as Environment\nE     File \"src/jinja2/environment.py\", line 884\nE       def list_templates(\nE       ^\nE   SyntaxError: invalid syntax\n",
+      "seconds": 0.3221
+    },
+    "public": {
+      "code": 4,
+      "counts": {},
+      "output": "/Users/shirley/Documents/ChatGPT/开源/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: SyntaxError: invalid syntax (environment.py, line 884) (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:5: in <module>\n    from jinja2 import loaders\nsrc/jinja2/__init__.py:8: in <module>\n    from .environment import Environment as Environment\nE     File \"src/jinja2/environment.py\", line 884\nE       def list_templates(\nE       ^\nE   SyntaxError: invalid syntax\n",
+      "seconds": 0.3334
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T03:43:57.089795+00:00",
+  "submission_sha256": "12ffec0229c7dea8b15b1cf8d1f6fdc7353ee3aa6e6e591f2961b4275759dc8d",
+  "summary": {
+    "changed_paths": [
+      "src/jinja2/compiler.py",
+      "src/jinja2/environment.py"
+    ],
+    "gate_checks": 0,
+    "input_tokens": 91107,
+    "output_tokens": 944,
+    "reflection_count": 0,
+    "seconds": 123.9462,
+    "status": "token_limit",
+    "tokens": 92051,
+    "turns": 22
+  },
+  "trajectory_sha256": "6e67d5168b40942bbf2ca28df78ee9b006ea918b9a9a0cfdc955f06b25bc5714"
+}

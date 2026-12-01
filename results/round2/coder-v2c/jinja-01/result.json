@@ -1,0 +1,37 @@
+{
+  "arm": "coder-v2c",
+  "case": "jinja-01",
+  "elapsed_seconds": 103.36443737498485,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 4,
+      "counts": {},
+      "output": "/Users/shirley/Documents/ChatGPT/开源/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: IndentationError: unexpected indent (parser.py, line 315) (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:5: in <module>\n    from jinja2 import loaders\nsrc/jinja2/__init__.py:8: in <module>\n    from .environment import Environment as Environment\nsrc/jinja2/environment.py:44: in <module>\n    from .parser import Parser\nE     File \"src/jinja2/parser.py\", line 315\nE       isinstance(child, nodes.TemplateData) and child.data.isspace()\nE   IndentationError: unexpected indent\n",
+      "seconds": 0.3273
+    },
+    "public": {
+      "code": 4,
+      "counts": {},
+      "output": "/Users/shirley/Documents/ChatGPT/开源/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: IndentationError: unexpected indent (parser.py, line 315) (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:5: in <module>\n    from jinja2 import loaders\nsrc/jinja2/__init__.py:8: in <module>\n    from .environment import Environment as Environment\nsrc/jinja2/environment.py:44: in <module>\n    from .parser import Parser\nE     File \"src/jinja2/parser.py\", line 315\nE       isinstance(child, nodes.TemplateData) and child.data.isspace()\nE   IndentationError: unexpected indent\n",
+      "seconds": 0.3328
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T05:47:45.727183+00:00",
+  "submission_sha256": "796aec8479ca3a23e2ba16910696b12c70d1726d86f4aa340d83ff75c9dcf274",
+  "summary": {
+    "changed_paths": [
+      "src/jinja2/parser.py"
+    ],
+    "gate_checks": 3,
+    "input_tokens": 65864,
+    "output_tokens": 1152,
+    "reflection_count": 7,
+    "seconds": 102.5714,
+    "status": "step_limit",
+    "tokens": 67016,
+    "turns": 24
+  },
+  "trajectory_sha256": "e3053b9a22cef1c4e8071b82907801995ec9f4c296176571624aff91685f25cb"
+}

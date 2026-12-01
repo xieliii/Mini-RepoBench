@@ -1,0 +1,39 @@
+{
+  "arm": "coder-v2c",
+  "case": "jinja-03",
+  "elapsed_seconds": 100.21425650001038,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________________________ test_environment _______________________________\ntests/test_pickle.py:5: in test_environment\n    env = pickle.loads(pickle.dumps(env))\nE   _pickle.PicklingError: Can't pickle <function sync_do_first at 0x108139a60>: it's not the same object as jinja2.filters.sync_do_first\n=========================== short test summary info ============================\nFAILED tests/test_pickle.py::test_environment - _pickle.PicklingError: Can't ...\n1 failed in 0.01s\n",
+      "seconds": 0.3188
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 12
+      },
+      "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+      "seconds": 0.4513
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T05:49:42.345969+00:00",
+  "submission_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "summary": {
+    "changed_paths": [],
+    "gate_checks": 3,
+    "input_tokens": 82638,
+    "output_tokens": 506,
+    "reflection_count": 2,
+    "seconds": 99.3248,
+    "status": "step_limit",
+    "tokens": 83144,
+    "turns": 24
+  },
+  "trajectory_sha256": "eb666ab89eb0347258c8b6ee3d1e1747609287c15a177f4bf9002ad9d9b3f8fa"
+}

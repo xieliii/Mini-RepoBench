@@ -1,0 +1,14 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index d61f7ba..d5a6026 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -1367,8 +1367,8 @@ class Command(BaseCommand):
+ 
+         if text:
+             text = inspect.cleandoc(text).partition("\f")[0]
++        if text.strip():
+             formatter.write_paragraph()
+-
+             with formatter.indentation():
+                 formatter.write_text(text)
+ 

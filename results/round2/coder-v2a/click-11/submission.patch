@@ -1,0 +1,15 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index 3d11ab5..594da6e 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -411,8 +411,8 @@ class Context:
+         #: Controls if styling output is wanted or not.
+         self.color: t.Optional[bool] = color
+ 
+-        if show_default is None and parent is not None:
+-            show_default = parent.show_default
++        if show_default is None:
++            show_default = parent.show_default if parent is not None else False
+ 
+         #: Show option default values when formatting help text.
+         self.show_default: t.Optional[bool] = show_default
