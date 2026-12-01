@@ -38,7 +38,7 @@ def changed_lines(patch):
     changed = {}
     path = old_line = None
     deletions = False
-    for line in patch.splitlines():
+    for line in patch.split("\n"):
         if line.startswith("diff --git "):
             path = old_line = None
         elif old_line is None and line.startswith("+++ "):
@@ -385,6 +385,12 @@ def markdown(data):
     return "\n\n".join(parts) + "\n"
 
 
+def read_trace(path):
+    # LF is the JSONL record terminator. U+0085 and U+2028 may occur inside JSON strings.
+    with path.open(encoding="utf-8") as stream:
+        return [json.loads(line) for line in stream]
+
+
 def analyze(out, cases):
     rows = []
     for case in cases:
@@ -394,7 +400,7 @@ def analyze(out, cases):
             record = json.loads((directory / "result.json").read_text())
             if (record["case"], record["group"]) != (case["id"], g):
                 raise ValueError("Result identity mismatch")
-            events = [json.loads(s) for s in (directory / "trajectory.jsonl").read_text().splitlines()]
+            events = read_trace(directory / "trajectory.jsonl")
             rows.append(attribute(case, record, events, oracle_patch, (directory / "submission.patch").read_text()))
     result = {**aggregate(rows), "trials": rows, "labels": LABELS,
               "error_attempts": len(list((out / ".attempts").glob("*/error.json")))}

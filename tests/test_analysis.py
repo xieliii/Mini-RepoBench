@@ -1,6 +1,8 @@
+from pathlib import Path
+import tempfile
 import unittest
 
-from bench.analysis import aggregate, attribute, changed_lines, markdown
+from bench.analysis import aggregate, attribute, changed_lines, markdown, read_trace
 
 
 ORACLE = """diff --git a/src/p/calc.py b/src/p/calc.py
@@ -31,6 +33,12 @@ def evaluate(turns, patch="", public=True, hidden=False, judge_update=None):
 
 
 class AnalysisTest(unittest.TestCase):
+    def test_json_lines_preserves_unicode_line_separators_in_model_output(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "trajectory.jsonl"
+            path.write_text('{"assistant":"a\u0085b\u2028c"}\n{"event":"finish"}\n')
+            self.assertEqual(read_trace(path), [{"assistant": "a\u0085b\u2028c"}, {"event": "finish"}])
+
     def test_overlap_uses_edited_parent_lines_or_insertion_anchor(self):
         self.assertEqual(changed_lines(ORACLE), {"src/p/calc.py": {5}})
         after_six = ORACLE.split("@@")[0] + "@@ -6,0 +7 @@\n+new\n"
