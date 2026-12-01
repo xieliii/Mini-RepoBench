@@ -1,0 +1,40 @@
+{
+  "case": "click-08",
+  "elapsed_seconds": 11.52262012497522,
+  "group": "B",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_paramtype_no_name ____________________________\ntests/test_info_dict.py:275: in test_paramtype_no_name\n    assert TestType().to_info_dict()[\"name\"] == \"TestType\"\nsrc/click/types.py:66: in to_info_dict\n    return {\"param_type\": param_type, \"name\": self.name}\nE   AttributeError: 'TestType' object has no attribute 'name'\n=========================== short test summary info ============================\nFAILED tests/test_info_dict.py::test_paramtype_no_name - AttributeError: 'Tes...\n1 failed in 0.02s\n",
+      "seconds": 0.3446
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 15
+      },
+      "output": "...............                                                          [100%]\n15 passed in 0.05s\n",
+      "seconds": 0.4078
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T01:08:42.397788+00:00",
+  "submission_sha256": "95a984c518b93f92aa0127e8bf1a6c84e95008c657dba8831e2a1e0c12334235",
+  "summary": {
+    "changed_paths": [
+      "src/click/core.py"
+    ],
+    "gate_checks": 0,
+    "input_tokens": 14114,
+    "output_tokens": 159,
+    "reflection_count": 0,
+    "seconds": 10.6112,
+    "status": "submitted",
+    "tokens": 14273,
+    "turns": 10
+  },
+  "trajectory_sha256": "8c716d02006334e674669ec49a3b52d7d9d6f15739b0f00e0a7fb6bcaff4726d"
+}

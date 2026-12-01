@@ -1,0 +1,40 @@
+{
+  "case": "jinja-09",
+  "elapsed_seconds": 33.90486179100117,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 2
+      },
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n________________________ test_unicode_whitespace[\\x0c] _________________________\ntests/test_regression.py:754: in test_unicode_whitespace\n    assert tmpl.render() == content\nE   AssertionError: assert 'Lorem ipsum\\n\\n\\nMore text' == 'Lorem ipsum\\n\\x0c\\nMore text'\nE       Lorem ipsum\nE     - \f\nE     + \nE       \nE       More text\n________________________ test_unicode_whitespace[\\x85] _________________________\ntests/test_regression.py:754: in test_unicode_whitespace\n    assert tmpl.render() == content\nE   AssertionError: assert 'Lorem ipsum\\n\\n\\nMore text' == 'Lorem ipsum\\n\\x85\\nMore text'\nE       Lorem ipsum\nE     - \nE     + \nE       \nE       More text\n=========================== short test summary info ============================\nFAILED tests/test_regression.py::test_unicode_whitespace[\\x0c] - AssertionErr...\nFAILED tests/test_regression.py::test_unicode_whitespace[\\x85] - AssertionErr...\n2 failed in 0.03s\n",
+      "seconds": 0.3548
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 12
+      },
+      "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+      "seconds": 0.4096
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T01:20:45.832727+00:00",
+  "submission_sha256": "8a5f046dfcc3520d1c9e474a5ef525a247563e7645a122354b009ace2851e112",
+  "summary": {
+    "changed_paths": [
+      "src/jinja2/compiler.py"
+    ],
+    "gate_checks": 0,
+    "input_tokens": 32101,
+    "output_tokens": 1073,
+    "reflection_count": 10,
+    "seconds": 33.0069,
+    "status": "step_limit",
+    "tokens": 33174,
+    "turns": 14
+  },
+  "trajectory_sha256": "1e1af0eeb6f6745435a22ef039e1d71a4a8b994e8f5f2450c4006095cdf231fb"
+}

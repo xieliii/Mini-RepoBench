@@ -1,0 +1,13 @@
+diff --git a/src/jinja2/environment.py b/src/jinja2/environment.py
+index 8a831db..fcc0b66 100644
+--- a/src/jinja2/environment.py
++++ b/src/jinja2/environment.py
+@@ -1424,7 +1424,7 @@ class Template:
+         """
+         ctx = self.new_context(vars, shared, locals)
+         return TemplateModule(
+-            self, ctx, [x async for x in self.root_render_func(ctx)]  # type: ignore
++            self, ctx, [x async for x in self.root_render_func(ctx, globals=vars)]  # type: ignore
+         )
+ 
+     @internalcode

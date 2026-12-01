@@ -1,0 +1,41 @@
+{
+  "case": "click-01",
+  "elapsed_seconds": 14.621031499991659,
+  "group": "B",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1,
+        "passed": 34
+      },
+      "output": "..................................F                                      [100%]\n=================================== FAILURES ===================================\n___________________________ test_help_param_priority ___________________________\ntests/test_commands.py:435: in test_help_param_priority\n    assert \"Value of b is: True\" not in result.stdout\nE   AssertionError: assert 'Value of b is: True' not in 'Value of b is: True\\n'\nE     'Value of b is: True' is contained here:\nE     Strings contain only whitespace, escaping them using repr()\nE       'Value of b is: True\\n'\n=========================== short test summary info ============================\nFAILED tests/test_commands.py::test_help_param_priority - AssertionError: ass...\n1 failed, 34 passed in 0.04s\n",
+      "seconds": 0.3824
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 15
+      },
+      "output": "...............                                                          [100%]\n15 passed in 0.08s\n",
+      "seconds": 0.4346
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T01:06:12.179299+00:00",
+  "submission_sha256": "3862ee0041b11d1b48e99413dd85d57bf0c0de55301ae444401d7495c172bcf8",
+  "summary": {
+    "changed_paths": [
+      "src/click/core.py"
+    ],
+    "gate_checks": 0,
+    "input_tokens": 16282,
+    "output_tokens": 313,
+    "reflection_count": 0,
+    "seconds": 13.6419,
+    "status": "submitted",
+    "tokens": 16595,
+    "turns": 14
+  },
+  "trajectory_sha256": "e3fd71a4fabef7b330420c26d9bb37dd0c129ae8c11b7860a4b5c3b737f091a3"
+}

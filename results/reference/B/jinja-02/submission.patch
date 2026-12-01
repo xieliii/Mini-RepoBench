@@ -1,0 +1,29 @@
+diff --git a/src/jinja2/exceptions.py b/src/jinja2/exceptions.py
+index 082ebe8..dbe32d1 100644
+--- a/src/jinja2/exceptions.py
++++ b/src/jinja2/exceptions.py
+@@ -86,6 +86,7 @@ class TemplatesNotFound(TemplateNotFound):
+ 
+ 
+ class TemplateSyntaxError(TemplateError):
++def __init__(self,
+     """Raised to tell the user that there is a problem with the template."""
+ 
+     def __init__(
+diff --git a/src/jinja2/parser.py b/src/jinja2/parser.py
+index 12703a9..ff9b3d5 100644
+--- a/src/jinja2/parser.py
++++ b/src/jinja2/parser.py
+@@ -76,6 +76,12 @@ class Parser:
+         msg: str,
+         lineno: t.Optional[int] = None,
+         exc: t.Type[TemplateSyntaxError] = TemplateSyntaxError,
++def parse_translation_block(self, name, args, kwargs, body):
++def parse_translation_block(self, name, args, kwargs, body):
++def parse_translation_block(self, name, args, kwargs, body):
++def parse_translation_block(self, name, args, kwargs, body):
++def parse_translation_block(self, name, args, kwargs, body):
++def parse_translation_block(self, name, args, kwargs, body):
+     ) -> "te.NoReturn":
+         """Convenience method that raises `exc` with the message, passed
+         line number or last line number as well as the current name and

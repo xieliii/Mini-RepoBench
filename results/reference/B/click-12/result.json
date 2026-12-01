@@ -1,0 +1,36 @@
+{
+  "case": "click-12",
+  "elapsed_seconds": 10.278966833022423,
+  "group": "B",
+  "judge": {
+    "hidden": {
+      "code": 4,
+      "counts": {},
+      "output": "/Users/shirley/Documents/ChatGPT/开源/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: NameError: name 'Parameter' is not defined (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:6: in <module>\n    from click.testing import CliRunner\nsrc/click/__init__.py:7: in <module>\n    from .core import Argument as Argument\nsrc/click/core.py:1926: in <module>\n    class Parameter:\nsrc/click/core.py:2241: in Parameter\n    def type_cast_value(self, ctx: Context, value: t.Any, param: Parameter=None) -> t.Any:\nE   NameError: name 'Parameter' is not defined\n",
+      "seconds": 0.3463
+    },
+    "public": {
+      "code": 4,
+      "counts": {},
+      "output": "/Users/shirley/Documents/ChatGPT/开源/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: NameError: name 'Parameter' is not defined (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:6: in <module>\n    from click.testing import CliRunner\nsrc/click/__init__.py:7: in <module>\n    from .core import Argument as Argument\nsrc/click/core.py:1926: in <module>\n    class Parameter:\nsrc/click/core.py:2241: in Parameter\n    def type_cast_value(self, ctx: Context, value: t.Any, param: Parameter=None) -> t.Any:\nE   NameError: name 'Parameter' is not defined\n",
+      "seconds": 0.3549
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T01:10:19.330818+00:00",
+  "submission_sha256": "481627bab8c2a3c7d2da5bf8e1bf433680e927c4cae96631da5a08beb84e7eb0",
+  "summary": {
+    "changed_paths": [
+      "src/click/core.py"
+    ],
+    "gate_checks": 0,
+    "input_tokens": 8916,
+    "output_tokens": 180,
+    "reflection_count": 0,
+    "seconds": 9.4158,
+    "status": "submitted",
+    "tokens": 9096,
+    "turns": 7
+  },
+  "trajectory_sha256": "b1a8e579592649f5d21f0682fe1c5547c43aa0eaa8d29adc661c058065fb31b0"
+}

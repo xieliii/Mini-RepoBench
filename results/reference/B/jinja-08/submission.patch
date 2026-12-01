@@ -1,0 +1,13 @@
+diff --git a/src/jinja2/environment.py b/src/jinja2/environment.py
+index 8a831db..1257dd2 100644
+--- a/src/jinja2/environment.py
++++ b/src/jinja2/environment.py
+@@ -1666,7 +1666,7 @@ class TemplateStream:
+         return self
+ 
+     def __next__(self) -> str:
+-        return self._next()  # type: ignore
++        return self._next()
+ 
+ 
+ # hook in default template class.  if anyone reads this comment: ignore that

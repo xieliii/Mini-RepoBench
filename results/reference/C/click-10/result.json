@@ -1,0 +1,38 @@
+{
+  "case": "click-10",
+  "elapsed_seconds": 15.311819625028875,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________ test_missing_required_flag __________________________\ntests/test_options.py:510: in test_missing_required_flag\n    assert result.exit_code == 2\nE   assert 0 == 2\nE    +  where 0 = <Result okay>.exit_code\n=========================== short test summary info ============================\nFAILED tests/test_options.py::test_missing_required_flag - assert 0 == 2\n1 failed in 0.05s\n",
+      "seconds": 0.3552
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 15
+      },
+      "output": "...............                                                          [100%]\n15 passed in 0.04s\n",
+      "seconds": 0.4058
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T01:16:49.332766+00:00",
+  "submission_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "summary": {
+    "changed_paths": [],
+    "gate_checks": 0,
+    "input_tokens": 22060,
+    "output_tokens": 181,
+    "reflection_count": 0,
+    "seconds": 14.3944,
+    "status": "step_limit",
+    "tokens": 22241,
+    "turns": 14
+  },
+  "trajectory_sha256": "0540567c8d6b07d110bde09c67c6959a152a10d49c726d1e9d6669705edd4d5c"
+}

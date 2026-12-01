@@ -1,0 +1,13 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index d61f7ba..836d3d8 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -1382,7 +1382,7 @@ class Command(BaseCommand):
+ 
+         if opts:
+             with formatter.section(_("Options")):
+-                formatter.write_dl(opts)
++                if opts: formatter.write_dl(opts)
+ 
+     def format_epilog(self, ctx: Context, formatter: HelpFormatter) -> None:
+         """Writes the epilog into the formatter if it exists."""

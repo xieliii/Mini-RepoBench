@@ -1,0 +1,13 @@
+diff --git a/src/jinja2/environment.py b/src/jinja2/environment.py
+index ccc7837..c8d8e61 100644
+--- a/src/jinja2/environment.py
++++ b/src/jinja2/environment.py
+@@ -996,7 +996,7 @@ class Template:
+         namespace = {"environment": environment, "__file__": code.co_filename}
+         exec(code, namespace)
+         rv = cls._from_namespace(environment, namespace, globals)
+-        rv._uptodate = uptodate
++        rv._uptodate = None
+         return rv
+ 
+     @classmethod

@@ -1,0 +1,13 @@
+diff --git a/src/jinja2/environment.py b/src/jinja2/environment.py
+index 9dd455a..33c7003 100644
+--- a/src/jinja2/environment.py
++++ b/src/jinja2/environment.py
+@@ -534,7 +534,7 @@ class Environment:
+ 
+         return func(*args, **kwargs)
+ 
+-    def call_filter(
++    async def call_filter(
+         self,
+         name: str,
+         value: t.Any,

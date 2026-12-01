@@ -1,0 +1,41 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index 77a536a..05d8ecf 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -1924,6 +1924,18 @@ def _check_iter(value: t.Any) -> t.Iterator[t.Any]:
+ 
+ 
+ class Parameter:
++    def __init__(self, *args, **kwargs):
++        super().__init__(*args, **kwargs)
++    def type_cast_value(self, ctx: Context, value: t.Any, param: Parameter=None) -> t.Any:
++        return value
++    def __repr__(self):
++        return f'Parameter({self.name!r}, type={self.type!r})'
++    def __init__(self, *args, **kwargs):
++        super().__init__(*args, **kwargs)
++    def type_cast_value(self, ctx: Context, value: t.Any, param: Parameter=None) -> t.Any:
++        return value
++    def __init__(self, *args, **kwargs):
++        super().__init__(*args, **kwargs)
+     r"""A parameter to a command comes in two versions: they are either
+     :class:`Option`\s or :class:`Argument`\s.  Other subclasses are currently
+     not supported by design as some of the internals for parsing are
+@@ -2238,7 +2250,7 @@ class Parameter:
+ 
+         return value, source
+ 
+-    def type_cast_value(self, ctx: Context, value: t.Any) -> t.Any:
++    def type_cast_value(self, ctx: Context, value: t.Any, param: Parameter=None) -> t.Any:
+         """Convert and validate a value against the option's
+         :attr:`type`, :attr:`multiple`, and :attr:`nargs`.
+         """
+@@ -2298,7 +2310,7 @@ class Parameter:
+         return False
+ 
+     def process_value(self, ctx: Context, value: t.Any) -> t.Any:
+-        value = self.type_cast_value(ctx, value)
++        value = self.type_cast_value(ctx, value, param=self)
+ 
+         if self.required and self.value_is_missing(value):
+             raise MissingParameter(ctx=ctx, param=self)

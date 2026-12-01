@@ -1,0 +1,41 @@
+{
+  "case": "click-09",
+  "elapsed_seconds": 21.955659833038226,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1,
+        "passed": 1
+      },
+      "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n___________________ test_no_command_result_callback[False-1] ___________________\ntests/test_chain.py:104: in test_no_command_result_callback\n    assert result.output == expect\nE   AssertionError: assert '' == '1'\nE     - 1\n=========================== short test summary info ============================\nFAILED tests/test_chain.py::test_no_command_result_callback[False-1] - Assert...\n1 failed, 1 passed in 0.02s\n",
+      "seconds": 0.2998
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 15
+      },
+      "output": "...............                                                          [100%]\n15 passed in 0.04s\n",
+      "seconds": 0.355
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T01:16:27.376414+00:00",
+  "submission_sha256": "a8fcefb7f6daac5973d46975ac4bebe819865eb80babe969fdd89d786642021e",
+  "summary": {
+    "changed_paths": [
+      "src/click/core.py"
+    ],
+    "gate_checks": 1,
+    "input_tokens": 31023,
+    "output_tokens": 323,
+    "reflection_count": 1,
+    "seconds": 21.1391,
+    "status": "step_limit",
+    "tokens": 31346,
+    "turns": 14
+  },
+  "trajectory_sha256": "99354f2f064513a8b3faa886026cd3ed5d6efcebf6762ddae408504a9217ad35"
+}

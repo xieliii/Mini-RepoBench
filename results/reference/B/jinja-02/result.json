@@ -1,0 +1,37 @@
+{
+  "case": "jinja-02",
+  "elapsed_seconds": 22.39981158298906,
+  "group": "B",
+  "judge": {
+    "hidden": {
+      "code": 4,
+      "counts": {},
+      "output": "/Users/shirley/Documents/ChatGPT/开源/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: IndentationError: expected an indented block (exceptions.py, line 89) (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:5: in <module>\n    from jinja2 import loaders\nsrc/jinja2/__init__.py:8: in <module>\n    from .environment import Environment as Environment\nsrc/jinja2/environment.py:17: in <module>\n    from .compiler import CodeGenerator\nsrc/jinja2/compiler.py:13: in <module>\n    from .exceptions import TemplateAssertionError\nE     File \"src/jinja2/exceptions.py\", line 89\nE       def __init__(self,\nE       ^\nE   IndentationError: expected an indented block\n",
+      "seconds": 0.351
+    },
+    "public": {
+      "code": 4,
+      "counts": {},
+      "output": "/Users/shirley/Documents/ChatGPT/开源/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: IndentationError: expected an indented block (exceptions.py, line 89) (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:5: in <module>\n    from jinja2 import loaders\nsrc/jinja2/__init__.py:8: in <module>\n    from .environment import Environment as Environment\nsrc/jinja2/environment.py:17: in <module>\n    from .compiler import CodeGenerator\nsrc/jinja2/compiler.py:13: in <module>\n    from .exceptions import TemplateAssertionError\nE     File \"src/jinja2/exceptions.py\", line 89\nE       def __init__(self,\nE       ^\nE   IndentationError: expected an indented block\n",
+      "seconds": 0.3552
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T01:10:59.088257+00:00",
+  "submission_sha256": "ce0a82149dc5e7cd04727875290ea5b69e0e57307fa4f9a09a48a974e06505de",
+  "summary": {
+    "changed_paths": [
+      "src/jinja2/exceptions.py",
+      "src/jinja2/parser.py"
+    ],
+    "gate_checks": 0,
+    "input_tokens": 24439,
+    "output_tokens": 567,
+    "reflection_count": 0,
+    "seconds": 21.5136,
+    "status": "submitted",
+    "tokens": 25006,
+    "turns": 14
+  },
+  "trajectory_sha256": "32bf99223811c2d6c22509f3ba13833985e616b15cec9fa96fe52e7ad57437c0"
+}

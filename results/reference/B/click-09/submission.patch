@@ -1,0 +1,13 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index 9ba738b..5c2ab28 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -1562,7 +1562,7 @@ class MultiCommand(Command):
+             old_callback = self._result_callback
+ 
+             if old_callback is None or replace:
+-                self._result_callback = f
++                return f
+                 return f
+ 
+             def function(__value, *args, **kwargs):  # type: ignore

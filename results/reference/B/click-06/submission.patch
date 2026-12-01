@@ -1,0 +1,13 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index d61f7ba..76e2f9b 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -701,7 +701,7 @@ class Context:
+         """Helper method to get formatted help page for the current
+         context and command.
+         """
+-        return self.command.get_help(self)
++        return self.command.get_help(self).strip() if self.command.get_help(self) else ''
+ 
+     def _make_sub_context(self, command: "Command") -> "Context":
+         """Create a new context of the same type as this context, but

@@ -1,0 +1,8602 @@
+{
+  "error_attempts": 0,
+  "groups": {
+    "A": {
+      "consecutive_error_cases": 11,
+      "failed": 25,
+      "failure_counts": {
+        "candidate_import_failure": 1,
+        "edit_rejected": 6,
+        "no_gold_file_read": 10,
+        "no_source_change": 2,
+        "other_file_patch": 1,
+        "other_site_patch": 1,
+        "overlapping_site_failure": 1,
+        "protocol_loop": 1,
+        "repeated_tool_error": 2
+      },
+      "failure_share_pct": {
+        "candidate_import_failure": 4.0,
+        "edit_rejected": 24.0,
+        "no_gold_file_read": 40.0,
+        "no_source_change": 8.0,
+        "other_file_patch": 4.0,
+        "other_site_patch": 4.0,
+        "overlapping_site_failure": 4.0,
+        "protocol_loop": 4.0,
+        "repeated_tool_error": 8.0
+      },
+      "gate_checks": 0,
+      "gold_file_read_cases": 10,
+      "gold_line_read_cases": 1,
+      "mean": {
+        "elapsed_seconds": 16.018,
+        "input_tokens": 15058.32,
+        "output_tokens": 400.76,
+        "solver_seconds": 15.109,
+        "tokens": 15459.08,
+        "turns": 13.36
+      },
+      "median": {
+        "elapsed_seconds": 13.337,
+        "input_tokens": 13654,
+        "output_tokens": 239,
+        "solver_seconds": 12.443,
+        "tokens": 13982,
+        "turns": 14
+      },
+      "n": 25,
+      "nonempty_submission_cases": 4,
+      "passed_gate_checks": 0,
+      "reflection_cases": 0,
+      "reflection_count": 0,
+      "resolved": 0,
+      "resolved_rate_pct": 0.0,
+      "same_error_cases": 8,
+      "status_counts": {
+        "step_limit": 17,
+        "submitted": 8
+      },
+      "tool_error_type_cases": {
+        "action_format": 4,
+        "edit_anchor": 6,
+        "path_read": 1,
+        "scope": 5,
+        "test_startup": 1,
+        "test_target": 5
+      },
+      "tool_error_type_counts": {
+        "action_format": 12,
+        "edit_anchor": 32,
+        "path_read": 4,
+        "scope": 6,
+        "test_startup": 1,
+        "test_target": 19
+      }
+    },
+    "B": {
+      "consecutive_error_cases": 16,
+      "failed": 25,
+      "failure_counts": {
+        "candidate_import_failure": 2,
+        "edit_rejected": 6,
+        "no_gold_file_read": 5,
+        "no_source_change": 1,
+        "other_file_patch": 4,
+        "other_site_patch": 5,
+        "protocol_loop": 1,
+        "public_regression": 1
+      },
+      "failure_share_pct": {
+        "candidate_import_failure": 8.0,
+        "edit_rejected": 24.0,
+        "no_gold_file_read": 20.0,
+        "no_source_change": 4.0,
+        "other_file_patch": 16.0,
+        "other_site_patch": 20.0,
+        "protocol_loop": 4.0,
+        "public_regression": 4.0
+      },
+      "gate_checks": 0,
+      "gold_file_read_cases": 11,
+      "gold_line_read_cases": 0,
+      "mean": {
+        "elapsed_seconds": 18.417,
+        "input_tokens": 20266.4,
+        "output_tokens": 420.12,
+        "solver_seconds": 17.501,
+        "tokens": 20686.52,
+        "turns": 13.4
+      },
+      "median": {
+        "elapsed_seconds": 16.038,
+        "input_tokens": 18551,
+        "output_tokens": 347,
+        "solver_seconds": 15.1,
+        "tokens": 19117,
+        "turns": 14
+      },
+      "n": 25,
+      "nonempty_submission_cases": 12,
+      "passed_gate_checks": 0,
+      "reflection_cases": 0,
+      "reflection_count": 0,
+      "resolved": 0,
+      "resolved_rate_pct": 0.0,
+      "same_error_cases": 11,
+      "status_counts": {
+        "step_limit": 15,
+        "submitted": 10
+      },
+      "tool_error_type_cases": {
+        "action_format": 4,
+        "edit_anchor": 10,
+        "no_op_edit": 2,
+        "scope": 3,
+        "test_failure": 4,
+        "test_startup": 3,
+        "test_target": 6
+      },
+      "tool_error_type_counts": {
+        "action_format": 21,
+        "edit_anchor": 73,
+        "no_op_edit": 3,
+        "scope": 3,
+        "test_failure": 4,
+        "test_startup": 5,
+        "test_target": 12
+      }
+    },
+    "C": {
+      "consecutive_error_cases": 18,
+      "failed": 25,
+      "failure_counts": {
+        "candidate_import_failure": 4,
+        "edit_rejected": 6,
+        "no_gold_file_read": 4,
+        "other_file_patch": 4,
+        "other_site_patch": 4,
+        "protocol_loop": 1,
+        "public_regression": 2
+      },
+      "failure_share_pct": {
+        "candidate_import_failure": 16.0,
+        "edit_rejected": 24.0,
+        "no_gold_file_read": 16.0,
+        "other_file_patch": 16.0,
+        "other_site_patch": 16.0,
+        "protocol_loop": 4.0,
+        "public_regression": 8.0
+      },
+      "gate_checks": 6,
+      "gold_file_read_cases": 9,
+      "gold_line_read_cases": 2,
+      "mean": {
+        "elapsed_seconds": 20.349,
+        "input_tokens": 24144.12,
+        "output_tokens": 429.2,
+        "solver_seconds": 19.46,
+        "tokens": 24573.32,
+        "turns": 13.72
+      },
+      "median": {
+        "elapsed_seconds": 20.07,
+        "input_tokens": 22349,
+        "output_tokens": 424,
+        "solver_seconds": 19.149,
+        "tokens": 22528,
+        "turns": 14
+      },
+      "n": 25,
+      "nonempty_submission_cases": 14,
+      "passed_gate_checks": 5,
+      "reflection_cases": 18,
+      "reflection_count": 81,
+      "resolved": 0,
+      "resolved_rate_pct": 0.0,
+      "same_error_cases": 14,
+      "status_counts": {
+        "step_limit": 22,
+        "submitted": 3
+      },
+      "tool_error_type_cases": {
+        "action_format": 4,
+        "edit_anchor": 15,
+        "gate_empty": 1,
+        "scope": 8,
+        "test_failure": 2,
+        "test_startup": 2,
+        "test_target": 7
+      },
+      "tool_error_type_counts": {
+        "action_format": 15,
+        "edit_anchor": 85,
+        "gate_empty": 1,
+        "scope": 14,
+        "test_failure": 3,
+        "test_startup": 4,
+        "test_target": 19
+      }
+    }
+  },
+  "labels": {
+    "candidate_import_failure": "候选源码导致语法或导入错误，阻断测试收集",
+    "edit_rejected": "尝试编辑源码，工具拒绝且最终无源码补丁",
+    "judge_inconclusive": "裁判未产生有效的测试通过或失败计数",
+    "no_gold_file_read": "未直接读取历史修复文件且无源码补丁",
+    "no_source_change": "读取了历史修复文件，最终无源码补丁",
+    "other_file_patch": "提交仅修改了历史修复以外的文件",
+    "other_site_patch": "提交涉及历史修复文件，但改动位置不相交",
+    "overlapping_site_failure": "改到历史修复位置，隐藏行为仍错误",
+    "protocol_loop": "结尾连续两次无法解析模型指令且无源码补丁",
+    "public_regression": "破坏父版本公开冒烟用例",
+    "repeated_lookup": "结尾连续重复同一查询且无源码补丁",
+    "repeated_tool_error": "结尾连续工具报错且无源码补丁",
+    "resolved": "隐藏回归与公开冒烟均通过",
+    "selftest_gap": "最终源码通过自写测试，隐藏用例仍失败",
+    "test_target_loop": "结尾连续两次测试目标无效或未收集到用例，且无源码补丁"
+  },
+  "paired": {
+    "A_B": {
+      "both_fail": [
+        "click-01",
+        "click-02",
+        "click-03",
+        "click-04",
+        "click-05",
+        "click-06",
+        "click-07",
+        "click-08",
+        "click-09",
+        "click-10",
+        "click-11",
+        "click-12",
+        "click-13",
+        "jinja-01",
+        "jinja-02",
+        "jinja-03",
+        "jinja-04",
+        "jinja-05",
+        "jinja-06",
+        "jinja-07",
+        "jinja-08",
+        "jinja-09",
+        "jinja-10",
+        "jinja-11",
+        "jinja-12"
+      ],
+      "both_pass": [],
+      "gains": [],
+      "losses": [],
+      "mean_difference": {
+        "elapsed_seconds": 2.399,
+        "input_tokens": 5208.08,
+        "output_tokens": 19.36,
+        "solver_seconds": 2.392,
+        "tokens": 5227.44,
+        "turns": 0.04
+      },
+      "transitions": {
+        "candidate_import_failure": {
+          "other_site_patch": [
+            "click-01"
+          ]
+        },
+        "edit_rejected": {
+          "candidate_import_failure": [
+            "jinja-02"
+          ],
+          "edit_rejected": [
+            "click-03",
+            "click-05"
+          ],
+          "no_gold_file_read": [
+            "jinja-06"
+          ],
+          "other_site_patch": [
+            "click-06"
+          ],
+          "public_regression": [
+            "jinja-12"
+          ]
+        },
+        "no_gold_file_read": {
+          "candidate_import_failure": [
+            "click-12"
+          ],
+          "edit_rejected": [
+            "jinja-04"
+          ],
+          "no_gold_file_read": [
+            "click-13",
+            "jinja-05"
+          ],
+          "other_file_patch": [
+            "click-08",
+            "jinja-03",
+            "jinja-07",
+            "jinja-08"
+          ],
+          "other_site_patch": [
+            "click-09",
+            "jinja-10"
+          ]
+        },
+        "no_source_change": {
+          "no_gold_file_read": [
+            "jinja-01"
+          ],
+          "no_source_change": [
+            "click-02"
+          ]
+        },
+        "other_file_patch": {
+          "no_gold_file_read": [
+            "jinja-11"
+          ]
+        },
+        "other_site_patch": {
+          "other_site_patch": [
+            "click-07"
+          ]
+        },
+        "overlapping_site_failure": {
+          "edit_rejected": [
+            "click-11"
+          ]
+        },
+        "protocol_loop": {
+          "protocol_loop": [
+            "click-04"
+          ]
+        },
+        "repeated_tool_error": {
+          "edit_rejected": [
+            "click-10",
+            "jinja-09"
+          ]
+        }
+      }
+    },
+    "A_C": {
+      "both_fail": [
+        "click-01",
+        "click-02",
+        "click-03",
+        "click-04",
+        "click-05",
+        "click-06",
+        "click-07",
+        "click-08",
+        "click-09",
+        "click-10",
+        "click-11",
+        "click-12",
+        "click-13",
+        "jinja-01",
+        "jinja-02",
+        "jinja-03",
+        "jinja-04",
+        "jinja-05",
+        "jinja-06",
+        "jinja-07",
+        "jinja-08",
+        "jinja-09",
+        "jinja-10",
+        "jinja-11",
+        "jinja-12"
+      ],
+      "both_pass": [],
+      "gains": [],
+      "losses": [],
+      "mean_difference": {
+        "elapsed_seconds": 4.331,
+        "input_tokens": 9085.8,
+        "output_tokens": 28.44,
+        "solver_seconds": 4.351,
+        "tokens": 9114.24,
+        "turns": 0.36
+      },
+      "transitions": {
+        "candidate_import_failure": {
+          "public_regression": [
+            "click-01"
+          ]
+        },
+        "edit_rejected": {
+          "candidate_import_failure": [
+            "jinja-12"
+          ],
+          "edit_rejected": [
+            "click-03",
+            "click-05",
+            "jinja-02"
+          ],
+          "no_gold_file_read": [
+            "jinja-06"
+          ],
+          "other_site_patch": [
+            "click-06"
+          ]
+        },
+        "no_gold_file_read": {
+          "candidate_import_failure": [
+            "click-12",
+            "jinja-03",
+            "jinja-04"
+          ],
+          "no_gold_file_read": [
+            "jinja-07",
+            "jinja-08"
+          ],
+          "other_file_patch": [
+            "click-08",
+            "click-13",
+            "jinja-05"
+          ],
+          "other_site_patch": [
+            "click-09",
+            "jinja-10"
+          ]
+        },
+        "no_source_change": {
+          "other_site_patch": [
+            "click-02"
+          ],
+          "protocol_loop": [
+            "jinja-01"
+          ]
+        },
+        "other_file_patch": {
+          "edit_rejected": [
+            "jinja-11"
+          ]
+        },
+        "other_site_patch": {
+          "public_regression": [
+            "click-07"
+          ]
+        },
+        "overlapping_site_failure": {
+          "edit_rejected": [
+            "click-11"
+          ]
+        },
+        "protocol_loop": {
+          "edit_rejected": [
+            "click-04"
+          ]
+        },
+        "repeated_tool_error": {
+          "no_gold_file_read": [
+            "click-10"
+          ],
+          "other_file_patch": [
+            "jinja-09"
+          ]
+        }
+      }
+    },
+    "B_C": {
+      "both_fail": [
+        "click-01",
+        "click-02",
+        "click-03",
+        "click-04",
+        "click-05",
+        "click-06",
+        "click-07",
+        "click-08",
+        "click-09",
+        "click-10",
+        "click-11",
+        "click-12",
+        "click-13",
+        "jinja-01",
+        "jinja-02",
+        "jinja-03",
+        "jinja-04",
+        "jinja-05",
+        "jinja-06",
+        "jinja-07",
+        "jinja-08",
+        "jinja-09",
+        "jinja-10",
+        "jinja-11",
+        "jinja-12"
+      ],
+      "both_pass": [],
+      "gains": [],
+      "losses": [],
+      "mean_difference": {
+        "elapsed_seconds": 1.932,
+        "input_tokens": 3877.72,
+        "output_tokens": 9.08,
+        "solver_seconds": 1.96,
+        "tokens": 3886.8,
+        "turns": 0.32
+      },
+      "transitions": {
+        "candidate_import_failure": {
+          "candidate_import_failure": [
+            "click-12"
+          ],
+          "edit_rejected": [
+            "jinja-02"
+          ]
+        },
+        "edit_rejected": {
+          "candidate_import_failure": [
+            "jinja-04"
+          ],
+          "edit_rejected": [
+            "click-03",
+            "click-05",
+            "click-11"
+          ],
+          "no_gold_file_read": [
+            "click-10"
+          ],
+          "other_file_patch": [
+            "jinja-09"
+          ]
+        },
+        "no_gold_file_read": {
+          "edit_rejected": [
+            "jinja-11"
+          ],
+          "no_gold_file_read": [
+            "jinja-06"
+          ],
+          "other_file_patch": [
+            "click-13",
+            "jinja-05"
+          ],
+          "protocol_loop": [
+            "jinja-01"
+          ]
+        },
+        "no_source_change": {
+          "other_site_patch": [
+            "click-02"
+          ]
+        },
+        "other_file_patch": {
+          "candidate_import_failure": [
+            "jinja-03"
+          ],
+          "no_gold_file_read": [
+            "jinja-07",
+            "jinja-08"
+          ],
+          "other_file_patch": [
+            "click-08"
+          ]
+        },
+        "other_site_patch": {
+          "other_site_patch": [
+            "click-06",
+            "click-09",
+            "jinja-10"
+          ],
+          "public_regression": [
+            "click-01",
+            "click-07"
+          ]
+        },
+        "protocol_loop": {
+          "edit_rejected": [
+            "click-04"
+          ]
+        },
+        "public_regression": {
+          "candidate_import_failure": [
+            "jinja-12"
+          ]
+        }
+      }
+    }
+  },
+  "trials": [
+    {
+      "candidate_collection_errors": {
+        "hidden": {
+          "exception": "SyntaxError",
+          "file": "src/click/core.py",
+          "line": 1283
+        },
+        "public": {
+          "exception": "SyntaxError",
+          "file": "src/click/core.py",
+          "line": 1283
+        }
+      },
+      "case": "click-01",
+      "consecutive_error_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 1,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 13.828343959001359,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "A",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 13654,
+      "label": "candidate_import_failure",
+      "output_tokens": 328,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "fail",
+      "read_gold_files": [
+        "src/click/core.py"
+      ],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 13.0768,
+      "source_edit_steps": [
+        3
+      ],
+      "status": "submitted",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          9,
+          10
+        ],
+        "tools": [
+          "test",
+          "test"
+        ]
+      },
+      "tokens": 13982,
+      "tool_error_steps": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "tool_errors": [
+        {
+          "step": 4,
+          "type": "test_startup"
+        },
+        {
+          "step": 5,
+          "type": "scope"
+        },
+        {
+          "step": 6,
+          "type": "scope"
+        },
+        {
+          "step": 7,
+          "type": "test_target"
+        },
+        {
+          "step": 8,
+          "type": "test_target"
+        },
+        {
+          "step": 9,
+          "type": "test_target"
+        },
+        {
+          "step": 10,
+          "type": "test_target"
+        }
+      ],
+      "turns": 11,
+      "visible_gold_lines": [],
+      "written_files": [
+        "src/click/core.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-01",
+      "consecutive_error_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 1,
+          "tool": "search"
+        },
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 2,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 14.621031499991659,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "B",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/click/core.py"
+      ],
+      "input_tokens": 16282,
+      "label": "other_site_patch",
+      "output_tokens": 313,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [
+        "src/click/core.py"
+      ],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "solver_seconds": 13.6419,
+      "source_edit_steps": [
+        12
+      ],
+      "status": "submitted",
+      "terminal_pattern": null,
+      "tokens": 16595,
+      "tool_error_steps": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13
+      ],
+      "tool_errors": [
+        {
+          "step": 4,
+          "type": "action_format"
+        },
+        {
+          "step": 5,
+          "type": "action_format"
+        },
+        {
+          "step": 6,
+          "type": "action_format"
+        },
+        {
+          "step": 7,
+          "type": "action_format"
+        },
+        {
+          "step": 8,
+          "type": "action_format"
+        },
+        {
+          "step": 9,
+          "type": "action_format"
+        },
+        {
+          "step": 10,
+          "type": "action_format"
+        },
+        {
+          "step": 11,
+          "type": "action_format"
+        },
+        {
+          "step": 13,
+          "type": "test_target"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": [
+        "src/click/core.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-01",
+      "consecutive_error_pairs": [
+        [
+          7,
+          8
+        ],
+        [
+          11,
+          12
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 1,
+          "tool": "search"
+        },
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 2,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 15.88716437498806,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "C",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/click/core.py"
+      ],
+      "input_tokens": 18954,
+      "label": "public_regression",
+      "output_tokens": 318,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "fail",
+      "read_gold_files": [
+        "src/click/core.py"
+      ],
+      "reflection_steps": [
+        8,
+        12
+      ],
+      "rejected_source_edit_steps": [
+        14
+      ],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 14.8965,
+      "source_edit_steps": [
+        6,
+        10
+      ],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 19272,
+      "tool_error_steps": [
+        7,
+        8,
+        11,
+        12,
+        14
+      ],
+      "tool_errors": [
+        {
+          "step": 7,
+          "type": "test_target"
+        },
+        {
+          "step": 8,
+          "type": "test_target"
+        },
+        {
+          "step": 11,
+          "type": "test_target"
+        },
+        {
+          "step": 12,
+          "type": "test_target"
+        },
+        {
+          "step": 14,
+          "type": "edit_anchor"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [
+        {
+          "parent_lines": [
+            1290
+          ],
+          "path": "src/click/core.py",
+          "step": 5
+        }
+      ],
+      "written_files": [
+        "src/click/core.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-02",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 1,
+          "tool": "search"
+        },
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 7,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 13.336677332990803,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "A",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 17225,
+      "label": "no_source_change",
+      "output_tokens": 179,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [
+        "src/click/core.py"
+      ],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 12.4433,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 17404,
+      "tool_error_steps": [],
+      "tool_errors": [],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-02",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 1,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 14.230193292023614,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "B",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/click/core.py"
+      ],
+      "input_tokens": 19629,
+      "label": "no_source_change",
+      "output_tokens": 177,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [
+        "src/click/core.py"
+      ],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 13.3774,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 19806,
+      "tool_error_steps": [],
+      "tool_errors": [],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-02",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 1,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 14.51451333402656,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "C",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/click/core.py"
+      ],
+      "input_tokens": 20066,
+      "label": "other_site_patch",
+      "output_tokens": 207,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 13.6052,
+      "source_edit_steps": [
+        14
+      ],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 20273,
+      "tool_error_steps": [],
+      "tool_errors": [],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": [
+        "src/click/core.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-03",
+      "consecutive_error_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 1,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 53.74489166698186,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "A",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 20833,
+      "label": "edit_rejected",
+      "output_tokens": 2449,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [
+        "src/click/core.py"
+      ],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ]
+      ],
+      "solver_seconds": 52.8433,
+      "source_edit_steps": [],
+      "status": "submitted",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          12,
+          13
+        ],
+        "tools": [
+          "edit",
+          ""
+        ]
+      },
+      "tokens": 23282,
+      "tool_error_steps": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "tool_errors": [
+        {
+          "step": 4,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 5,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 6,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 7,
+          "type": "scope"
+        },
+        {
+          "step": 8,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 9,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 10,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 11,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 12,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 13,
+          "type": "action_format"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-03",
+      "consecutive_error_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 3,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 25.77200408303179,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "B",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/click/core.py"
+      ],
+      "input_tokens": 21152,
+      "label": "edit_rejected",
+      "output_tokens": 838,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [
+        "src/click/core.py"
+      ],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "solver_seconds": 24.8092,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          13,
+          14
+        ],
+        "tools": [
+          "edit",
+          "edit"
+        ]
+      },
+      "tokens": 21990,
+      "tool_error_steps": [
+        2,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tool_errors": [
+        {
+          "step": 2,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 4,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 5,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 6,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 7,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 8,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 9,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 10,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 11,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 12,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 13,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 14,
+          "type": "edit_anchor"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-03",
+      "consecutive_error_pairs": [
+        [
+          3,
+          4
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 1,
+          "tool": "map"
+        },
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 5,
+          "tool": "map"
+        }
+      ],
+      "elapsed_seconds": 20.07029483403312,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "C",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/click/core.py"
+      ],
+      "input_tokens": 23558,
+      "label": "edit_rejected",
+      "output_tokens": 455,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [
+        "src/click/core.py"
+      ],
+      "reflection_steps": [
+        4,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "rejected_source_edit_steps": [
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          3,
+          4
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "solver_seconds": 19.1489,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          13,
+          14
+        ],
+        "tools": [
+          "edit",
+          "edit"
+        ]
+      },
+      "tokens": 24013,
+      "tool_error_steps": [
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tool_errors": [
+        {
+          "step": 3,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 4,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 7,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 8,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 9,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 10,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 11,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 12,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 13,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 14,
+          "type": "edit_anchor"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-04",
+      "consecutive_error_pairs": [
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/types.py"
+          ],
+          "step": 2,
+          "tool": "files"
+        }
+      ],
+      "elapsed_seconds": 21.220525874989107,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/types.py"
+      ],
+      "group": "A",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 21364,
+      "label": "protocol_loop",
+      "output_tokens": 502,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "solver_seconds": 20.3234,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          13,
+          14
+        ],
+        "tools": [
+          "",
+          ""
+        ]
+      },
+      "tokens": 21866,
+      "tool_error_steps": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tool_errors": [
+        {
+          "step": 7,
+          "type": "action_format"
+        },
+        {
+          "step": 8,
+          "type": "action_format"
+        },
+        {
+          "step": 9,
+          "type": "action_format"
+        },
+        {
+          "step": 10,
+          "type": "action_format"
+        },
+        {
+          "step": 11,
+          "type": "action_format"
+        },
+        {
+          "step": 12,
+          "type": "action_format"
+        },
+        {
+          "step": 13,
+          "type": "action_format"
+        },
+        {
+          "step": 14,
+          "type": "action_format"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-04",
+      "consecutive_error_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "discovery_hits": [],
+      "elapsed_seconds": 37.58621470798971,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/types.py"
+      ],
+      "group": "B",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 30063,
+      "label": "protocol_loop",
+      "output_tokens": 1301,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "solver_seconds": 36.6565,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          13,
+          14
+        ],
+        "tools": [
+          "",
+          ""
+        ]
+      },
+      "tokens": 31364,
+      "tool_error_steps": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tool_errors": [
+        {
+          "step": 4,
+          "type": "action_format"
+        },
+        {
+          "step": 5,
+          "type": "action_format"
+        },
+        {
+          "step": 6,
+          "type": "action_format"
+        },
+        {
+          "step": 7,
+          "type": "action_format"
+        },
+        {
+          "step": 8,
+          "type": "action_format"
+        },
+        {
+          "step": 9,
+          "type": "action_format"
+        },
+        {
+          "step": 10,
+          "type": "action_format"
+        },
+        {
+          "step": 11,
+          "type": "action_format"
+        },
+        {
+          "step": 12,
+          "type": "action_format"
+        },
+        {
+          "step": 13,
+          "type": "action_format"
+        },
+        {
+          "step": 14,
+          "type": "action_format"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-04",
+      "consecutive_error_pairs": [
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "discovery_hits": [],
+      "elapsed_seconds": 23.486691915953998,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/types.py"
+      ],
+      "group": "C",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 26437,
+      "label": "edit_rejected",
+      "output_tokens": 561,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [
+        7,
+        10,
+        13
+      ],
+      "rejected_source_edit_steps": [
+        6,
+        7,
+        9,
+        10
+      ],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          6,
+          7
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "solver_seconds": 22.5045,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          13,
+          14
+        ],
+        "tools": [
+          "",
+          "write"
+        ]
+      },
+      "tokens": 26998,
+      "tool_error_steps": [
+        5,
+        6,
+        7,
+        9,
+        10,
+        12,
+        13,
+        14
+      ],
+      "tool_errors": [
+        {
+          "step": 5,
+          "type": "action_format"
+        },
+        {
+          "step": 6,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 7,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 9,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 10,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 12,
+          "type": "action_format"
+        },
+        {
+          "step": 13,
+          "type": "action_format"
+        },
+        {
+          "step": 14,
+          "type": "scope"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-05",
+      "consecutive_error_pairs": [
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 1,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 18.926876792043913,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "A",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 20371,
+      "label": "edit_rejected",
+      "output_tokens": 422,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [
+        "src/click/core.py"
+      ],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "solver_seconds": 18.0302,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          13,
+          14
+        ],
+        "tools": [
+          "edit",
+          "edit"
+        ]
+      },
+      "tokens": 20793,
+      "tool_error_steps": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tool_errors": [
+        {
+          "step": 3,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 4,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 5,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 6,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 7,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 8,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 9,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 10,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 11,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 12,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 13,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 14,
+          "type": "edit_anchor"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-05",
+      "consecutive_error_pairs": [
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 2,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 21.266618958034087,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "B",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/click/core.py"
+      ],
+      "input_tokens": 27716,
+      "label": "edit_rejected",
+      "output_tokens": 378,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [
+        "src/click/core.py"
+      ],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [
+        7,
+        11,
+        12,
+        13,
+        14
+      ],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "solver_seconds": 20.4164,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          13,
+          14
+        ],
+        "tools": [
+          "edit",
+          "edit"
+        ]
+      },
+      "tokens": 28094,
+      "tool_error_steps": [
+        7,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tool_errors": [
+        {
+          "step": 7,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 11,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 12,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 13,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 14,
+          "type": "edit_anchor"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-05",
+      "consecutive_error_pairs": [
+        [
+          5,
+          6
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 2,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 20.415585667011328,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "C",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/click/core.py"
+      ],
+      "input_tokens": 27521,
+      "label": "edit_rejected",
+      "output_tokens": 330,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [
+        "src/click/core.py"
+      ],
+      "reflection_steps": [
+        6,
+        13,
+        14
+      ],
+      "rejected_source_edit_steps": [
+        5,
+        6,
+        12,
+        13,
+        14
+      ],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          5,
+          6
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "solver_seconds": 19.4984,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          13,
+          14
+        ],
+        "tools": [
+          "edit",
+          "edit"
+        ]
+      },
+      "tokens": 27851,
+      "tool_error_steps": [
+        5,
+        6,
+        12,
+        13,
+        14
+      ],
+      "tool_errors": [
+        {
+          "step": 5,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 6,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 12,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 13,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 14,
+          "type": "edit_anchor"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-06",
+      "consecutive_error_pairs": [
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 1,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 18.344683874980547,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "A",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 8564,
+      "label": "edit_rejected",
+      "output_tokens": 787,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [
+        "src/click/core.py"
+      ],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [
+        3,
+        4,
+        5,
+        7,
+        8
+      ],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          3,
+          4
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          7,
+          8
+        ]
+      ],
+      "solver_seconds": 17.5009,
+      "source_edit_steps": [],
+      "status": "submitted",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          7,
+          8
+        ],
+        "tools": [
+          "edit",
+          "edit"
+        ]
+      },
+      "tokens": 9351,
+      "tool_error_steps": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "tool_errors": [
+        {
+          "step": 3,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 4,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 5,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 6,
+          "type": "scope"
+        },
+        {
+          "step": 7,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 8,
+          "type": "edit_anchor"
+        }
+      ],
+      "turns": 9,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-06",
+      "consecutive_error_pairs": [
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 3,
+          "tool": "search"
+        },
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 4,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 10.896141375007574,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "B",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/click/core.py"
+      ],
+      "input_tokens": 11479,
+      "label": "other_site_patch",
+      "output_tokens": 245,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [
+        "src/click/core.py"
+      ],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 10.0448,
+      "source_edit_steps": [
+        7
+      ],
+      "status": "submitted",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          9,
+          10
+        ],
+        "tools": [
+          "write",
+          "test"
+        ]
+      },
+      "tokens": 11724,
+      "tool_error_steps": [
+        8,
+        9,
+        10
+      ],
+      "tool_errors": [
+        {
+          "step": 8,
+          "type": "test_target"
+        },
+        {
+          "step": 9,
+          "type": "scope"
+        },
+        {
+          "step": 10,
+          "type": "test_target"
+        }
+      ],
+      "turns": 11,
+      "visible_gold_lines": [],
+      "written_files": [
+        "src/click/core.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-06",
+      "consecutive_error_pairs": [
+        [
+          4,
+          5
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 1,
+          "tool": "map"
+        },
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 6,
+          "tool": "map"
+        }
+      ],
+      "elapsed_seconds": 14.550194791983813,
+      "final_source_selftest_passes": [],
+      "gates": [
+        {
+          "added": 1,
+          "passed": true,
+          "removed": 1,
+          "smoke_code": 0,
+          "step": 10
+        }
+      ],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "C",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/click/core.py"
+      ],
+      "input_tokens": 18038,
+      "label": "other_site_patch",
+      "output_tokens": 212,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [
+        "src/click/core.py"
+      ],
+      "reflection_steps": [
+        5
+      ],
+      "rejected_source_edit_steps": [
+        4,
+        5
+      ],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          4,
+          5
+        ]
+      ],
+      "solver_seconds": 13.6246,
+      "source_edit_steps": [
+        8
+      ],
+      "status": "submitted",
+      "terminal_pattern": null,
+      "tokens": 18250,
+      "tool_error_steps": [
+        4,
+        5,
+        9
+      ],
+      "tool_errors": [
+        {
+          "step": 4,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 5,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 9,
+          "type": "test_target"
+        }
+      ],
+      "turns": 11,
+      "visible_gold_lines": [
+        {
+          "parent_lines": [
+            1363,
+            1369
+          ],
+          "path": "src/click/core.py",
+          "step": 3
+        }
+      ],
+      "written_files": [
+        "src/click/core.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-07",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 1,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 21.608910083014052,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "A",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 23776,
+      "label": "other_site_patch",
+      "output_tokens": 405,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [
+        "src/click/core.py"
+      ],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 20.7115,
+      "source_edit_steps": [
+        6
+      ],
+      "status": "submitted",
+      "terminal_pattern": null,
+      "tokens": 24181,
+      "tool_error_steps": [
+        8,
+        10,
+        12
+      ],
+      "tool_errors": [
+        {
+          "step": 8,
+          "type": "test_target"
+        },
+        {
+          "step": 10,
+          "type": "test_target"
+        },
+        {
+          "step": 12,
+          "type": "test_target"
+        }
+      ],
+      "turns": 13,
+      "visible_gold_lines": [],
+      "written_files": [
+        "src/click/core.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-07",
+      "consecutive_error_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 1,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 25.84104174998356,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "B",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/click/core.py"
+      ],
+      "input_tokens": 27845,
+      "label": "other_site_patch",
+      "output_tokens": 620,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [
+        "src/click/core.py"
+      ],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "solver_seconds": 24.9382,
+      "source_edit_steps": [
+        3
+      ],
+      "status": "submitted",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          12,
+          13
+        ],
+        "tools": [
+          "edit",
+          "edit"
+        ]
+      },
+      "tokens": 28465,
+      "tool_error_steps": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "tool_errors": [
+        {
+          "step": 4,
+          "type": "test_failure"
+        },
+        {
+          "step": 5,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 6,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 7,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 8,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 9,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 10,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 11,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 12,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 13,
+          "type": "edit_anchor"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": [
+        "src/click/core.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-07",
+      "consecutive_error_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 1,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 31.5691526249866,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "C",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/click/core.py"
+      ],
+      "input_tokens": 30879,
+      "label": "public_regression",
+      "output_tokens": 623,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "fail",
+      "read_gold_files": [
+        "src/click/core.py"
+      ],
+      "reflection_steps": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 30.6501,
+      "source_edit_steps": [
+        3,
+        6
+      ],
+      "status": "step_limit",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          13,
+          14
+        ],
+        "tools": [
+          "edit",
+          "edit"
+        ]
+      },
+      "tokens": 31502,
+      "tool_error_steps": [
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tool_errors": [
+        {
+          "step": 4,
+          "type": "test_failure"
+        },
+        {
+          "step": 5,
+          "type": "scope"
+        },
+        {
+          "step": 7,
+          "type": "test_target"
+        },
+        {
+          "step": 8,
+          "type": "test_failure"
+        },
+        {
+          "step": 9,
+          "type": "scope"
+        },
+        {
+          "step": 10,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 11,
+          "type": "scope"
+        },
+        {
+          "step": 12,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 13,
+          "type": "scope"
+        },
+        {
+          "step": 14,
+          "type": "edit_anchor"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": [
+        "src/click/core.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-08",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/types.py"
+          ],
+          "step": 2,
+          "tool": "files"
+        }
+      ],
+      "elapsed_seconds": 9.890942375001032,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/types.py"
+      ],
+      "group": "A",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 9093,
+      "label": "no_gold_file_read",
+      "output_tokens": 210,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 9.0407,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 9303,
+      "tool_error_steps": [],
+      "tool_errors": [],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-08",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [],
+      "elapsed_seconds": 11.52262012497522,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/types.py"
+      ],
+      "group": "B",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 14114,
+      "label": "other_file_patch",
+      "output_tokens": 159,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 10.6112,
+      "source_edit_steps": [
+        7
+      ],
+      "status": "submitted",
+      "terminal_pattern": null,
+      "tokens": 14273,
+      "tool_error_steps": [
+        8
+      ],
+      "tool_errors": [
+        {
+          "step": 8,
+          "type": "test_target"
+        }
+      ],
+      "turns": 10,
+      "visible_gold_lines": [],
+      "written_files": [
+        "src/click/core.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-08",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [],
+      "elapsed_seconds": 14.244821665983181,
+      "final_source_selftest_passes": [],
+      "gates": [
+        {
+          "added": 1,
+          "passed": true,
+          "removed": 1,
+          "smoke_code": 0,
+          "step": 10
+        }
+      ],
+      "gold_files": [
+        "src/click/types.py"
+      ],
+      "group": "C",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 19513,
+      "label": "other_file_patch",
+      "output_tokens": 163,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 13.4508,
+      "source_edit_steps": [
+        8
+      ],
+      "status": "submitted",
+      "terminal_pattern": null,
+      "tokens": 19676,
+      "tool_error_steps": [],
+      "tool_errors": [],
+      "turns": 11,
+      "visible_gold_lines": [],
+      "written_files": [
+        "src/click/core.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-09",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 14,
+          "tool": "files"
+        }
+      ],
+      "elapsed_seconds": 8.960823333996814,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "A",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 8537,
+      "label": "no_gold_file_read",
+      "output_tokens": 172,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 8.1209,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 8709,
+      "tool_error_steps": [],
+      "tool_errors": [],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-09",
+      "consecutive_error_pairs": [
+        [
+          10,
+          11
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 1,
+          "tool": "map"
+        },
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 2,
+          "tool": "map"
+        },
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 3,
+          "tool": "map"
+        }
+      ],
+      "elapsed_seconds": 24.895294541027397,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "B",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/click/core.py"
+      ],
+      "input_tokens": 30569,
+      "label": "other_site_patch",
+      "output_tokens": 441,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [
+        "src/click/core.py"
+      ],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 24.0332,
+      "source_edit_steps": [
+        6
+      ],
+      "status": "step_limit",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          13,
+          14
+        ],
+        "tools": [
+          "test",
+          "edit"
+        ]
+      },
+      "tokens": 31010,
+      "tool_error_steps": [
+        8,
+        10,
+        11,
+        13,
+        14
+      ],
+      "tool_errors": [
+        {
+          "step": 8,
+          "type": "test_target"
+        },
+        {
+          "step": 10,
+          "type": "test_startup"
+        },
+        {
+          "step": 11,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 13,
+          "type": "test_startup"
+        },
+        {
+          "step": 14,
+          "type": "no_op_edit"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": [
+        "src/click/core.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-09",
+      "consecutive_error_pairs": [
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 1,
+          "tool": "map"
+        },
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 2,
+          "tool": "map"
+        },
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 3,
+          "tool": "map"
+        },
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 4,
+          "tool": "map"
+        }
+      ],
+      "elapsed_seconds": 21.955659833038226,
+      "final_source_selftest_passes": [],
+      "gates": [
+        {
+          "added": 2,
+          "passed": true,
+          "removed": 1,
+          "smoke_code": 0,
+          "step": 14
+        }
+      ],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "C",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/click/core.py"
+      ],
+      "input_tokens": 31023,
+      "label": "other_site_patch",
+      "output_tokens": 323,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [
+        "src/click/core.py"
+      ],
+      "reflection_steps": [
+        11
+      ],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 21.1391,
+      "source_edit_steps": [
+        7,
+        12
+      ],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 31346,
+      "tool_error_steps": [
+        6,
+        8,
+        9,
+        10,
+        11,
+        13
+      ],
+      "tool_errors": [
+        {
+          "step": 6,
+          "type": "action_format"
+        },
+        {
+          "step": 8,
+          "type": "test_target"
+        },
+        {
+          "step": 9,
+          "type": "scope"
+        },
+        {
+          "step": 10,
+          "type": "test_target"
+        },
+        {
+          "step": 11,
+          "type": "test_target"
+        },
+        {
+          "step": 13,
+          "type": "test_target"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": [
+        "src/click/core.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-10",
+      "consecutive_error_pairs": [
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "discovery_hits": [],
+      "elapsed_seconds": 19.999103708018083,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "A",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 8330,
+      "label": "repeated_tool_error",
+      "output_tokens": 852,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "solver_seconds": 19.1081,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          13,
+          14
+        ],
+        "tools": [
+          "read",
+          ""
+        ]
+      },
+      "tokens": 9182,
+      "tool_error_steps": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tool_errors": [
+        {
+          "step": 10,
+          "type": "path_read"
+        },
+        {
+          "step": 11,
+          "type": "path_read"
+        },
+        {
+          "step": 12,
+          "type": "path_read"
+        },
+        {
+          "step": 13,
+          "type": "path_read"
+        },
+        {
+          "step": 14,
+          "type": "action_format"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-10",
+      "consecutive_error_pairs": [
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 1,
+          "tool": "search"
+        },
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 2,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 26.484024916018825,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "B",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/click/core.py"
+      ],
+      "input_tokens": 34482,
+      "label": "edit_rejected",
+      "output_tokens": 502,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [
+        "src/click/core.py"
+      ],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "solver_seconds": 25.6476,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          13,
+          14
+        ],
+        "tools": [
+          "edit",
+          "edit"
+        ]
+      },
+      "tokens": 34984,
+      "tool_error_steps": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tool_errors": [
+        {
+          "step": 5,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 6,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 7,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 8,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 9,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 10,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 11,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 12,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 13,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 14,
+          "type": "edit_anchor"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-10",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 1,
+          "tool": "search"
+        },
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 14,
+          "tool": "map"
+        }
+      ],
+      "elapsed_seconds": 15.311819625028875,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "C",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/click/core.py"
+      ],
+      "input_tokens": 22060,
+      "label": "no_gold_file_read",
+      "output_tokens": 181,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 14.3944,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 22241,
+      "tool_error_steps": [],
+      "tool_errors": [],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-11",
+      "consecutive_error_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 1,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 15.603997041995171,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "A",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 19119,
+      "label": "overlapping_site_failure",
+      "output_tokens": 250,
+      "overlapping_parent_lines": {
+        "src/click/core.py": [
+          2695
+        ]
+      },
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [
+        "src/click/core.py"
+      ],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 14.6823,
+      "source_edit_steps": [
+        3
+      ],
+      "status": "submitted",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          11,
+          12
+        ],
+        "tools": [
+          "test",
+          "test"
+        ]
+      },
+      "tokens": 19369,
+      "tool_error_steps": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "tool_errors": [
+        {
+          "step": 4,
+          "type": "test_target"
+        },
+        {
+          "step": 5,
+          "type": "test_target"
+        },
+        {
+          "step": 6,
+          "type": "test_target"
+        },
+        {
+          "step": 7,
+          "type": "test_target"
+        },
+        {
+          "step": 8,
+          "type": "test_target"
+        },
+        {
+          "step": 9,
+          "type": "test_target"
+        },
+        {
+          "step": 10,
+          "type": "test_target"
+        },
+        {
+          "step": 11,
+          "type": "test_target"
+        },
+        {
+          "step": 12,
+          "type": "test_target"
+        }
+      ],
+      "turns": 13,
+      "visible_gold_lines": [
+        {
+          "parent_lines": [
+            2692,
+            2694,
+            2695
+          ],
+          "path": "src/click/core.py",
+          "step": 2
+        }
+      ],
+      "written_files": [
+        "src/click/core.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-11",
+      "consecutive_error_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 1,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 34.02791179099586,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "B",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/click/core.py"
+      ],
+      "input_tokens": 32186,
+      "label": "edit_rejected",
+      "output_tokens": 1027,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [
+        "src/click/core.py"
+      ],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "solver_seconds": 33.1367,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          13,
+          14
+        ],
+        "tools": [
+          "edit",
+          "edit"
+        ]
+      },
+      "tokens": 33213,
+      "tool_error_steps": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tool_errors": [
+        {
+          "step": 4,
+          "type": "action_format"
+        },
+        {
+          "step": 5,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 6,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 7,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 8,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 9,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 10,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 11,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 12,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 13,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 14,
+          "type": "edit_anchor"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-11",
+      "consecutive_error_pairs": [
+        [
+          3,
+          4
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 1,
+          "tool": "search"
+        },
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 2,
+          "tool": "map"
+        }
+      ],
+      "elapsed_seconds": 24.414157874998637,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "C",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/click/core.py"
+      ],
+      "input_tokens": 32089,
+      "label": "edit_rejected",
+      "output_tokens": 455,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [
+        "src/click/core.py"
+      ],
+      "reflection_steps": [
+        4,
+        7,
+        10,
+        13,
+        14
+      ],
+      "rejected_source_edit_steps": [
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        12,
+        13,
+        14
+      ],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          3,
+          4
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "solver_seconds": 23.4832,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          13,
+          14
+        ],
+        "tools": [
+          "edit",
+          "edit"
+        ]
+      },
+      "tokens": 32544,
+      "tool_error_steps": [
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tool_errors": [
+        {
+          "step": 3,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 4,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 6,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 7,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 9,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 10,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 11,
+          "type": "action_format"
+        },
+        {
+          "step": 12,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 13,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 14,
+          "type": "edit_anchor"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-12",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 1,
+          "tool": "search"
+        },
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 14,
+          "tool": "files"
+        }
+      ],
+      "elapsed_seconds": 9.291230750037357,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "A",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 8331,
+      "label": "no_gold_file_read",
+      "output_tokens": 201,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 8.4631,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 8532,
+      "tool_error_steps": [],
+      "tool_errors": [],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {
+        "hidden": {
+          "exception": "NameError",
+          "file": "src/click/core.py",
+          "line": 2241
+        },
+        "public": {
+          "exception": "NameError",
+          "file": "src/click/core.py",
+          "line": 2241
+        }
+      },
+      "case": "click-12",
+      "consecutive_error_pairs": [
+        [
+          5,
+          6
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 1,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 10.278966833022423,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "B",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/click/core.py"
+      ],
+      "input_tokens": 8916,
+      "label": "candidate_import_failure",
+      "output_tokens": 180,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "fail",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 9.4158,
+      "source_edit_steps": [
+        2,
+        4
+      ],
+      "status": "submitted",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          5,
+          6
+        ],
+        "tools": [
+          "test",
+          "edit"
+        ]
+      },
+      "tokens": 9096,
+      "tool_error_steps": [
+        3,
+        5,
+        6
+      ],
+      "tool_errors": [
+        {
+          "step": 3,
+          "type": "test_failure"
+        },
+        {
+          "step": 5,
+          "type": "test_startup"
+        },
+        {
+          "step": 6,
+          "type": "scope"
+        }
+      ],
+      "turns": 7,
+      "visible_gold_lines": [],
+      "written_files": [
+        "src/click/core.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {
+        "hidden": {
+          "exception": "NameError",
+          "file": "src/click/core.py",
+          "line": 1929
+        },
+        "public": {
+          "exception": "NameError",
+          "file": "src/click/core.py",
+          "line": 1929
+        }
+      },
+      "case": "click-12",
+      "consecutive_error_pairs": [
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/core.py"
+          ],
+          "step": 1,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 24.33262104203459,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/core.py"
+      ],
+      "group": "C",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/click/core.py"
+      ],
+      "input_tokens": 26357,
+      "label": "candidate_import_failure",
+      "output_tokens": 531,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "fail",
+      "read_gold_files": [],
+      "reflection_steps": [
+        7
+      ],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 23.5688,
+      "source_edit_steps": [
+        2,
+        4,
+        8,
+        11,
+        14
+      ],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 26888,
+      "tool_error_steps": [
+        3,
+        5,
+        6,
+        7,
+        9,
+        10,
+        12,
+        13
+      ],
+      "tool_errors": [
+        {
+          "step": 3,
+          "type": "test_failure"
+        },
+        {
+          "step": 5,
+          "type": "test_startup"
+        },
+        {
+          "step": 6,
+          "type": "scope"
+        },
+        {
+          "step": 7,
+          "type": "scope"
+        },
+        {
+          "step": 9,
+          "type": "test_startup"
+        },
+        {
+          "step": 10,
+          "type": "scope"
+        },
+        {
+          "step": 12,
+          "type": "test_startup"
+        },
+        {
+          "step": 13,
+          "type": "scope"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": [
+        "src/click/core.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-13",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/click/parser.py"
+          ],
+          "step": 2,
+          "tool": "files"
+        }
+      ],
+      "elapsed_seconds": 9.5007231659838,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/parser.py"
+      ],
+      "group": "A",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 9290,
+      "label": "no_gold_file_read",
+      "output_tokens": 186,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 8.6164,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 9476,
+      "tool_error_steps": [],
+      "tool_errors": [],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-13",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [],
+      "elapsed_seconds": 13.43851879198337,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/click/parser.py"
+      ],
+      "group": "B",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/click/parser.py"
+      ],
+      "input_tokens": 18060,
+      "label": "no_gold_file_read",
+      "output_tokens": 197,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 12.6075,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 18257,
+      "tool_error_steps": [],
+      "tool_errors": [],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "click-13",
+      "consecutive_error_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "discovery_hits": [],
+      "elapsed_seconds": 17.8034202909912,
+      "final_source_selftest_passes": [],
+      "gates": [
+        {
+          "added": 1,
+          "passed": true,
+          "removed": 1,
+          "smoke_code": 0,
+          "step": 14
+        }
+      ],
+      "gold_files": [
+        "src/click/parser.py"
+      ],
+      "group": "C",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/click/parser.py"
+      ],
+      "input_tokens": 20151,
+      "label": "other_file_patch",
+      "output_tokens": 420,
+      "overlapping_parent_lines": {},
+      "project": "click",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [
+        5,
+        12,
+        13
+      ],
+      "rejected_source_edit_steps": [
+        4,
+        5
+      ],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          4,
+          5
+        ]
+      ],
+      "solver_seconds": 16.9451,
+      "source_edit_steps": [
+        8
+      ],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 20571,
+      "tool_error_steps": [
+        4,
+        5,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "tool_errors": [
+        {
+          "step": 4,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 5,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 9,
+          "type": "test_target"
+        },
+        {
+          "step": 10,
+          "type": "scope"
+        },
+        {
+          "step": 11,
+          "type": "test_target"
+        },
+        {
+          "step": 12,
+          "type": "test_target"
+        },
+        {
+          "step": 13,
+          "type": "test_target"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": [
+        "src/click/core.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-01",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/jinja2/parser.py"
+          ],
+          "step": 2,
+          "tool": "files"
+        },
+        {
+          "paths": [
+            "src/jinja2/parser.py"
+          ],
+          "step": 5,
+          "tool": "files"
+        }
+      ],
+      "elapsed_seconds": 15.335854791977908,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/parser.py"
+      ],
+      "group": "A",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 18734,
+      "label": "no_source_change",
+      "output_tokens": 239,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [
+        "src/jinja2/parser.py"
+      ],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 14.3953,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 18973,
+      "tool_error_steps": [],
+      "tool_errors": [],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-01",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/jinja2/parser.py"
+          ],
+          "step": 1,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 16.03769258398097,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/parser.py"
+      ],
+      "group": "B",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 22155,
+      "label": "no_gold_file_read",
+      "output_tokens": 215,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 14.7061,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 22370,
+      "tool_error_steps": [],
+      "tool_errors": [],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-01",
+      "consecutive_error_pairs": [
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "discovery_hits": [],
+      "elapsed_seconds": 31.036721624957863,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/parser.py"
+      ],
+      "group": "C",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 37979,
+      "label": "protocol_loop",
+      "output_tokens": 743,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "solver_seconds": 30.1514,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          13,
+          14
+        ],
+        "tools": [
+          "",
+          ""
+        ]
+      },
+      "tokens": 38722,
+      "tool_error_steps": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tool_errors": [
+        {
+          "step": 5,
+          "type": "action_format"
+        },
+        {
+          "step": 6,
+          "type": "action_format"
+        },
+        {
+          "step": 7,
+          "type": "action_format"
+        },
+        {
+          "step": 8,
+          "type": "action_format"
+        },
+        {
+          "step": 9,
+          "type": "action_format"
+        },
+        {
+          "step": 10,
+          "type": "action_format"
+        },
+        {
+          "step": 11,
+          "type": "action_format"
+        },
+        {
+          "step": 12,
+          "type": "action_format"
+        },
+        {
+          "step": 13,
+          "type": "action_format"
+        },
+        {
+          "step": 14,
+          "type": "action_format"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-02",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/jinja2/ext.py"
+          ],
+          "step": 2,
+          "tool": "files"
+        },
+        {
+          "paths": [
+            "src/jinja2/ext.py"
+          ],
+          "step": 6,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 13.250178749964107,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/ext.py"
+      ],
+      "group": "A",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 15316,
+      "label": "edit_rejected",
+      "output_tokens": 220,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [
+        14
+      ],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 12.3133,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 15536,
+      "tool_error_steps": [
+        14
+      ],
+      "tool_errors": [
+        {
+          "step": 14,
+          "type": "edit_anchor"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {
+        "hidden": {
+          "exception": "IndentationError",
+          "file": "src/jinja2/exceptions.py",
+          "line": 89
+        },
+        "public": {
+          "exception": "IndentationError",
+          "file": "src/jinja2/exceptions.py",
+          "line": 89
+        }
+      },
+      "case": "jinja-02",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/jinja2/ext.py"
+          ],
+          "step": 1,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 22.39981158298906,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/ext.py"
+      ],
+      "group": "B",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 24439,
+      "label": "candidate_import_failure",
+      "output_tokens": 567,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "fail",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [
+        6
+      ],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 21.5136,
+      "source_edit_steps": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "status": "submitted",
+      "terminal_pattern": null,
+      "tokens": 25006,
+      "tool_error_steps": [
+        4,
+        6
+      ],
+      "tool_errors": [
+        {
+          "step": 4,
+          "type": "action_format"
+        },
+        {
+          "step": 6,
+          "type": "edit_anchor"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": [
+        "src/jinja2/exceptions.py",
+        "src/jinja2/parser.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-02",
+      "consecutive_error_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "discovery_hits": [],
+      "elapsed_seconds": 25.542076500016265,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/ext.py"
+      ],
+      "group": "C",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 32476,
+      "label": "edit_rejected",
+      "output_tokens": 563,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [
+        5,
+        10,
+        13,
+        14
+      ],
+      "rejected_source_edit_steps": [
+        4,
+        5,
+        9,
+        10,
+        12,
+        13,
+        14
+      ],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "solver_seconds": 24.6448,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          13,
+          14
+        ],
+        "tools": [
+          "edit",
+          "edit"
+        ]
+      },
+      "tokens": 33039,
+      "tool_error_steps": [
+        4,
+        5,
+        9,
+        10,
+        12,
+        13,
+        14
+      ],
+      "tool_errors": [
+        {
+          "step": 4,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 5,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 9,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 10,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 12,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 13,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 14,
+          "type": "edit_anchor"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-03",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/jinja2/async_utils.py"
+          ],
+          "step": 1,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 11.786196959030349,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/async_utils.py"
+      ],
+      "group": "A",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 12637,
+      "label": "no_gold_file_read",
+      "output_tokens": 223,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 10.9014,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 12860,
+      "tool_error_steps": [],
+      "tool_errors": [],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-03",
+      "consecutive_error_pairs": [
+        [
+          13,
+          14
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/jinja2/async_utils.py"
+          ],
+          "step": 1,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 19.062606499996036,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/async_utils.py"
+      ],
+      "group": "B",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/jinja2/async_utils.py"
+      ],
+      "input_tokens": 18551,
+      "label": "other_file_patch",
+      "output_tokens": 566,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [
+        13,
+        14
+      ],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          13,
+          14
+        ]
+      ],
+      "solver_seconds": 18.1675,
+      "source_edit_steps": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "status": "step_limit",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          13,
+          14
+        ],
+        "tools": [
+          "edit",
+          "edit"
+        ]
+      },
+      "tokens": 19117,
+      "tool_error_steps": [
+        13,
+        14
+      ],
+      "tool_errors": [
+        {
+          "step": 13,
+          "type": "no_op_edit"
+        },
+        {
+          "step": 14,
+          "type": "no_op_edit"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": [
+        "src/jinja2/filters.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {
+        "hidden": {
+          "exception": "NameError",
+          "file": "src/jinja2/filters.py",
+          "line": 566
+        },
+        "public": {
+          "exception": "NameError",
+          "file": "src/jinja2/filters.py",
+          "line": 566
+        }
+      },
+      "case": "jinja-03",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/jinja2/async_utils.py"
+          ],
+          "step": 1,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 20.265998499991838,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/async_utils.py"
+      ],
+      "group": "C",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/jinja2/async_utils.py"
+      ],
+      "input_tokens": 20457,
+      "label": "candidate_import_failure",
+      "output_tokens": 567,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "fail",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 19.4163,
+      "source_edit_steps": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 21024,
+      "tool_error_steps": [
+        14
+      ],
+      "tool_errors": [
+        {
+          "step": 14,
+          "type": "test_startup"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": [
+        "src/jinja2/filters.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-04",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/jinja2/nodes.py"
+          ],
+          "step": 1,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 19.1914284589584,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/nodes.py"
+      ],
+      "group": "A",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 27230,
+      "label": "no_gold_file_read",
+      "output_tokens": 188,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 18.2368,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 27418,
+      "tool_error_steps": [],
+      "tool_errors": [],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-04",
+      "consecutive_error_pairs": [
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/jinja2/nodes.py"
+          ],
+          "step": 2,
+          "tool": "search"
+        },
+        {
+          "paths": [
+            "src/jinja2/nodes.py"
+          ],
+          "step": 3,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 16.700149667041842,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/nodes.py"
+      ],
+      "group": "B",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/jinja2/nodes.py"
+      ],
+      "input_tokens": 16591,
+      "label": "edit_rejected",
+      "output_tokens": 474,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [
+        "src/jinja2/nodes.py"
+      ],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "solver_seconds": 15.8263,
+      "source_edit_steps": [],
+      "status": "submitted",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          12,
+          13
+        ],
+        "tools": [
+          "edit",
+          "edit"
+        ]
+      },
+      "tokens": 17065,
+      "tool_error_steps": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "tool_errors": [
+        {
+          "step": 5,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 6,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 7,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 8,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 9,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 10,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 11,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 12,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 13,
+          "type": "edit_anchor"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {
+        "hidden": {
+          "exception": "NameError",
+          "file": "src/jinja2/nodes.py",
+          "line": 66
+        },
+        "public": {
+          "exception": "NameError",
+          "file": "src/jinja2/nodes.py",
+          "line": 66
+        }
+      },
+      "case": "jinja-04",
+      "consecutive_error_pairs": [
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/jinja2/nodes.py"
+          ],
+          "step": 1,
+          "tool": "map"
+        }
+      ],
+      "elapsed_seconds": 22.252308167051524,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/nodes.py"
+      ],
+      "group": "C",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/jinja2/nodes.py"
+      ],
+      "input_tokens": 23279,
+      "label": "candidate_import_failure",
+      "output_tokens": 637,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "fail",
+      "read_gold_files": [
+        "src/jinja2/nodes.py"
+      ],
+      "reflection_steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "rejected_source_edit_steps": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "solver_seconds": 21.5266,
+      "source_edit_steps": [
+        3
+      ],
+      "status": "step_limit",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          13,
+          14
+        ],
+        "tools": [
+          "edit",
+          "edit"
+        ]
+      },
+      "tokens": 23916,
+      "tool_error_steps": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tool_errors": [
+        {
+          "step": 5,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 6,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 7,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 8,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 9,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 10,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 11,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 12,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 13,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 14,
+          "type": "edit_anchor"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": [
+        "src/jinja2/nodes.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-05",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/jinja2/compiler.py"
+          ],
+          "step": 2,
+          "tool": "files"
+        }
+      ],
+      "elapsed_seconds": 10.908236084040254,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/compiler.py"
+      ],
+      "group": "A",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 10385,
+      "label": "no_gold_file_read",
+      "output_tokens": 238,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 9.9152,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 10623,
+      "tool_error_steps": [],
+      "tool_errors": [],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-05",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [],
+      "elapsed_seconds": 9.897287165978923,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/compiler.py"
+      ],
+      "group": "B",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/jinja2/compiler.py"
+      ],
+      "input_tokens": 11043,
+      "label": "no_gold_file_read",
+      "output_tokens": 183,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 8.9625,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 11226,
+      "tool_error_steps": [],
+      "tool_errors": [],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-05",
+      "consecutive_error_pairs": [
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/jinja2/compiler.py"
+          ],
+          "step": 1,
+          "tool": "map"
+        }
+      ],
+      "elapsed_seconds": 19.140633666014764,
+      "final_source_selftest_passes": [],
+      "gates": [
+        {
+          "added": 1,
+          "passed": true,
+          "removed": 1,
+          "smoke_code": 0,
+          "step": 12
+        }
+      ],
+      "gold_files": [
+        "src/jinja2/compiler.py"
+      ],
+      "group": "C",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/jinja2/compiler.py"
+      ],
+      "input_tokens": 21971,
+      "label": "other_file_patch",
+      "output_tokens": 424,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [
+        8,
+        9,
+        10
+      ],
+      "rejected_source_edit_steps": [
+        8,
+        9,
+        10
+      ],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "solver_seconds": 18.0841,
+      "source_edit_steps": [
+        5
+      ],
+      "status": "submitted",
+      "terminal_pattern": null,
+      "tokens": 22395,
+      "tool_error_steps": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "tool_errors": [
+        {
+          "step": 6,
+          "type": "test_target"
+        },
+        {
+          "step": 7,
+          "type": "scope"
+        },
+        {
+          "step": 8,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 9,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 10,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 11,
+          "type": "test_target"
+        }
+      ],
+      "turns": 13,
+      "visible_gold_lines": [],
+      "written_files": [
+        "src/jinja2/environment.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-06",
+      "consecutive_error_pairs": [
+        [
+          12,
+          13
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/jinja2/runtime.py"
+          ],
+          "step": 2,
+          "tool": "files"
+        }
+      ],
+      "elapsed_seconds": 22.888384042016696,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/runtime.py"
+      ],
+      "group": "A",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 30375,
+      "label": "edit_rejected",
+      "output_tokens": 343,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [
+        "src/jinja2/runtime.py"
+      ],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [
+        12,
+        13
+      ],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          12,
+          13
+        ]
+      ],
+      "solver_seconds": 21.9669,
+      "source_edit_steps": [],
+      "status": "submitted",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          12,
+          13
+        ],
+        "tools": [
+          "edit",
+          "edit"
+        ]
+      },
+      "tokens": 30718,
+      "tool_error_steps": [
+        12,
+        13
+      ],
+      "tool_errors": [
+        {
+          "step": 12,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 13,
+          "type": "edit_anchor"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-06",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [],
+      "elapsed_seconds": 13.589360166050028,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/runtime.py"
+      ],
+      "group": "B",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 16650,
+      "label": "no_gold_file_read",
+      "output_tokens": 262,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 12.7192,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 16912,
+      "tool_error_steps": [],
+      "tool_errors": [],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-06",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/jinja2/runtime.py"
+          ],
+          "step": 1,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 14.84802854101872,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/runtime.py"
+      ],
+      "group": "C",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 22349,
+      "label": "no_gold_file_read",
+      "output_tokens": 179,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 13.9719,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 22528,
+      "tool_error_steps": [],
+      "tool_errors": [],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-07",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [],
+      "elapsed_seconds": 8.964749875012785,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/compiler.py",
+        "src/jinja2/idtracking.py"
+      ],
+      "group": "A",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 8590,
+      "label": "no_gold_file_read",
+      "output_tokens": 173,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 8.0261,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 8763,
+      "tool_error_steps": [],
+      "tool_errors": [],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-07",
+      "consecutive_error_pairs": [
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ]
+      ],
+      "discovery_hits": [],
+      "elapsed_seconds": 12.019414207956288,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/compiler.py",
+        "src/jinja2/idtracking.py"
+      ],
+      "group": "B",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/jinja2/compiler.py",
+        "src/jinja2/idtracking.py"
+      ],
+      "input_tokens": 11750,
+      "label": "other_file_patch",
+      "output_tokens": 303,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 11.1294,
+      "source_edit_steps": [
+        8
+      ],
+      "status": "submitted",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          11,
+          12
+        ],
+        "tools": [
+          "test",
+          "test"
+        ]
+      },
+      "tokens": 12053,
+      "tool_error_steps": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "tool_errors": [
+        {
+          "step": 9,
+          "type": "test_target"
+        },
+        {
+          "step": 10,
+          "type": "scope"
+        },
+        {
+          "step": 11,
+          "type": "test_target"
+        },
+        {
+          "step": 12,
+          "type": "test_target"
+        }
+      ],
+      "turns": 13,
+      "visible_gold_lines": [],
+      "written_files": [
+        "src/jinja2/environment.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-07",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [],
+      "elapsed_seconds": 9.89299254200887,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/compiler.py",
+        "src/jinja2/idtracking.py"
+      ],
+      "group": "C",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/jinja2/compiler.py",
+        "src/jinja2/idtracking.py"
+      ],
+      "input_tokens": 11392,
+      "label": "no_gold_file_read",
+      "output_tokens": 182,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 9.0096,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 11574,
+      "tool_error_steps": [],
+      "tool_errors": [],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-08",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/jinja2/compiler.py"
+          ],
+          "step": 2,
+          "tool": "files"
+        }
+      ],
+      "elapsed_seconds": 12.628668416989967,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/compiler.py"
+      ],
+      "group": "A",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 14918,
+      "label": "no_gold_file_read",
+      "output_tokens": 209,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 11.6252,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 15127,
+      "tool_error_steps": [],
+      "tool_errors": [],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-08",
+      "consecutive_error_pairs": [
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "discovery_hits": [],
+      "elapsed_seconds": 16.513875750009902,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/compiler.py"
+      ],
+      "group": "B",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/jinja2/compiler.py"
+      ],
+      "input_tokens": 22449,
+      "label": "other_file_patch",
+      "output_tokens": 258,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 15.5704,
+      "source_edit_steps": [
+        9
+      ],
+      "status": "submitted",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          12,
+          13
+        ],
+        "tools": [
+          "test",
+          "test"
+        ]
+      },
+      "tokens": 22707,
+      "tool_error_steps": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "tool_errors": [
+        {
+          "step": 10,
+          "type": "test_target"
+        },
+        {
+          "step": 11,
+          "type": "test_target"
+        },
+        {
+          "step": 12,
+          "type": "test_target"
+        },
+        {
+          "step": 13,
+          "type": "test_target"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": [
+        "src/jinja2/environment.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-08",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [],
+      "elapsed_seconds": 11.650052249955479,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/compiler.py"
+      ],
+      "group": "C",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/jinja2/compiler.py"
+      ],
+      "input_tokens": 15605,
+      "label": "no_gold_file_read",
+      "output_tokens": 172,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 10.7169,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 15777,
+      "tool_error_steps": [],
+      "tool_errors": [],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-09",
+      "consecutive_error_pairs": [
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/jinja2/lexer.py"
+          ],
+          "step": 4,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 11.826242542010732,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/lexer.py"
+      ],
+      "group": "A",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 9585,
+      "label": "repeated_tool_error",
+      "output_tokens": 341,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [
+        "src/jinja2/lexer.py"
+      ],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          7,
+          8
+        ]
+      ],
+      "solver_seconds": 10.8931,
+      "source_edit_steps": [],
+      "status": "submitted",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          9,
+          10
+        ],
+        "tools": [
+          "write",
+          "test"
+        ]
+      },
+      "tokens": 9926,
+      "tool_error_steps": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "tool_errors": [
+        {
+          "step": 7,
+          "type": "action_format"
+        },
+        {
+          "step": 8,
+          "type": "action_format"
+        },
+        {
+          "step": 9,
+          "type": "scope"
+        },
+        {
+          "step": 10,
+          "type": "test_target"
+        }
+      ],
+      "turns": 11,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-09",
+      "consecutive_error_pairs": [
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/jinja2/lexer.py"
+          ],
+          "step": 3,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 15.988340458017774,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/lexer.py"
+      ],
+      "group": "B",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/jinja2/lexer.py"
+      ],
+      "input_tokens": 17539,
+      "label": "edit_rejected",
+      "output_tokens": 347,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "solver_seconds": 15.0995,
+      "source_edit_steps": [],
+      "status": "submitted",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          12,
+          13
+        ],
+        "tools": [
+          "edit",
+          "edit"
+        ]
+      },
+      "tokens": 17886,
+      "tool_error_steps": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "tool_errors": [
+        {
+          "step": 5,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 6,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 7,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 8,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 9,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 10,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 11,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 12,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 13,
+          "type": "edit_anchor"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-09",
+      "consecutive_error_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "discovery_hits": [],
+      "elapsed_seconds": 33.90486179100117,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/lexer.py"
+      ],
+      "group": "C",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/jinja2/lexer.py"
+      ],
+      "input_tokens": 32101,
+      "label": "other_file_patch",
+      "output_tokens": 1073,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "rejected_source_edit_steps": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "solver_seconds": 33.0069,
+      "source_edit_steps": [
+        3
+      ],
+      "status": "step_limit",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          13,
+          14
+        ],
+        "tools": [
+          "edit",
+          "edit"
+        ]
+      },
+      "tokens": 33174,
+      "tool_error_steps": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tool_errors": [
+        {
+          "step": 4,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 5,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 6,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 7,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 8,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 9,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 10,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 11,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 12,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 13,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 14,
+          "type": "edit_anchor"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": [
+        "src/jinja2/compiler.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-10",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/jinja2/environment.py"
+          ],
+          "step": 2,
+          "tool": "files"
+        }
+      ],
+      "elapsed_seconds": 9.670212875003926,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/environment.py"
+      ],
+      "group": "A",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 10121,
+      "label": "no_gold_file_read",
+      "output_tokens": 185,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 8.7522,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 10306,
+      "tool_error_steps": [],
+      "tool_errors": [],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-10",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/jinja2/environment.py"
+          ],
+          "step": 2,
+          "tool": "search"
+        },
+        {
+          "paths": [
+            "src/jinja2/environment.py"
+          ],
+          "step": 3,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 20.875474000000395,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/environment.py"
+      ],
+      "group": "B",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/jinja2/environment.py"
+      ],
+      "input_tokens": 23249,
+      "label": "other_site_patch",
+      "output_tokens": 415,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [
+        "src/jinja2/environment.py"
+      ],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 19.9399,
+      "source_edit_steps": [
+        7
+      ],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 23664,
+      "tool_error_steps": [
+        9,
+        11,
+        13
+      ],
+      "tool_errors": [
+        {
+          "step": 9,
+          "type": "test_failure"
+        },
+        {
+          "step": 11,
+          "type": "test_startup"
+        },
+        {
+          "step": 13,
+          "type": "test_startup"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": [
+        "src/jinja2/environment.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-10",
+      "consecutive_error_pairs": [
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/jinja2/environment.py"
+          ],
+          "step": 2,
+          "tool": "search"
+        },
+        {
+          "paths": [
+            "src/jinja2/environment.py"
+          ],
+          "step": 3,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 19.736108750046697,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/environment.py"
+      ],
+      "group": "C",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/jinja2/environment.py"
+      ],
+      "input_tokens": 21516,
+      "label": "other_site_patch",
+      "output_tokens": 488,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [
+        "src/jinja2/environment.py"
+      ],
+      "reflection_steps": [
+        11,
+        13,
+        14
+      ],
+      "rejected_source_edit_steps": [
+        12,
+        13,
+        14
+      ],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "solver_seconds": 18.8394,
+      "source_edit_steps": [
+        7
+      ],
+      "status": "step_limit",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          13,
+          14
+        ],
+        "tools": [
+          "edit",
+          "edit"
+        ]
+      },
+      "tokens": 22004,
+      "tool_error_steps": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tool_errors": [
+        {
+          "step": 8,
+          "type": "test_target"
+        },
+        {
+          "step": 9,
+          "type": "scope"
+        },
+        {
+          "step": 10,
+          "type": "test_target"
+        },
+        {
+          "step": 11,
+          "type": "test_target"
+        },
+        {
+          "step": 12,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 13,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 14,
+          "type": "edit_anchor"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": [
+        "src/jinja2/environment.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-11",
+      "consecutive_error_pairs": [
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ]
+      ],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/jinja2/nodes.py"
+          ],
+          "step": 5,
+          "tool": "files"
+        }
+      ],
+      "elapsed_seconds": 16.546759165998083,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/nodes.py"
+      ],
+      "group": "A",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 16444,
+      "label": "other_file_patch",
+      "output_tokens": 427,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 15.6072,
+      "source_edit_steps": [
+        7
+      ],
+      "status": "submitted",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          9,
+          10
+        ],
+        "tools": [
+          "test",
+          "test"
+        ]
+      },
+      "tokens": 16871,
+      "tool_error_steps": [
+        8,
+        9,
+        10
+      ],
+      "tool_errors": [
+        {
+          "step": 8,
+          "type": "scope"
+        },
+        {
+          "step": 9,
+          "type": "test_target"
+        },
+        {
+          "step": 10,
+          "type": "test_target"
+        }
+      ],
+      "turns": 11,
+      "visible_gold_lines": [],
+      "written_files": [
+        "src/jinja2/asyncfilters.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-11",
+      "consecutive_error_pairs": [],
+      "discovery_hits": [
+        {
+          "paths": [
+            "src/jinja2/nodes.py"
+          ],
+          "step": 1,
+          "tool": "search"
+        }
+      ],
+      "elapsed_seconds": 11.490530374983791,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/nodes.py"
+      ],
+      "group": "B",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 14880,
+      "label": "no_gold_file_read",
+      "output_tokens": 171,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [],
+      "resolved": false,
+      "same_error_pairs": [],
+      "solver_seconds": 10.5627,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": null,
+      "tokens": 15051,
+      "tool_error_steps": [],
+      "tool_errors": [],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-11",
+      "consecutive_error_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "discovery_hits": [],
+      "elapsed_seconds": 26.37382662500022,
+      "final_source_selftest_passes": [],
+      "gates": [
+        {
+          "added": 0,
+          "passed": false,
+          "removed": 0,
+          "smoke_code": 0,
+          "step": 14
+        }
+      ],
+      "gold_files": [
+        "src/jinja2/nodes.py"
+      ],
+      "group": "C",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 31854,
+      "label": "edit_rejected",
+      "output_tokens": 537,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "rejected_source_edit_steps": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          4,
+          5
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "solver_seconds": 25.4485,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          13,
+          14
+        ],
+        "tools": [
+          "edit",
+          "finish"
+        ]
+      },
+      "tokens": 32391,
+      "tool_error_steps": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tool_errors": [
+        {
+          "step": 4,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 5,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 6,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 7,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 8,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 9,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 10,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 11,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 12,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 13,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 14,
+          "type": "gate_empty"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-12",
+      "consecutive_error_pairs": [
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "discovery_hits": [],
+      "elapsed_seconds": 13.198892541986424,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/compiler.py"
+      ],
+      "group": "A",
+      "hidden": "fail",
+      "initial_map_gold_files": [],
+      "input_tokens": 13636,
+      "label": "edit_rejected",
+      "output_tokens": 290,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "pass",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "solver_seconds": 12.141,
+      "source_edit_steps": [],
+      "status": "step_limit",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          13,
+          14
+        ],
+        "tools": [
+          "edit",
+          "edit"
+        ]
+      },
+      "tokens": 13926,
+      "tool_error_steps": [
+        11,
+        12,
+        13,
+        14
+      ],
+      "tool_errors": [
+        {
+          "step": 11,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 12,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 13,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 14,
+          "type": "edit_anchor"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": []
+    },
+    {
+      "candidate_collection_errors": {},
+      "case": "jinja-12",
+      "consecutive_error_pairs": [
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "discovery_hits": [],
+      "elapsed_seconds": 14.998355542018544,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/compiler.py"
+      ],
+      "group": "B",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/jinja2/compiler.py"
+      ],
+      "input_tokens": 14871,
+      "label": "public_regression",
+      "output_tokens": 364,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "fail",
+      "read_gold_files": [],
+      "reflection_steps": [],
+      "rejected_source_edit_steps": [
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          8,
+          9
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          10,
+          11
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          12,
+          13
+        ]
+      ],
+      "solver_seconds": 13.9906,
+      "source_edit_steps": [
+        7
+      ],
+      "status": "step_limit",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          13,
+          14
+        ],
+        "tools": [
+          "edit",
+          "test"
+        ]
+      },
+      "tokens": 15235,
+      "tool_error_steps": [
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "tool_errors": [
+        {
+          "step": 6,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 8,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 9,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 10,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 11,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 12,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 13,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 14,
+          "type": "test_failure"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": [
+        "src/jinja2/environment.py"
+      ]
+    },
+    {
+      "candidate_collection_errors": {
+        "hidden": {
+          "exception": "SyntaxError",
+          "file": "src/jinja2/environment.py",
+          "line": 537
+        },
+        "public": {
+          "exception": "SyntaxError",
+          "file": "src/jinja2/environment.py",
+          "line": 537
+        }
+      },
+      "case": "jinja-12",
+      "consecutive_error_pairs": [
+        [
+          8,
+          9
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "discovery_hits": [],
+      "elapsed_seconds": 15.529633500031196,
+      "final_source_selftest_passes": [],
+      "gates": [],
+      "gold_files": [
+        "src/jinja2/compiler.py"
+      ],
+      "group": "C",
+      "hidden": "fail",
+      "initial_map_gold_files": [
+        "src/jinja2/compiler.py"
+      ],
+      "input_tokens": 15978,
+      "label": "candidate_import_failure",
+      "output_tokens": 386,
+      "overlapping_parent_lines": {},
+      "project": "jinja",
+      "public": "fail",
+      "read_gold_files": [],
+      "reflection_steps": [
+        9,
+        14
+      ],
+      "rejected_source_edit_steps": [
+        6,
+        8,
+        9,
+        13,
+        14
+      ],
+      "resolved": false,
+      "same_error_pairs": [
+        [
+          8,
+          9
+        ],
+        [
+          13,
+          14
+        ]
+      ],
+      "solver_seconds": 14.7858,
+      "source_edit_steps": [
+        7,
+        12
+      ],
+      "status": "step_limit",
+      "terminal_pattern": {
+        "kind": "repeated_tool_error",
+        "steps": [
+          13,
+          14
+        ],
+        "tools": [
+          "edit",
+          "edit"
+        ]
+      },
+      "tokens": 16364,
+      "tool_error_steps": [
+        6,
+        8,
+        9,
+        11,
+        13,
+        14
+      ],
+      "tool_errors": [
+        {
+          "step": 6,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 8,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 9,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 11,
+          "type": "scope"
+        },
+        {
+          "step": 13,
+          "type": "edit_anchor"
+        },
+        {
+          "step": 14,
+          "type": "edit_anchor"
+        }
+      ],
+      "turns": 14,
+      "visible_gold_lines": [],
+      "written_files": [
+        "src/jinja2/environment.py"
+      ]
+    }
+  ]
+}

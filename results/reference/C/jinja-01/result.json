@@ -1,0 +1,38 @@
+{
+  "case": "jinja-01",
+  "elapsed_seconds": 31.036721624957863,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________ TestInheritance.test_invalid_required _____________________\ntests/test_inheritance.py:314: in test_invalid_required\n    t.render(t=\"block\")\nsrc/jinja2/environment.py:1301: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:936: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<template>:1: in top-level template code\n    ???\nsrc/jinja2/environment.py:617: in _parse\n    return Parser(self, source, name, filename).parse()\nsrc/jinja2/parser.py:1030: in parse\n    result = nodes.Template(self.subparse(), lineno=1)\nsrc/jinja2/parser.py:1013: in subparse\n    rv = self.parse_statement()\nsrc/jinja2/parser.py:175: in parse_statement\n    return f()  # type: ignore\nsrc/jinja2/parser.py:314: in parse_block\n    if node.required and not all(\nsrc/jinja2/parser.py:317: in <genexpr>\n    for child in body.nodes  # type: ignore\nE   AttributeError: 'Block' object has no attribute 'nodes'\n=========================== short test summary info ============================\nFAILED tests/test_inheritance.py::TestInheritance::test_invalid_required - At...\n1 failed in 0.05s\n",
+      "seconds": 0.3543
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 12
+      },
+      "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+      "seconds": 0.4047
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T01:18:11.197723+00:00",
+  "submission_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "summary": {
+    "changed_paths": [],
+    "gate_checks": 0,
+    "input_tokens": 37979,
+    "output_tokens": 743,
+    "reflection_count": 9,
+    "seconds": 30.1514,
+    "status": "step_limit",
+    "tokens": 38722,
+    "turns": 14
+  },
+  "trajectory_sha256": "7e7d802169d8c3f52fa8afdfc823f9782c50ddea109a5ea8eaee58fd66535c29"
+}

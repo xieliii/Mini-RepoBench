@@ -1,0 +1,13 @@
+diff --git a/src/jinja2/asyncfilters.py b/src/jinja2/asyncfilters.py
+index 0aad12c..d568fea 100644
+--- a/src/jinja2/asyncfilters.py
++++ b/src/jinja2/asyncfilters.py
+@@ -46,7 +46,7 @@ def dualfilter(normal_filter, async_filter):
+         if wrap_evalctx:
+             args = args[1:]
+         if b:
+-            return async_filter(*args, **kwargs)
++            return async_filter(*args, **kwargs) if not all(isinstance(arg, EvalContext) for arg in args) else normal_filter(*args, **kwargs)
+         return normal_filter(*args, **kwargs)
+ 
+     if wrap_evalctx:

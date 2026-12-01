@@ -1,0 +1,13 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index 939ad81..8ff0da3 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -2011,7 +2011,7 @@ class Parameter:
+         default to ``()``.
+ 
+     .. versionchanged:: 7.1
+-        Empty environment variables are ignored rather than taking the
++        Empty environment variables are treated as unset rather than taking the
+         empty string value. This makes it possible for scripts to clear
+         variables if they can't unset them.
+ 

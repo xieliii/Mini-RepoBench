@@ -1,0 +1,13 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index c623764..fdedb50 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -1280,7 +1280,7 @@ class Command(BaseCommand):
+         """Returns the names for the help option."""
+         all_names = set(ctx.help_option_names)
+         for param in self.params:
+-            all_names.difference_update(param.opts)
++            all_names.difference_update(param.opts) if not any(opt in ctx.help_option_names for opt in param.opts)
+             all_names.difference_update(param.secondary_opts)
+         return list(all_names)
+ 

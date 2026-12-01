@@ -1,0 +1,38 @@
+{
+  "case": "click-02",
+  "elapsed_seconds": 14.230193292023614,
+  "group": "B",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_flag_default_map _____________________________\ntests/test_defaults.py:86: in test_flag_default_map\n    assert \"default: name\" in result.output\nE   AssertionError: assert 'default: name' in 'Usage: cli foo [OPTIONS]\\n\\nOptions:\\n  --name / --no-name  name flag  [default: no-name]\\n  --help              Show this message and exit.\\n'\nE    +  where 'Usage: cli foo [OPTIONS]\\n\\nOptions:\\n  --name / --no-name  name flag  [default: no-name]\\n  --help              Show this message and exit.\\n' = <Result okay>.output\n=========================== short test summary info ============================\nFAILED tests/test_defaults.py::test_flag_default_map - AssertionError: assert...\n1 failed in 0.02s\n",
+      "seconds": 0.3277
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 15
+      },
+      "output": "...............                                                          [100%]\n15 passed in 0.08s\n",
+      "seconds": 0.3829
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T01:06:26.801101+00:00",
+  "submission_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "summary": {
+    "changed_paths": [],
+    "gate_checks": 0,
+    "input_tokens": 19629,
+    "output_tokens": 177,
+    "reflection_count": 0,
+    "seconds": 13.3774,
+    "status": "step_limit",
+    "tokens": 19806,
+    "turns": 14
+  },
+  "trajectory_sha256": "c4ebc97280441e1e0e84ab709012ad0a56b3a74dad5d721cd1b1da3167b13ad1"
+}

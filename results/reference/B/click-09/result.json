@@ -1,0 +1,40 @@
+{
+  "case": "click-09",
+  "elapsed_seconds": 24.895294541027397,
+  "group": "B",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 2
+      },
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n___________________ test_no_command_result_callback[False-1] ___________________\ntests/test_chain.py:104: in test_no_command_result_callback\n    assert result.output == expect\nE   AssertionError: assert '' == '1'\nE     - 1\n___________________ test_no_command_result_callback[True-[]] ___________________\ntests/test_chain.py:104: in test_no_command_result_callback\n    assert result.output == expect\nE   AssertionError: assert '' == '[]'\nE     - []\n=========================== short test summary info ============================\nFAILED tests/test_chain.py::test_no_command_result_callback[False-1] - Assert...\nFAILED tests/test_chain.py::test_no_command_result_callback[True-[]] - Assert...\n2 failed in 0.02s\n",
+      "seconds": 0.3527
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 15
+      },
+      "output": "...............                                                          [100%]\n15 passed in 0.05s\n",
+      "seconds": 0.355
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T01:08:53.921177+00:00",
+  "submission_sha256": "7ff4ebc9c2541d5be8bea6a4650336eeff7ce2bd939626dd61d5e202c0e9cce9",
+  "summary": {
+    "changed_paths": [
+      "src/click/core.py"
+    ],
+    "gate_checks": 0,
+    "input_tokens": 30569,
+    "output_tokens": 441,
+    "reflection_count": 0,
+    "seconds": 24.0332,
+    "status": "step_limit",
+    "tokens": 31010,
+    "turns": 14
+  },
+  "trajectory_sha256": "827921c61b8470c0f545e7bdf97d1255f942da8035beae03f9b252000e973ee2"
+}

@@ -1,0 +1,42 @@
+{
+  "case": "click-01",
+  "elapsed_seconds": 15.88716437498806,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1,
+        "passed": 34
+      },
+      "output": "..................................F                                      [100%]\n=================================== FAILURES ===================================\n___________________________ test_help_param_priority ___________________________\ntests/test_commands.py:395: in test_help_param_priority\n    assert \"--my-help\" in result.stdout\nE   assert '--my-help' in ''\nE    +  where '' = <Result AttributeError(\"'list' object has no attribute 'add_to_parser'\")>.stdout\n=========================== short test summary info ============================\nFAILED tests/test_commands.py::test_help_param_priority - assert '--my-help' ...\n1 failed, 34 passed in 0.04s\n",
+      "seconds": 0.3524
+    },
+    "public": {
+      "code": 1,
+      "counts": {
+        "failed": 10,
+        "passed": 5
+      },
+      "output": "FFFFFFFFFF.....                                                          [100%]\n=================================== FAILURES ===================================\n___________________________ test_basic_functionality ___________________________\ntests/test_basic.py:16: in test_basic_functionality\n    assert not result.exception\nE   assert not AttributeError(\"'list' object has no attribute 'add_to_parser'\")\nE    +  where AttributeError(\"'list' object has no attribute 'add_to_parser'\") = <Result AttributeError(\"'list' object has no attribute 'add_to_parser'\")>.exception\n_______________________________ test_basic_group _______________________________\ntests/test_basic.py:68: in test_basic_group\n    assert not result.exception\nE   assert not AttributeError(\"'list' object has no attribute 'add_to_parser'\")\nE    +  where AttributeError(\"'list' object has no attribute 'add_to_parser'\") = <Result AttributeError(\"'list' object has no attribute 'add_to_parser'\")>.exception\n________________________ test_int_option[args0-I:[84]] _________________________\ntests/test_basic.py:146: in test_int_option\n    assert expect in result.output\nE   assert 'I:[84]' in ''\nE    +  where '' = <Result AttributeError(\"'list' object has no attribute 'add_to_parser'\")>.output\n________________________ test_int_option[args1-I:[46]] _________________________\ntests/test_basic.py:146: in test_int_option\n    assert expect in result.output\nE   assert 'I:[46]' in ''\nE    +  where '' = <Result AttributeError(\"'list' object has no attribute 'add_to_parser'\")>.output\n_ test_int_option[args2-Error: Invalid value for '--i': 'x' is not a valid integer.] _\ntests/test_basic.py:146: in test_int_option\n    assert expect in result.output\nE   assert \"Error: Invalid value for '--i': 'x' is not a valid integer.\" in ''\nE    +  where '' = <Result AttributeError(\"'list' object has no attribute 'add_to_parser'\")>.output\n______________________________ test_choice_option ______________________________\ntests/test_basic.py:371: in test_choice_option\n    assert not result.exception\nE   assert not AttributeError(\"'list' object has no attribute 'add_to_parser'\")\nE    +  where AttributeError(\"'list' object has no attribute 'add_to_parser'\") = <Result AttributeError(\"'list' object has no attribute 'add_to_parser'\")>.exception\n_____________________________ test_required_option _____________________________\ntests/test_basic.py:451: in test_required_option\n    assert result.exit_code == 2\nE   assert 1 == 2\nE    +  where 1 = <Result AttributeError(\"'list' object has no attribute 'add_to_parser'\")>.exit_code\n_______________________________ test_nargs_star ________________________________\ntests/test_arguments.py:18: in test_nargs_star\n    assert not result.exception\nE   assert not AttributeError(\"'list' object has no attribute 'add_to_parser'\")\nE    +  where AttributeError(\"'list' object has no attribute 'add_to_parser'\") = <Result AttributeError(\"'list' object has no attribute 'add_to_parser'\")>.exception\n________________________________ test_file_args ________________________________\ntests/test_arguments.py:118: in test_file_args\n    assert result.exit_code == 0\nE   assert 1 == 0\nE    +  where 1 = <Result AttributeError(\"'list' object has no attribute 'add_to_parser'\")>.exit_code\n_______________________________ test_missing_arg _______________________________\ntests/test_arguments.py:241: in test_missing_arg\n    assert result.exit_code == 2\nE   assert 1 == 2\nE    +  where 1 = <Result AttributeError(\"'list' object has no attribute 'add_to_parser'\")>.exit_code\n=========================== short test summary info ============================\nFAILED tests/test_basic.py::test_basic_functionality - assert not AttributeEr...\nFAILED tests/test_basic.py::test_basic_group - assert not AttributeError(\"'li...\nFAILED tests/test_basic.py::test_int_option[args0-I:[84]] - assert 'I:[84]' i...\nFAILED tests/test_basic.py::test_int_option[args1-I:[46]] - assert 'I:[46]' i...\nFAILED tests/test_basic.py::test_int_option[args2-Error: Invalid value for '--i': 'x' is not a valid integer.]\nFAILED tests/test_basic.py::test_choice_option - assert not AttributeError(\"'...\nFAILED tests/test_basic.py::test_required_option - assert 1 == 2\nFAILED tests/test_arguments.py::test_nargs_star - assert not AttributeError(\"...\nFAILED tests/test_arguments.py::test_file_args - assert 1 == 0\nFAILED tests/test_arguments.py::test_missing_arg - assert 1 == 2\n10 failed, 5 passed in 0.12s\n",
+      "seconds": 0.4603
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T01:13:52.631891+00:00",
+  "submission_sha256": "b2e10521f3a9339287a5febe056f3e7980c94465b5c0c7021e9549780ad6f123",
+  "summary": {
+    "changed_paths": [
+      "src/click/core.py"
+    ],
+    "gate_checks": 0,
+    "input_tokens": 18954,
+    "output_tokens": 318,
+    "reflection_count": 2,
+    "seconds": 14.8965,
+    "status": "step_limit",
+    "tokens": 19272,
+    "turns": 14
+  },
+  "trajectory_sha256": "7d6f282c1296de4c672805b72c4467c2e936ba1122e828b789e6202ba7fb7e8d"
+}

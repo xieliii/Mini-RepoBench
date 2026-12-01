@@ -1,0 +1,38 @@
+{
+  "case": "click-03",
+  "elapsed_seconds": 53.74489166698186,
+  "group": "A",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_show_default_with_empty_string ______________________\ntests/test_options.py:794: in test_show_default_with_empty_string\n    assert '[default: \"\"]' in message\nE   assert '[default: \"\"]' in ''\n=========================== short test summary info ============================\nFAILED tests/test_options.py::test_show_default_with_empty_string - assert '[...\n1 failed in 0.05s\n",
+      "seconds": 0.3523
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 15
+      },
+      "output": "...............                                                          [100%]\n15 passed in 0.08s\n",
+      "seconds": 0.4049
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T00:59:58.874252+00:00",
+  "submission_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "summary": {
+    "changed_paths": [],
+    "gate_checks": 0,
+    "input_tokens": 20833,
+    "output_tokens": 2449,
+    "reflection_count": 0,
+    "seconds": 52.8433,
+    "status": "submitted",
+    "tokens": 23282,
+    "turns": 14
+  },
+  "trajectory_sha256": "2ff0f6a8aa433e8e26ed9fcfe5832a82e749643fb2a8b897f66c997d1af8d236"
+}

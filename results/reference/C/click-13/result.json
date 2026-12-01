@@ -1,0 +1,40 @@
+{
+  "case": "click-13",
+  "elapsed_seconds": 17.8034202909912,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________ test_nargs_envvar_only_if_values_empty ____________________\ntests/test_arguments.py:204: in test_nargs_envvar_only_if_values_empty\n    assert result.return_value == (\"a\", \"b\")\nE   AssertionError: assert () == ('a', 'b')\nE     Right contains 2 more items, first extra item: 'a'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_arguments.py::test_nargs_envvar_only_if_values_empty - Asse...\n1 failed in 0.03s\n",
+      "seconds": 0.353
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 13
+      },
+      "output": ".............                                                            [100%]\n13 passed in 0.05s\n",
+      "seconds": 0.3499
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T01:17:53.393525+00:00",
+  "submission_sha256": "0d80fed48bcf00f61196a5735081995a3705722b7da535ee79989df24719287c",
+  "summary": {
+    "changed_paths": [
+      "src/click/core.py"
+    ],
+    "gate_checks": 1,
+    "input_tokens": 20151,
+    "output_tokens": 420,
+    "reflection_count": 3,
+    "seconds": 16.9451,
+    "status": "step_limit",
+    "tokens": 20571,
+    "turns": 14
+  },
+  "trajectory_sha256": "8a4c3b0aed901485067b8ced35d4015d26b65922347547c1d302bacc007e365d"
+}

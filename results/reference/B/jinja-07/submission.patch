@@ -1,0 +1,13 @@
+diff --git a/src/jinja2/environment.py b/src/jinja2/environment.py
+index 8a831db..9e562d5 100644
+--- a/src/jinja2/environment.py
++++ b/src/jinja2/environment.py
+@@ -808,7 +808,7 @@ class Environment:
+         filter_func: t.Optional[t.Callable[[str], bool]] = None,
+         zip: t.Optional[str] = "deflated",
+         log_function: t.Optional[t.Callable[[str], None]] = None,
+-        ignore_errors: bool = True,
++        ignore_errors: bool = False,
+     ) -> None:
+         """Finds all the templates the loader can find, compiles them
+         and stores them in `target`.  If `zip` is `None`, instead of in a

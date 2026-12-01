@@ -1,0 +1,41 @@
+{
+  "case": "jinja-05",
+  "elapsed_seconds": 19.140633666014764,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 3,
+        "passed": 3
+      },
+      "output": "FFF...                                                                   [100%]\n=================================== FAILURES ===================================\n__________________ TestAsyncImports.test_import_with_globals ___________________\ntests/test_async.py:196: in test_import_with_globals\n    assert t.render() == \"[42|23]\"\nsrc/jinja2/environment.py:1294: in render\n    return loop.run_until_complete(self.render_async(*args, **kwargs))\n/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py:642: in run_until_complete\n    return future.result()\nsrc/jinja2/environment.py:1325: in render_async\n    return self.environment.handle_exception()\nsrc/jinja2/environment.py:925: in handle_exception\n    raise rewrite_traceback_stack(source=source)\nsrc/jinja2/environment.py:1323: in <listcomp>\n    return concat([n async for n in self.root_render_func(ctx)])  # type: ignore\n<template>:1: in top-level template code\n    ???\nsrc/jinja2/environment.py:1467: in _get_default_module_async\n    self._module = await self.make_module_async()\nsrc/jinja2/environment.py:1427: in make_module_async\n    self, ctx, [x async for x in self.root_render_func(ctx, globals=vars)]  # type: ignore\nE   TypeError: root() got an unexpected keyword argument 'globals'\n______________ TestAsyncImports.test_import_with_globals_override ______________\ntests/test_async.py:206: in test_import_with_globals_override\n    assert t.render() == \"[42|23]\"\nsrc/jinja2/environment.py:1294: in render\n    return loop.run_until_complete(self.render_async(*args, **kwargs))\n/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py:642: in run_until_complete\n    return future.result()\nsrc/jinja2/environment.py:1325: in render_async\n    return self.environment.handle_exception()\nsrc/jinja2/environment.py:925: in handle_exception\n    raise rewrite_traceback_stack(source=source)\nsrc/jinja2/environment.py:1323: in <listcomp>\n    return concat([n async for n in self.root_render_func(ctx)])  # type: ignore\n<template>:1: in top-level template code\n    ???\nsrc/jinja2/environment.py:1467: in _get_default_module_async\n    self._module = await self.make_module_async()\nsrc/jinja2/environment.py:1427: in make_module_async\n    self, ctx, [x async for x in self.root_render_func(ctx, globals=vars)]  # type: ignore\nE   TypeError: root() got an unexpected keyword argument 'globals'\n________________ TestAsyncImports.test_from_import_with_globals ________________\ntests/test_async.py:213: in test_from_import_with_globals\n    assert t.render() == \"[42|23]\"\nsrc/jinja2/environment.py:1294: in render\n    return loop.run_until_complete(self.render_async(*args, **kwargs))\n/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py:642: in run_until_complete\n    return future.result()\nsrc/jinja2/environment.py:1325: in render_async\n    return self.environment.handle_exception()\nsrc/jinja2/environment.py:925: in handle_exception\n    raise rewrite_traceback_stack(source=source)\nsrc/jinja2/environment.py:1323: in <listcomp>\n    return concat([n async for n in self.root_render_func(ctx)])  # type: ignore\n<template>:1: in top-level template code\n    ???\nsrc/jinja2/environment.py:1467: in _get_default_module_async\n    self._module = await self.make_module_async()\nsrc/jinja2/environment.py:1427: in make_module_async\n    self, ctx, [x async for x in self.root_render_func(ctx, globals=vars)]  # type: ignore\nE   TypeError: root() got an unexpected keyword argument 'globals'\n=========================== short test summary info ============================\nFAILED tests/test_async.py::TestAsyncImports::test_import_with_globals - Type...\nFAILED tests/test_async.py::TestAsyncImports::test_import_with_globals_override\nFAILED tests/test_async.py::TestAsyncImports::test_from_import_with_globals\n3 failed, 3 passed in 0.19s\n",
+      "seconds": 0.5196
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 12
+      },
+      "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+      "seconds": 0.4052
+    },
+    "resolved": false
+  },
+  "started_utc": "2026-12-01T01:19:50.298066+00:00",
+  "submission_sha256": "376b071ea27476305d24b416ba77ea29b19159fc0bd479141a8720e7fcae35d1",
+  "summary": {
+    "changed_paths": [
+      "src/jinja2/environment.py"
+    ],
+    "gate_checks": 1,
+    "input_tokens": 21971,
+    "output_tokens": 424,
+    "reflection_count": 3,
+    "seconds": 18.0841,
+    "status": "submitted",
+    "tokens": 22395,
+    "turns": 13
+  },
+  "trajectory_sha256": "78cf65581ca927c59a647e6feb3f3c12df718d32b44ccee1aa376c3841e4712d"
+}
