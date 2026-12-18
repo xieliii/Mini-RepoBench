@@ -1,0 +1,71 @@
+{
+  "arm": "coder-v3c",
+  "behavior": {
+    "first_edit_step": 3,
+    "first_green_step": null,
+    "first_write_step": 1,
+    "green": false,
+    "path": "tests/test_agent_repro.py",
+    "red": true,
+    "red_nodes": [
+      "tests/test_agent_repro.py::test_custom_help_option_precedence"
+    ],
+    "red_step": 1,
+    "red_total": 1,
+    "test_sha256": "130037e81e20ff01b9d72239c0953f6a8d7c34025bbf4030d8c84bef0aad0dbe"
+  },
+  "case": "click-01",
+  "elapsed_seconds": 158.92510408296948,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1,
+        "passed": 34
+      },
+      "output": "..................................F                                      [100%]\n=================================== FAILURES ===================================\n___________________________ test_help_param_priority ___________________________\ntests/test_commands.py:435: in test_help_param_priority\n    assert \"Value of b is: True\" not in result.stdout\nE   AssertionError: assert 'Value of b is: True' not in 'Value of b is: True\\n'\nE     'Value of b is: True' is contained here:\nE     Strings contain only whitespace, escaping them using repr()\nE       'Value of b is: True\\n'\n=========================== short test summary info ============================\nFAILED tests/test_commands.py::test_help_param_priority - AssertionError: ass...\n1 failed, 34 passed in 0.04s\n",
+      "seconds": 0.3775
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 15
+      },
+      "output": "...............                                                          [100%]\n15 passed in 0.08s\n",
+      "seconds": 0.4287
+    },
+    "resolved": false
+  },
+  "proposed_test_sha256": "130037e81e20ff01b9d72239c0953f6a8d7c34025bbf4030d8c84bef0aad0dbe",
+  "started_utc": "2026-12-02T11:21:44.461818+00:00",
+  "submission_sha256": "1c99ad099e9603bef454479c8c3dce07beb90d2010f08161e9a1b9c14da79491",
+  "summary": {
+    "behavior": {
+      "first_edit_step": 3,
+      "first_green_step": null,
+      "first_write_step": 1,
+      "green": false,
+      "path": "tests/test_agent_repro.py",
+      "red": true,
+      "red_nodes": [
+        "tests/test_agent_repro.py::test_custom_help_option_precedence"
+      ],
+      "red_step": 1,
+      "red_total": 1,
+      "test_sha256": "130037e81e20ff01b9d72239c0953f6a8d7c34025bbf4030d8c84bef0aad0dbe"
+    },
+    "changed_paths": [
+      "src/click/core.py"
+    ],
+    "gate_checks": 15,
+    "input_tokens": 85474,
+    "output_tokens": 1196,
+    "reflection_count": 14,
+    "seconds": 157.935,
+    "status": "token_limit",
+    "tokens": 86670,
+    "turns": 17
+  },
+  "trajectory_sha256": "f079302b233c3389f6540b7393104f6a70c0dcfe48185eca7252c6ec73c40ee2"
+}

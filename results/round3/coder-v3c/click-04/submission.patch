@@ -1,0 +1,12 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index f205c79..1c7f06a 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -1090,6 +1090,7 @@ class BaseCommand:
+                     raise
+                 e.show()
+                 sys.exit(e.exit_code)
++                sys.exit(e.exit_code)
+             except OSError as e:
+                 if e.errno == errno.EPIPE:
+                     sys.stdout = t.cast(t.TextIO, PacifyFlushWrapper(sys.stdout))

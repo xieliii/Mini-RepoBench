@@ -1,0 +1,64 @@
+{
+  "arm": "coder-v3c",
+  "behavior": {
+    "first_edit_step": null,
+    "first_green_step": null,
+    "first_write_step": 3,
+    "green": false,
+    "path": "tests/test_agent_repro.py",
+    "red": false,
+    "red_nodes": [],
+    "red_step": null,
+    "red_total": 0,
+    "test_sha256": "1d284477689d926fdfa8487fc89b60e9f25db0b7fbc98a6d90403bcff2b81bea"
+  },
+  "case": "jinja-09",
+  "elapsed_seconds": 146.64530800003558,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 2
+      },
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n________________________ test_unicode_whitespace[\\x0c] _________________________\ntests/test_regression.py:754: in test_unicode_whitespace\n    assert tmpl.render() == content\nE   AssertionError: assert 'Lorem ipsum\\n\\n\\nMore text' == 'Lorem ipsum\\n\\x0c\\nMore text'\nE       Lorem ipsum\nE     - \f\nE     + \nE       \nE       More text\n________________________ test_unicode_whitespace[\\x85] _________________________\ntests/test_regression.py:754: in test_unicode_whitespace\n    assert tmpl.render() == content\nE   AssertionError: assert 'Lorem ipsum\\n\\n\\nMore text' == 'Lorem ipsum\\n\\x85\\nMore text'\nE       Lorem ipsum\nE     - \nE     + \nE       \nE       More text\n=========================== short test summary info ============================\nFAILED tests/test_regression.py::test_unicode_whitespace[\\x0c] - AssertionErr...\nFAILED tests/test_regression.py::test_unicode_whitespace[\\x85] - AssertionErr...\n2 failed in 0.03s\n",
+      "seconds": 0.373
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 12
+      },
+      "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+      "seconds": 0.4845
+    },
+    "resolved": false
+  },
+  "proposed_test_sha256": "1d284477689d926fdfa8487fc89b60e9f25db0b7fbc98a6d90403bcff2b81bea",
+  "started_utc": "2026-12-02T12:07:37.391561+00:00",
+  "submission_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "summary": {
+    "behavior": {
+      "first_edit_step": null,
+      "first_green_step": null,
+      "first_write_step": 3,
+      "green": false,
+      "path": "tests/test_agent_repro.py",
+      "red": false,
+      "red_nodes": [],
+      "red_step": null,
+      "red_total": 0,
+      "test_sha256": "1d284477689d926fdfa8487fc89b60e9f25db0b7fbc98a6d90403bcff2b81bea"
+    },
+    "changed_paths": [],
+    "gate_checks": 0,
+    "input_tokens": 91649,
+    "output_tokens": 1090,
+    "reflection_count": 6,
+    "seconds": 145.6383,
+    "status": "token_limit",
+    "tokens": 92739,
+    "turns": 20
+  },
+  "trajectory_sha256": "faa160adb6447ca4283141a6726db7a6b2129602f74c2149c4caddf112e05440"
+}

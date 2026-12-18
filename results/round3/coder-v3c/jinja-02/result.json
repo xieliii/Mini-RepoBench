@@ -1,0 +1,70 @@
+{
+  "arm": "coder-v3c",
+  "behavior": {
+    "first_edit_step": 4,
+    "first_green_step": null,
+    "first_write_step": 2,
+    "green": false,
+    "path": "tests/test_agent_repro.py",
+    "red": true,
+    "red_nodes": [
+      "tests/test_agent_repro.py::test_nested_translation_blocks"
+    ],
+    "red_step": 2,
+    "red_total": 1,
+    "test_sha256": "aefacd52f908dea88e98efed88d269d972f4383abb928157b537effadc2fec94"
+  },
+  "case": "jinja-02",
+  "elapsed_seconds": 134.10338462505024,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 2
+      },
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_______________ TestInternationalization.test_nested_trans_error _______________\ntests/test_ext.py:476: in test_nested_trans_error\n    assert \"trans blocks can't be nested\" in str(excinfo.value)\nE   assert \"trans blocks can't be nested\" in 'control structures in translatable sections are not allowed'\nE    +  where 'control structures in translatable sections are not allowed' = str(TemplateSyntaxError('control structures in translatable sections are not allowed'))\nE    +    where TemplateSyntaxError('control structures in translatable sections are not allowed') = <ExceptionInfo TemplateSyntaxError('control structures in translatable sections are not allowed') tblen=5>.value\n_______________ TestInternationalization.test_trans_block_error ________________\ntests/test_ext.py:482: in test_trans_block_error\n    assert \"saw `wibble`\" in str(excinfo.value)\nE   AssertionError: assert 'saw `wibble`' in 'control structures in translatable sections are not allowed'\nE    +  where 'control structures in translatable sections are not allowed' = str(TemplateSyntaxError('control structures in translatable sections are not allowed'))\nE    +    where TemplateSyntaxError('control structures in translatable sections are not allowed') = <ExceptionInfo TemplateSyntaxError('control structures in translatable sections are not allowed') tblen=5>.value\n=========================== short test summary info ============================\nFAILED tests/test_ext.py::TestInternationalization::test_nested_trans_error\nFAILED tests/test_ext.py::TestInternationalization::test_trans_block_error - ...\n2 failed in 0.05s\n",
+      "seconds": 0.366
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 12
+      },
+      "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+      "seconds": 0.4613
+    },
+    "resolved": false
+  },
+  "proposed_test_sha256": "aefacd52f908dea88e98efed88d269d972f4383abb928157b537effadc2fec94",
+  "started_utc": "2026-12-02T11:51:47.610393+00:00",
+  "submission_sha256": "be7c27036ed27ea4c343907806aaf707e62eebfd4a2f4bf3c5ab000431dbdbd5",
+  "summary": {
+    "behavior": {
+      "first_edit_step": 4,
+      "first_green_step": null,
+      "first_write_step": 2,
+      "green": false,
+      "path": "tests/test_agent_repro.py",
+      "red": true,
+      "red_nodes": [
+        "tests/test_agent_repro.py::test_nested_translation_blocks"
+      ],
+      "red_step": 2,
+      "red_total": 1,
+      "test_sha256": "aefacd52f908dea88e98efed88d269d972f4383abb928157b537effadc2fec94"
+    },
+    "changed_paths": [
+      "src/jinja2/parser.py"
+    ],
+    "gate_checks": 8,
+    "input_tokens": 93466,
+    "output_tokens": 769,
+    "reflection_count": 0,
+    "seconds": 133.1206,
+    "status": "token_limit",
+    "tokens": 94235,
+    "turns": 19
+  },
+  "trajectory_sha256": "dc265670082f22791af1bb6d3580bddfe50644ec05e8f99380f63c77acfeb006"
+}

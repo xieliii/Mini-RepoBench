@@ -1,0 +1,64 @@
+{
+  "arm": "coder-v3c",
+  "behavior": {
+    "first_edit_step": null,
+    "first_green_step": null,
+    "first_write_step": 4,
+    "green": false,
+    "path": "tests/test_agent_repro.py",
+    "red": false,
+    "red_nodes": [],
+    "red_step": null,
+    "red_total": 0,
+    "test_sha256": "85830127eb9502c631a39def3739a56273e040f091937f5db43d7cd36a1d666d"
+  },
+  "case": "jinja-10",
+  "elapsed_seconds": 147.94172662496567,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 2
+      },
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_________________________ TestBug.test_cached_extends __________________________\ntests/test_regression.py:730: in test_cached_extends\n    assert tmpl.render() == \"42\"\nE   AssertionError: assert '' == '42'\nE     - 42\n_________________________ TestBug.test_cached_includes _________________________\ntests/test_regression.py:746: in test_cached_includes\n    assert tmpl.render() == \"42\"\nE   AssertionError: assert '' == '42'\nE     - 42\n=========================== short test summary info ============================\nFAILED tests/test_regression.py::TestBug::test_cached_extends - AssertionErro...\nFAILED tests/test_regression.py::TestBug::test_cached_includes - AssertionErr...\n2 failed in 0.04s\n",
+      "seconds": 0.4015
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 12
+      },
+      "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+      "seconds": 0.503
+    },
+    "resolved": false
+  },
+  "proposed_test_sha256": "85830127eb9502c631a39def3739a56273e040f091937f5db43d7cd36a1d666d",
+  "started_utc": "2026-12-02T12:10:04.040237+00:00",
+  "submission_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "summary": {
+    "behavior": {
+      "first_edit_step": null,
+      "first_green_step": null,
+      "first_write_step": 4,
+      "green": false,
+      "path": "tests/test_agent_repro.py",
+      "red": false,
+      "red_nodes": [],
+      "red_step": null,
+      "red_total": 0,
+      "test_sha256": "85830127eb9502c631a39def3739a56273e040f091937f5db43d7cd36a1d666d"
+    },
+    "changed_paths": [],
+    "gate_checks": 0,
+    "input_tokens": 93099,
+    "output_tokens": 1189,
+    "reflection_count": 4,
+    "seconds": 146.8848,
+    "status": "token_limit",
+    "tokens": 94288,
+    "turns": 19
+  },
+  "trajectory_sha256": "3e9023208bb106b478c229d534da116fe2a1260305e55c56ca6fb9f0f27e0eb2"
+}

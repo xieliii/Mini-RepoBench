@@ -1,0 +1,64 @@
+{
+  "arm": "coder-v3c",
+  "behavior": {
+    "first_edit_step": null,
+    "first_green_step": null,
+    "first_write_step": 2,
+    "green": false,
+    "path": "tests/test_agent_repro.py",
+    "red": false,
+    "red_nodes": [],
+    "red_step": null,
+    "red_total": 0,
+    "test_sha256": "13bd4e2d53ee1023e84eda50c91651e01788033dcf379d470d1ec0fc480ce125"
+  },
+  "case": "jinja-01",
+  "elapsed_seconds": 111.46794041601242,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________ TestInheritance.test_invalid_required _____________________\ntests/test_inheritance.py:314: in test_invalid_required\n    t.render(t=\"block\")\nsrc/jinja2/environment.py:1301: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:936: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<template>:1: in top-level template code\n    ???\nsrc/jinja2/environment.py:617: in _parse\n    return Parser(self, source, name, filename).parse()\nsrc/jinja2/parser.py:1030: in parse\n    result = nodes.Template(self.subparse(), lineno=1)\nsrc/jinja2/parser.py:1013: in subparse\n    rv = self.parse_statement()\nsrc/jinja2/parser.py:175: in parse_statement\n    return f()  # type: ignore\nsrc/jinja2/parser.py:314: in parse_block\n    if node.required and not all(\nsrc/jinja2/parser.py:317: in <genexpr>\n    for child in body.nodes  # type: ignore\nE   AttributeError: 'Block' object has no attribute 'nodes'\n=========================== short test summary info ============================\nFAILED tests/test_inheritance.py::TestInheritance::test_invalid_required - At...\n1 failed in 0.05s\n",
+      "seconds": 0.3759
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 12
+      },
+      "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+      "seconds": 0.4794
+    },
+    "resolved": false
+  },
+  "proposed_test_sha256": "13bd4e2d53ee1023e84eda50c91651e01788033dcf379d470d1ec0fc480ce125",
+  "started_utc": "2026-12-02T11:49:56.140847+00:00",
+  "submission_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "summary": {
+    "behavior": {
+      "first_edit_step": null,
+      "first_green_step": null,
+      "first_write_step": 2,
+      "green": false,
+      "path": "tests/test_agent_repro.py",
+      "red": false,
+      "red_nodes": [],
+      "red_step": null,
+      "red_total": 0,
+      "test_sha256": "13bd4e2d53ee1023e84eda50c91651e01788033dcf379d470d1ec0fc480ce125"
+    },
+    "changed_paths": [],
+    "gate_checks": 2,
+    "input_tokens": 70197,
+    "output_tokens": 909,
+    "reflection_count": 1,
+    "seconds": 110.4675,
+    "status": "step_limit",
+    "tokens": 71106,
+    "turns": 24
+  },
+  "trajectory_sha256": "1629b8f76fb4505e28d5dbbdeed3f5ed263c6dd5fef8f335ae7b0b9a05be33be"
+}

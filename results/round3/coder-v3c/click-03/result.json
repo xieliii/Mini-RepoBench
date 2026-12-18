@@ -1,0 +1,64 @@
+{
+  "arm": "coder-v3c",
+  "behavior": {
+    "first_edit_step": null,
+    "first_green_step": null,
+    "first_write_step": null,
+    "green": false,
+    "path": "tests/test_agent_repro.py",
+    "red": false,
+    "red_nodes": [],
+    "red_step": null,
+    "red_total": 0,
+    "test_sha256": null
+  },
+  "case": "click-03",
+  "elapsed_seconds": 125.87217566702748,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_show_default_with_empty_string ______________________\ntests/test_options.py:794: in test_show_default_with_empty_string\n    assert '[default: \"\"]' in message\nE   assert '[default: \"\"]' in ''\n=========================== short test summary info ============================\nFAILED tests/test_options.py::test_show_default_with_empty_string - assert '[...\n1 failed in 0.05s\n",
+      "seconds": 0.3588
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 15
+      },
+      "output": "...............                                                          [100%]\n15 passed in 0.09s\n",
+      "seconds": 0.4417
+    },
+    "resolved": false
+  },
+  "proposed_test_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "started_utc": "2026-12-02T11:26:32.367000+00:00",
+  "submission_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "summary": {
+    "behavior": {
+      "first_edit_step": null,
+      "first_green_step": null,
+      "first_write_step": null,
+      "green": false,
+      "path": "tests/test_agent_repro.py",
+      "red": false,
+      "red_nodes": [],
+      "red_step": null,
+      "red_total": 0,
+      "test_sha256": null
+    },
+    "changed_paths": [],
+    "gate_checks": 2,
+    "input_tokens": 69193,
+    "output_tokens": 1272,
+    "reflection_count": 0,
+    "seconds": 124.8947,
+    "status": "step_limit",
+    "tokens": 70465,
+    "turns": 24
+  },
+  "trajectory_sha256": "0f2f3e499b1cfd63d699bc4fe2211bec7546ee93eeeef9a1ad2259f459f1b093"
+}

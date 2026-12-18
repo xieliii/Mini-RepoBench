@@ -1,0 +1,70 @@
+{
+  "arm": "coder-v3c",
+  "behavior": {
+    "first_edit_step": 8,
+    "first_green_step": null,
+    "first_write_step": 5,
+    "green": false,
+    "path": "tests/test_agent_repro.py",
+    "red": true,
+    "red_nodes": [
+      "tests/test_agent_repro.py::test_result_callback_type_conversion"
+    ],
+    "red_step": 5,
+    "red_total": 1,
+    "test_sha256": "7622f0cde2e877a2cbd6687822d7c3776f3ad34f49ab9129080df53ff9225aa5"
+  },
+  "case": "click-12",
+  "elapsed_seconds": 119.96932949998882,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n___________________ test_other_command_invoke_with_defaults ____________________\ntests/test_commands.py:259: in test_other_command_invoke_with_defaults\n    assert result.return_value == (\"other-cmd\", 42, 15, ())\nE   AssertionError: assert ('other-cmd', 42, 15, 'None') == ('other-cmd', 42, 15, ())\nE     At index 3 diff: 'None' != ()\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_commands.py::test_other_command_invoke_with_defaults - Asse...\n1 failed in 0.02s\n",
+      "seconds": 0.3594
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 13
+      },
+      "output": ".............                                                            [100%]\n13 passed in 0.05s\n",
+      "seconds": 0.3653
+    },
+    "resolved": false
+  },
+  "proposed_test_sha256": "7622f0cde2e877a2cbd6687822d7c3776f3ad34f49ab9129080df53ff9225aa5",
+  "started_utc": "2026-12-02T11:46:04.991719+00:00",
+  "submission_sha256": "024ee061d8085a1d4a362dd854dfff394321599666340bb87cbfcb79c9fc46c4",
+  "summary": {
+    "behavior": {
+      "first_edit_step": 8,
+      "first_green_step": null,
+      "first_write_step": 5,
+      "green": false,
+      "path": "tests/test_agent_repro.py",
+      "red": true,
+      "red_nodes": [
+        "tests/test_agent_repro.py::test_result_callback_type_conversion"
+      ],
+      "red_step": 5,
+      "red_total": 1,
+      "test_sha256": "7622f0cde2e877a2cbd6687822d7c3776f3ad34f49ab9129080df53ff9225aa5"
+    },
+    "changed_paths": [
+      "src/click/core.py"
+    ],
+    "gate_checks": 2,
+    "input_tokens": 86270,
+    "output_tokens": 515,
+    "reflection_count": 1,
+    "seconds": 119.0693,
+    "status": "token_limit",
+    "tokens": 86785,
+    "turns": 16
+  },
+  "trajectory_sha256": "04e1077253d6e2f478e56b80c5a1408d592ae5e8151cbf49f9305dd1c9c5c8e9"
+}

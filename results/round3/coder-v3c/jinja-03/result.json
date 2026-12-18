@@ -1,0 +1,64 @@
+{
+  "arm": "coder-v3c",
+  "behavior": {
+    "first_edit_step": null,
+    "first_green_step": null,
+    "first_write_step": null,
+    "green": false,
+    "path": "tests/test_agent_repro.py",
+    "red": false,
+    "red_nodes": [],
+    "red_step": null,
+    "red_total": 0,
+    "test_sha256": null
+  },
+  "case": "jinja-03",
+  "elapsed_seconds": 140.69521691696718,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________________________ test_environment _______________________________\ntests/test_pickle.py:5: in test_environment\n    env = pickle.loads(pickle.dumps(env))\nE   _pickle.PicklingError: Can't pickle <function sync_do_first at 0x108c19a60>: it's not the same object as jinja2.filters.sync_do_first\n=========================== short test summary info ============================\nFAILED tests/test_pickle.py::test_environment - _pickle.PicklingError: Can't ...\n1 failed in 0.01s\n",
+      "seconds": 0.372
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 12
+      },
+      "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+      "seconds": 0.4399
+    },
+    "resolved": false
+  },
+  "proposed_test_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "started_utc": "2026-12-02T11:54:01.715471+00:00",
+  "submission_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "summary": {
+    "behavior": {
+      "first_edit_step": null,
+      "first_green_step": null,
+      "first_write_step": null,
+      "green": false,
+      "path": "tests/test_agent_repro.py",
+      "red": false,
+      "red_nodes": [],
+      "red_step": null,
+      "red_total": 0,
+      "test_sha256": null
+    },
+    "changed_paths": [],
+    "gate_checks": 2,
+    "input_tokens": 78235,
+    "output_tokens": 1584,
+    "reflection_count": 1,
+    "seconds": 139.7438,
+    "status": "step_limit",
+    "tokens": 79819,
+    "turns": 24
+  },
+  "trajectory_sha256": "9b16f6f8815b4e26e3c20e42aa13b670c2d50ce8a11505a0cc2d8e74e59c693c"
+}

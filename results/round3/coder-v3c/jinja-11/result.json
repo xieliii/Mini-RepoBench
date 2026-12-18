@@ -1,0 +1,64 @@
+{
+  "arm": "coder-v3c",
+  "behavior": {
+    "first_edit_step": null,
+    "first_green_step": null,
+    "first_write_step": null,
+    "green": false,
+    "path": "tests/test_agent_repro.py",
+    "red": false,
+    "red_nodes": [],
+    "red_step": null,
+    "red_total": 0,
+    "test_sha256": null
+  },
+  "case": "jinja-11",
+  "elapsed_seconds": 111.64071870903717,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 3
+      },
+      "output": "FFF                                                                      [100%]\n=================================== FAILURES ===================================\n___________________________ test_custom_async_filter ___________________________\ntests/test_asyncfilters.py:235: in test_custom_async_filter\n    assert out == \"static dynamic\"\nE   AssertionError: assert '<coroutine o...53c0> dynamic' == 'static dynamic'\nE     - static dynamic\nE     + <coroutine object test_custom_async_filter.<locals>.customfilter at 0x10a9a53c0> dynamic\n________________ test_custom_async_iteratable_filter[<lambda>0] ________________\ntests/test_asyncfilters.py:253: in test_custom_async_iteratable_filter\n    assert out == \"0,1,2 .. 3,4,5\"\nE   AssertionError: assert '0,1,2 .. <co... 0x10aacc0c0>' == '0,1,2 .. 3,4,5'\nE     - 0,1,2 .. 3,4,5\nE     + 0,1,2 .. <coroutine object test_custom_async_iteratable_filter.<locals>.customfilter at 0x10aacc0c0>\n________________ test_custom_async_iteratable_filter[<lambda>1] ________________\ntests/test_asyncfilters.py:253: in test_custom_async_iteratable_filter\n    assert out == \"0,1,2 .. 3,4,5\"\nE   AssertionError: assert '0,1,2 .. <co... 0x10aacc640>' == '0,1,2 .. 3,4,5'\nE     - 0,1,2 .. 3,4,5\nE     + 0,1,2 .. <coroutine object test_custom_async_iteratable_filter.<locals>.customfilter at 0x10aacc640>\n=============================== warnings summary ===============================\ntests/test_asyncfilters.py::test_custom_async_filter\n  src/jinja2/compiler.py:1317: RuntimeWarning: coroutine 'test_custom_async_filter.<locals>.customfilter' was never awaited\n    const = self._output_child_to_const(child, frame, finalize)\n  Enable tracemalloc to get traceback where the object was allocated.\n  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.\n\ntests/test_asyncfilters.py::test_custom_async_iteratable_filter[<lambda>0]\ntests/test_asyncfilters.py::test_custom_async_iteratable_filter[<lambda>1]\n  src/jinja2/compiler.py:1317: RuntimeWarning: coroutine 'test_custom_async_iteratable_filter.<locals>.customfilter' was never awaited\n    const = self._output_child_to_const(child, frame, finalize)\n  Enable tracemalloc to get traceback where the object was allocated.\n  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED tests/test_asyncfilters.py::test_custom_async_filter - AssertionError:...\nFAILED tests/test_asyncfilters.py::test_custom_async_iteratable_filter[<lambda>0]\nFAILED tests/test_asyncfilters.py::test_custom_async_iteratable_filter[<lambda>1]\n3 failed, 3 warnings in 0.08s\n",
+      "seconds": 0.4015
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 12
+      },
+      "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+      "seconds": 0.4444
+    },
+    "resolved": false
+  },
+  "proposed_test_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "started_utc": "2026-12-02T12:12:31.985358+00:00",
+  "submission_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "summary": {
+    "behavior": {
+      "first_edit_step": null,
+      "first_green_step": null,
+      "first_write_step": null,
+      "green": false,
+      "path": "tests/test_agent_repro.py",
+      "red": false,
+      "red_nodes": [],
+      "red_step": null,
+      "red_total": 0,
+      "test_sha256": null
+    },
+    "changed_paths": [],
+    "gate_checks": 0,
+    "input_tokens": 89601,
+    "output_tokens": 431,
+    "reflection_count": 0,
+    "seconds": 110.66,
+    "status": "token_limit",
+    "tokens": 90032,
+    "turns": 16
+  },
+  "trajectory_sha256": "dcfbf84585e3a3b11670736942ac096a3e88449827db022f0c2b769928aea3aa"
+}

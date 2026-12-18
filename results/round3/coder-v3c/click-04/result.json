@@ -1,0 +1,70 @@
+{
+  "arm": "coder-v3c",
+  "behavior": {
+    "first_edit_step": 7,
+    "first_green_step": null,
+    "first_write_step": 5,
+    "green": false,
+    "path": "tests/test_agent_repro.py",
+    "red": true,
+    "red_nodes": [
+      "tests/test_agent_repro.py::test_invalid_path_single_line"
+    ],
+    "red_step": 5,
+    "red_total": 1,
+    "test_sha256": "d380233b40c5c1420ab33774253bc881f9bcc2cd8d77951a13e67165969dd819"
+  },
+  "case": "click-04",
+  "elapsed_seconds": 136.08563912496902,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________________ test_path_type_with_esc_sequence _______________________\ntests/test_types.py:243: in test_path_type_with_esc_sequence\n    assert expected in exc_info.value.message\nE   assert 'my\\\\\\\\ndir' in \"File '<tmp>/my\\\\ndir90eestb9' is a directory.\"\nE    +  where \"File '<tmp>/my\\\\ndir90eestb9' is a directory.\" = BadParameter(\"File '<tmp>/my\\\\ndir90eestb9' is a directory.\").message\nE    +    where BadParameter(\"File '<tmp>/my\\\\ndir90eestb9' is a directory.\") = <ExceptionInfo BadParameter(\"File '<tmp>/my\\\\ndir90eestb9' is a directory.\") tblen=3>.value\n=========================== short test summary info ============================\nFAILED tests/test_types.py::test_path_type_with_esc_sequence - assert 'my\\\\\\\\...\n1 failed in 0.02s\n",
+      "seconds": 0.3236
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 15
+      },
+      "output": "...............                                                          [100%]\n15 passed in 0.09s\n",
+      "seconds": 0.4356
+    },
+    "resolved": false
+  },
+  "proposed_test_sha256": "d380233b40c5c1420ab33774253bc881f9bcc2cd8d77951a13e67165969dd819",
+  "started_utc": "2026-12-02T11:28:38.239673+00:00",
+  "submission_sha256": "eb219025e7bfc6d4e6c0f313e691125d8c4d15b13981b231e0e4522ff563664f",
+  "summary": {
+    "behavior": {
+      "first_edit_step": 7,
+      "first_green_step": null,
+      "first_write_step": 5,
+      "green": false,
+      "path": "tests/test_agent_repro.py",
+      "red": true,
+      "red_nodes": [
+        "tests/test_agent_repro.py::test_invalid_path_single_line"
+      ],
+      "red_step": 5,
+      "red_total": 1,
+      "test_sha256": "d380233b40c5c1420ab33774253bc881f9bcc2cd8d77951a13e67165969dd819"
+    },
+    "changed_paths": [
+      "src/click/core.py"
+    ],
+    "gate_checks": 9,
+    "input_tokens": 94945,
+    "output_tokens": 615,
+    "reflection_count": 1,
+    "seconds": 135.1498,
+    "status": "token_limit",
+    "tokens": 95560,
+    "turns": 22
+  },
+  "trajectory_sha256": "d94e84dbbe52691de6ad9e1fe1413f68b7024dde90a286480eed9804f000322e"
+}

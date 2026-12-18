@@ -1,0 +1,2236 @@
+{
+  "archives": {
+    "reference": {
+      "files": 230,
+      "tree": "cae398a73b8c44394d26e4c82c2a76770e799533"
+    },
+    "round2": {
+      "files": 608,
+      "tree": "efce81a61f9807ec93868802a0f6ac937bc2012f"
+    }
+  },
+  "arm": "coder-v3c",
+  "baseline_arm": "coder-v2c",
+  "baseline_audit_sha256": "c317d2b70518d0a85775b06c774997d40dd85e789977526dfd3227ed97963ed3",
+  "cases": [
+    {
+      "checks": {
+        "empty_hidden_counts": true,
+        "empty_public_green": true,
+        "empty_same_failing_nodes": true,
+        "empty_unresolved": true,
+        "oracle_hidden_counts": true,
+        "oracle_public_green": true,
+        "oracle_resolved": true
+      },
+      "empty": {
+        "hidden": {
+          "code": 1,
+          "counts": {
+            "failed": 1,
+            "passed": 34
+          },
+          "output": "..................................F                                      [100%]\n=================================== FAILURES ===================================\n___________________________ test_help_param_priority ___________________________\ntests/test_commands.py:435: in test_help_param_priority\n    assert \"Value of b is: True\" not in result.stdout\nE   AssertionError: assert 'Value of b is: True' not in 'Value of b is: True\\n'\nE     'Value of b is: True' is contained here:\nE     Strings contain only whitespace, escaping them using repr()\nE       'Value of b is: True\\n'\n=========================== short test summary info ============================\nFAILED tests/test_commands.py::test_help_param_priority - AssertionError: ass...\n1 failed, 34 passed in 0.04s\n",
+          "seconds": 0.3761
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 15
+          },
+          "output": "...............                                                          [100%]\n15 passed in 0.08s\n",
+          "seconds": 0.4249
+        },
+        "resolved": false
+      },
+      "empty_failed_nodes": [
+        "tests/test_commands.py::test_help_param_priority"
+      ],
+      "fix": "70c673d37eb91ba42a129be9037caf3ebed62f3e",
+      "gold_red_nodes": [
+        [
+          "tests/test_commands.py::test_help_param_priority"
+        ],
+        [
+          "tests/test_commands.py::test_help_param_priority"
+        ]
+      ],
+      "hidden_nodes": [
+        "tests/test_commands.py::test_iter_params_for_processing",
+        "tests/test_commands.py::test_help_param_priority"
+      ],
+      "id": "click-01",
+      "oracle": {
+        "hidden": {
+          "code": 0,
+          "counts": {
+            "passed": 35
+          },
+          "output": "...................................                                      [100%]\n35 passed in 0.03s\n",
+          "seconds": 0.3291
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 15
+          },
+          "output": "...............                                                          [100%]\n15 passed in 0.08s\n",
+          "seconds": 0.3743
+        },
+        "resolved": true
+      },
+      "parent": "273fb90106726daa16e1033eca0d677de76345eb",
+      "passed": true,
+      "patch_digests": {
+        "source.patch": "c492702b9b70c53742914cdd2aae228152f6152b7f4267d210731b65f421fadf",
+        "tests.patch": "b6de3c2e8abd20962a80c5f84e158a5eeae866fb388f5d1f5be0da10104352f4"
+      },
+      "public_nodes": [
+        "tests/test_basic.py::test_basic_functionality",
+        "tests/test_basic.py::test_basic_group",
+        "tests/test_basic.py::test_int_option",
+        "tests/test_basic.py::test_choice_option",
+        "tests/test_basic.py::test_required_option",
+        "tests/test_arguments.py::test_nargs_star",
+        "tests/test_arguments.py::test_file_args",
+        "tests/test_arguments.py::test_missing_arg",
+        "tests/test_parser.py::test_split_arg_string"
+      ],
+      "source_files": [
+        "src/click/core.py"
+      ]
+    },
+    {
+      "checks": {
+        "empty_hidden_counts": true,
+        "empty_public_green": true,
+        "empty_same_failing_nodes": true,
+        "empty_unresolved": true,
+        "oracle_hidden_counts": true,
+        "oracle_public_green": true,
+        "oracle_resolved": true
+      },
+      "empty": {
+        "hidden": {
+          "code": 1,
+          "counts": {
+            "failed": 1
+          },
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_flag_default_map _____________________________\ntests/test_defaults.py:86: in test_flag_default_map\n    assert \"default: name\" in result.output\nE   AssertionError: assert 'default: name' in 'Usage: cli foo [OPTIONS]\\n\\nOptions:\\n  --name / --no-name  name flag  [default: no-name]\\n  --help              Show this message and exit.\\n'\nE    +  where 'Usage: cli foo [OPTIONS]\\n\\nOptions:\\n  --name / --no-name  name flag  [default: no-name]\\n  --help              Show this message and exit.\\n' = <Result okay>.output\n=========================== short test summary info ============================\nFAILED tests/test_defaults.py::test_flag_default_map - AssertionError: assert...\n1 failed in 0.01s\n",
+          "seconds": 0.3156
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 15
+          },
+          "output": "...............                                                          [100%]\n15 passed in 0.08s\n",
+          "seconds": 0.3679
+        },
+        "resolved": false
+      },
+      "empty_failed_nodes": [
+        "tests/test_defaults.py::test_flag_default_map"
+      ],
+      "fix": "bf1e8be90c46428f8bf8b45f295af80cfaf2e188",
+      "gold_red_nodes": [
+        [
+          "tests/test_defaults.py::test_flag_default_map"
+        ],
+        [
+          "tests/test_defaults.py::test_flag_default_map"
+        ]
+      ],
+      "hidden_nodes": [
+        "tests/test_defaults.py::test_flag_default_map"
+      ],
+      "id": "click-02",
+      "oracle": {
+        "hidden": {
+          "code": 0,
+          "counts": {
+            "passed": 1
+          },
+          "output": ".                                                                        [100%]\n1 passed in 0.01s\n",
+          "seconds": 0.3102
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 15
+          },
+          "output": "...............                                                          [100%]\n15 passed in 0.08s\n",
+          "seconds": 0.42
+        },
+        "resolved": true
+      },
+      "parent": "5b1624bf09947d6f10eaffd63d6fb737dfe7656a",
+      "passed": true,
+      "patch_digests": {
+        "source.patch": "3a7c394cecf040ded4557b0cd00049342247cfede484061ee72771a82bd3645e",
+        "tests.patch": "2fb991127b947054a5ad12ce6e7c5f69f6621ef9b3d21aaa9b08988c47281a55"
+      },
+      "public_nodes": [
+        "tests/test_basic.py::test_basic_functionality",
+        "tests/test_basic.py::test_basic_group",
+        "tests/test_basic.py::test_int_option",
+        "tests/test_basic.py::test_choice_option",
+        "tests/test_basic.py::test_required_option",
+        "tests/test_arguments.py::test_nargs_star",
+        "tests/test_arguments.py::test_file_args",
+        "tests/test_arguments.py::test_missing_arg",
+        "tests/test_parser.py::test_split_arg_string"
+      ],
+      "source_files": [
+        "src/click/core.py"
+      ]
+    },
+    {
+      "checks": {
+        "empty_hidden_counts": true,
+        "empty_public_green": true,
+        "empty_same_failing_nodes": true,
+        "empty_unresolved": true,
+        "oracle_hidden_counts": true,
+        "oracle_public_green": true,
+        "oracle_resolved": true
+      },
+      "empty": {
+        "hidden": {
+          "code": 1,
+          "counts": {
+            "failed": 1
+          },
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_show_default_with_empty_string ______________________\ntests/test_options.py:794: in test_show_default_with_empty_string\n    assert '[default: \"\"]' in message\nE   assert '[default: \"\"]' in ''\n=========================== short test summary info ============================\nFAILED tests/test_options.py::test_show_default_with_empty_string - assert '[...\n1 failed in 0.05s\n",
+          "seconds": 0.3542
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 15
+          },
+          "output": "...............                                                          [100%]\n15 passed in 0.10s\n",
+          "seconds": 0.4396
+        },
+        "resolved": false
+      },
+      "empty_failed_nodes": [
+        "tests/test_options.py::test_show_default_with_empty_string"
+      ],
+      "fix": "61f8101f4e0d02cb902ef17853fa35ad88185265",
+      "gold_red_nodes": [
+        [
+          "tests/test_options.py::test_show_default_with_empty_string"
+        ],
+        [
+          "tests/test_options.py::test_show_default_with_empty_string"
+        ]
+      ],
+      "hidden_nodes": [
+        "tests/test_options.py::test_show_default_with_empty_string"
+      ],
+      "id": "click-03",
+      "oracle": {
+        "hidden": {
+          "code": 0,
+          "counts": {
+            "passed": 1
+          },
+          "output": ".                                                                        [100%]\n1 passed in 0.04s\n",
+          "seconds": 0.3657
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 15
+          },
+          "output": "...............                                                          [100%]\n15 passed in 0.09s\n",
+          "seconds": 0.3855
+        },
+        "resolved": true
+      },
+      "parent": "c021f05c838c1d0401ebc340d1de9b663c7fb578",
+      "passed": true,
+      "patch_digests": {
+        "source.patch": "a4d5f9c5c461d0187e845f17951e756cd70166023f10de81c8229a27d5958f26",
+        "tests.patch": "bc251baa2b5a53c8c69b2c2c9c024196c04250064a21aa35518b6e19492059de"
+      },
+      "public_nodes": [
+        "tests/test_basic.py::test_basic_functionality",
+        "tests/test_basic.py::test_basic_group",
+        "tests/test_basic.py::test_int_option",
+        "tests/test_basic.py::test_choice_option",
+        "tests/test_basic.py::test_required_option",
+        "tests/test_arguments.py::test_nargs_star",
+        "tests/test_arguments.py::test_file_args",
+        "tests/test_arguments.py::test_missing_arg",
+        "tests/test_parser.py::test_split_arg_string"
+      ],
+      "source_files": [
+        "src/click/core.py"
+      ]
+    },
+    {
+      "checks": {
+        "empty_hidden_counts": true,
+        "empty_public_green": true,
+        "empty_same_failing_nodes": true,
+        "empty_unresolved": true,
+        "oracle_hidden_counts": true,
+        "oracle_public_green": true,
+        "oracle_resolved": true
+      },
+      "empty": {
+        "hidden": {
+          "code": 1,
+          "counts": {
+            "failed": 1
+          },
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________________ test_path_type_with_esc_sequence _______________________\ntests/test_types.py:243: in test_path_type_with_esc_sequence\n    assert expected in exc_info.value.message\nE   assert 'my\\\\\\\\ndir' in \"File '<tmp>/my\\\\ndir1qn18x1v' is a directory.\"\nE    +  where \"File '<tmp>/my\\\\ndir1qn18x1v' is a directory.\" = BadParameter(\"File '<tmp>/my\\\\ndir1qn18x1v' is a directory.\").message\nE    +    where BadParameter(\"File '<tmp>/my\\\\ndir1qn18x1v' is a directory.\") = <ExceptionInfo BadParameter(\"File '<tmp>/my\\\\ndir1qn18x1v' is a directory.\") tblen=3>.value\n=========================== short test summary info ============================\nFAILED tests/test_types.py::test_path_type_with_esc_sequence - assert 'my\\\\\\\\...\n1 failed in 0.02s\n",
+          "seconds": 0.3112
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 15
+          },
+          "output": "...............                                                          [100%]\n15 passed in 0.08s\n",
+          "seconds": 0.3725
+        },
+        "resolved": false
+      },
+      "empty_failed_nodes": [
+        "tests/test_types.py::test_path_type_with_esc_sequence"
+      ],
+      "fix": "3f91d2154ebc47651f0cd9798250a03821473521",
+      "gold_red_nodes": [
+        [
+          "tests/test_types.py::test_path_type_with_esc_sequence"
+        ],
+        [
+          "tests/test_types.py::test_path_type_with_esc_sequence"
+        ]
+      ],
+      "hidden_nodes": [
+        "tests/test_types.py::test_path_type_with_esc_sequence"
+      ],
+      "id": "click-04",
+      "oracle": {
+        "hidden": {
+          "code": 0,
+          "counts": {
+            "passed": 1
+          },
+          "output": ".                                                                        [100%]\n1 passed in 0.01s\n",
+          "seconds": 0.2993
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 15
+          },
+          "output": "...............                                                          [100%]\n15 passed in 0.08s\n",
+          "seconds": 0.3688
+        },
+        "resolved": true
+      },
+      "parent": "e88c11239971d309744fd3f9139259f64787f45a",
+      "passed": true,
+      "patch_digests": {
+        "source.patch": "a4fe3cf02251c2f0fef9e04404832048c47a2b2fe5456067ad702043206255c6",
+        "tests.patch": "24041edd8ba27de98d6d991ad5d1febf1e9a222f7ed369920c2b243ad5f05e8d"
+      },
+      "public_nodes": [
+        "tests/test_basic.py::test_basic_functionality",
+        "tests/test_basic.py::test_basic_group",
+        "tests/test_basic.py::test_int_option",
+        "tests/test_basic.py::test_choice_option",
+        "tests/test_basic.py::test_required_option",
+        "tests/test_arguments.py::test_nargs_star",
+        "tests/test_arguments.py::test_file_args",
+        "tests/test_arguments.py::test_missing_arg",
+        "tests/test_parser.py::test_split_arg_string"
+      ],
+      "source_files": [
+        "src/click/types.py"
+      ]
+    },
+    {
+      "checks": {
+        "empty_hidden_counts": true,
+        "empty_public_green": true,
+        "empty_same_failing_nodes": true,
+        "empty_unresolved": true,
+        "oracle_hidden_counts": true,
+        "oracle_public_green": true,
+        "oracle_resolved": true
+      },
+      "empty": {
+        "hidden": {
+          "code": 1,
+          "counts": {
+            "failed": 2
+          },
+          "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n________ test_abort_exceptions_with_disabled_standalone_mode[EOFError] _________\ntests/test_commands.py:410: in test_abort_exceptions_with_disabled_standalone_mode\n    assert isinstance(rv.exception.__cause__, exc)\nE   AssertionError: assert False\nE    +  where False = isinstance(None, <class 'EOFError'>)\nE    +    where None = Abort().__cause__\nE    +      where Abort() = <Result Abort()>.exception\n____ test_abort_exceptions_with_disabled_standalone_mode[KeyboardInterrupt] ____\ntests/test_commands.py:410: in test_abort_exceptions_with_disabled_standalone_mode\n    assert isinstance(rv.exception.__cause__, exc)\nE   AssertionError: assert False\nE    +  where False = isinstance(None, <class 'KeyboardInterrupt'>)\nE    +    where None = Abort().__cause__\nE    +      where Abort() = <Result Abort()>.exception\n=========================== short test summary info ============================\nFAILED tests/test_commands.py::test_abort_exceptions_with_disabled_standalone_mode[EOFError]\nFAILED tests/test_commands.py::test_abort_exceptions_with_disabled_standalone_mode[KeyboardInterrupt]\n2 failed in 0.02s\n",
+          "seconds": 0.3022
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 15
+          },
+          "output": "...............                                                          [100%]\n15 passed in 0.08s\n",
+          "seconds": 0.3858
+        },
+        "resolved": false
+      },
+      "empty_failed_nodes": [
+        "tests/test_commands.py::test_abort_exceptions_with_disabled_standalone_mode[EOFError]",
+        "tests/test_commands.py::test_abort_exceptions_with_disabled_standalone_mode[KeyboardInterrupt]"
+      ],
+      "fix": "422e211018e9ef8ff9a840878464d35c4c6519ac",
+      "gold_red_nodes": [
+        [
+          "tests/test_commands.py::test_abort_exceptions_with_disabled_standalone_mode[EOFError]",
+          "tests/test_commands.py::test_abort_exceptions_with_disabled_standalone_mode[KeyboardInterrupt]"
+        ],
+        [
+          "tests/test_commands.py::test_abort_exceptions_with_disabled_standalone_mode[EOFError]",
+          "tests/test_commands.py::test_abort_exceptions_with_disabled_standalone_mode[KeyboardInterrupt]"
+        ]
+      ],
+      "hidden_nodes": [
+        "tests/test_commands.py::test_abort_exceptions_with_disabled_standalone_mode"
+      ],
+      "id": "click-05",
+      "oracle": {
+        "hidden": {
+          "code": 0,
+          "counts": {
+            "passed": 2
+          },
+          "output": "..                                                                       [100%]\n2 passed in 0.01s\n",
+          "seconds": 0.3243
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 15
+          },
+          "output": "...............                                                          [100%]\n15 passed in 0.08s\n",
+          "seconds": 0.3648
+        },
+        "resolved": true
+      },
+      "parent": "df9ad4085d60710b507b54c8fc369ee186eb1d64",
+      "passed": true,
+      "patch_digests": {
+        "source.patch": "2386ce802f2832f893e23f9d88ffc3c6d8d7c4fb168adb164449a04bdf86bd04",
+        "tests.patch": "a2d482bdbcca80a35f992f8b68be01e7aabe2bcdb3bb213e0af63b0a48b66c1f"
+      },
+      "public_nodes": [
+        "tests/test_basic.py::test_basic_functionality",
+        "tests/test_basic.py::test_basic_group",
+        "tests/test_basic.py::test_int_option",
+        "tests/test_basic.py::test_choice_option",
+        "tests/test_basic.py::test_required_option",
+        "tests/test_arguments.py::test_nargs_star",
+        "tests/test_arguments.py::test_file_args",
+        "tests/test_arguments.py::test_missing_arg",
+        "tests/test_parser.py::test_split_arg_string"
+      ],
+      "source_files": [
+        "src/click/core.py"
+      ]
+    },
+    {
+      "checks": {
+        "empty_hidden_counts": true,
+        "empty_public_green": true,
+        "empty_same_failing_nodes": true,
+        "empty_unresolved": true,
+        "oracle_hidden_counts": true,
+        "oracle_public_green": true,
+        "oracle_resolved": true
+      },
+      "empty": {
+        "hidden": {
+          "code": 1,
+          "counts": {
+            "failed": 1
+          },
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_truncating_docstring_no_help _______________________\ntests/test_formatting.py:311: in test_truncating_docstring_no_help\n    assert result.output.splitlines() == [\nE   AssertionError: assert ['Usage: cli ...ge and exit.'] == ['Usage: cli ...ge and exit.']\nE     At index 2 diff: '' != 'Options:'\nE     Left contains 2 more items, first extra item: 'Options:'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_formatting.py::test_truncating_docstring_no_help - Assertio...\n1 failed in 0.02s\n",
+          "seconds": 0.3088
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 15
+          },
+          "output": "...............                                                          [100%]\n15 passed in 0.08s\n",
+          "seconds": 0.3698
+        },
+        "resolved": false
+      },
+      "empty_failed_nodes": [
+        "tests/test_formatting.py::test_truncating_docstring_no_help"
+      ],
+      "fix": "589ca314ae8d200ff55263a2c49c8ae6341866f3",
+      "gold_red_nodes": [
+        [
+          "tests/test_formatting.py::test_truncating_docstring_no_help"
+        ],
+        [
+          "tests/test_formatting.py::test_truncating_docstring_no_help"
+        ]
+      ],
+      "hidden_nodes": [
+        "tests/test_formatting.py::test_truncating_docstring_no_help"
+      ],
+      "id": "click-06",
+      "oracle": {
+        "hidden": {
+          "code": 0,
+          "counts": {
+            "passed": 1
+          },
+          "output": ".                                                                        [100%]\n1 passed in 0.01s\n",
+          "seconds": 0.2974
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 15
+          },
+          "output": "...............                                                          [100%]\n15 passed in 0.08s\n",
+          "seconds": 0.372
+        },
+        "resolved": true
+      },
+      "parent": "a4f5450a2541e2f2f8cacf57f50435eb78422f99",
+      "passed": true,
+      "patch_digests": {
+        "source.patch": "d20cf49f91fe04056d4ed357ec4d26e30dfd9b87c1b528f77552a6c2d2529244",
+        "tests.patch": "32a806c9724d38566cfc91f0b35338b34a1a2586924124907e9e23bdc6cce2f1"
+      },
+      "public_nodes": [
+        "tests/test_basic.py::test_basic_functionality",
+        "tests/test_basic.py::test_basic_group",
+        "tests/test_basic.py::test_int_option",
+        "tests/test_basic.py::test_choice_option",
+        "tests/test_basic.py::test_required_option",
+        "tests/test_arguments.py::test_nargs_star",
+        "tests/test_arguments.py::test_file_args",
+        "tests/test_arguments.py::test_missing_arg",
+        "tests/test_parser.py::test_split_arg_string"
+      ],
+      "source_files": [
+        "src/click/core.py"
+      ]
+    },
+    {
+      "checks": {
+        "empty_hidden_counts": true,
+        "empty_public_green": true,
+        "empty_same_failing_nodes": true,
+        "empty_unresolved": true,
+        "oracle_hidden_counts": true,
+        "oracle_public_green": true,
+        "oracle_resolved": true
+      },
+      "empty": {
+        "hidden": {
+          "code": 1,
+          "counts": {
+            "failed": 1,
+            "passed": 1
+          },
+          "output": ".F                                                                       [100%]\n=================================== FAILURES ===================================\n________________________ test_empty_envvar[AUTO_MYPATH] ________________________\ntests/test_options.py:164: in test_empty_envvar\n    assert result.exception is None\nE   assert SystemExit(2) is None\nE    +  where SystemExit(2) = <Result SystemExit(2)>.exception\n=========================== short test summary info ============================\nFAILED tests/test_options.py::test_empty_envvar[AUTO_MYPATH] - assert SystemE...\n1 failed, 1 passed in 0.05s\n",
+          "seconds": 0.3712
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 15
+          },
+          "output": "...............                                                          [100%]\n15 passed in 0.04s\n",
+          "seconds": 0.3551
+        },
+        "resolved": false
+      },
+      "empty_failed_nodes": [
+        "tests/test_options.py::test_empty_envvar[AUTO_MYPATH]"
+      ],
+      "fix": "8d7f03dac8739afed890af0c0921965786c5e83c",
+      "gold_red_nodes": [
+        [
+          "tests/test_options.py::test_empty_envvar[AUTO_MYPATH]"
+        ],
+        [
+          "tests/test_options.py::test_empty_envvar[AUTO_MYPATH]"
+        ]
+      ],
+      "hidden_nodes": [
+        "tests/test_options.py::test_empty_envvar"
+      ],
+      "id": "click-07",
+      "oracle": {
+        "hidden": {
+          "code": 0,
+          "counts": {
+            "passed": 2
+          },
+          "output": "..                                                                       [100%]\n2 passed in 0.03s\n",
+          "seconds": 0.3684
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 15
+          },
+          "output": "...............                                                          [100%]\n15 passed in 0.04s\n",
+          "seconds": 0.3811
+        },
+        "resolved": true
+      },
+      "parent": "ef11be6e49e19a055fe7e5a89f0f1f4062c68dba",
+      "passed": true,
+      "patch_digests": {
+        "source.patch": "d5d51abb8c7aa9f36e6d0058221bc5abc1685742998bdf03ac6f62ee34047462",
+        "tests.patch": "9c31f8d4ee462460a5ee6b3c7168a1644f68009818b38bfec39ff10389a84368"
+      },
+      "public_nodes": [
+        "tests/test_basic.py::test_basic_functionality",
+        "tests/test_basic.py::test_basic_group",
+        "tests/test_basic.py::test_int_option",
+        "tests/test_basic.py::test_choice_option",
+        "tests/test_basic.py::test_required_option",
+        "tests/test_arguments.py::test_nargs_star",
+        "tests/test_arguments.py::test_file_args",
+        "tests/test_arguments.py::test_missing_arg",
+        "tests/test_parser.py::test_split_arg_string"
+      ],
+      "source_files": [
+        "src/click/core.py"
+      ]
+    },
+    {
+      "checks": {
+        "empty_hidden_counts": true,
+        "empty_public_green": true,
+        "empty_same_failing_nodes": true,
+        "empty_unresolved": true,
+        "oracle_hidden_counts": true,
+        "oracle_public_green": true,
+        "oracle_resolved": true
+      },
+      "empty": {
+        "hidden": {
+          "code": 1,
+          "counts": {
+            "failed": 1
+          },
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_paramtype_no_name ____________________________\ntests/test_info_dict.py:275: in test_paramtype_no_name\n    assert TestType().to_info_dict()[\"name\"] == \"TestType\"\nsrc/click/types.py:66: in to_info_dict\n    return {\"param_type\": param_type, \"name\": self.name}\nE   AttributeError: 'TestType' object has no attribute 'name'\n=========================== short test summary info ============================\nFAILED tests/test_info_dict.py::test_paramtype_no_name - AttributeError: 'Tes...\n1 failed in 0.02s\n",
+          "seconds": 0.3189
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 15
+          },
+          "output": "...............                                                          [100%]\n15 passed in 0.04s\n",
+          "seconds": 0.3528
+        },
+        "resolved": false
+      },
+      "empty_failed_nodes": [
+        "tests/test_info_dict.py::test_paramtype_no_name"
+      ],
+      "fix": "e0033315510510acdba14e880a361ccca091fb4b",
+      "gold_red_nodes": [
+        [
+          "tests/test_info_dict.py::test_paramtype_no_name"
+        ],
+        [
+          "tests/test_info_dict.py::test_paramtype_no_name"
+        ]
+      ],
+      "hidden_nodes": [
+        "tests/test_info_dict.py::test_paramtype_no_name"
+      ],
+      "id": "click-08",
+      "oracle": {
+        "hidden": {
+          "code": 0,
+          "counts": {
+            "passed": 1
+          },
+          "output": ".                                                                        [100%]\n1 passed in 0.00s\n",
+          "seconds": 0.303
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 15
+          },
+          "output": "...............                                                          [100%]\n15 passed in 0.04s\n",
+          "seconds": 0.3639
+        },
+        "resolved": true
+      },
+      "parent": "19be092b6db4e4300e31906498e354ec0adf870c",
+      "passed": true,
+      "patch_digests": {
+        "source.patch": "93fb2a29301b8b848d43fb423d73a7888176d4066f4ca0d657b422026f65f26b",
+        "tests.patch": "2d21fff7a1b31a992f8e791f3307553065f82da928f097533bc2968229e3d507"
+      },
+      "public_nodes": [
+        "tests/test_basic.py::test_basic_functionality",
+        "tests/test_basic.py::test_basic_group",
+        "tests/test_basic.py::test_int_option",
+        "tests/test_basic.py::test_choice_option",
+        "tests/test_basic.py::test_required_option",
+        "tests/test_arguments.py::test_nargs_star",
+        "tests/test_arguments.py::test_file_args",
+        "tests/test_arguments.py::test_missing_arg",
+        "tests/test_parser.py::test_split_arg_string"
+      ],
+      "source_files": [
+        "src/click/types.py"
+      ]
+    },
+    {
+      "checks": {
+        "empty_hidden_counts": true,
+        "empty_public_green": true,
+        "empty_same_failing_nodes": true,
+        "empty_unresolved": true,
+        "oracle_hidden_counts": true,
+        "oracle_public_green": true,
+        "oracle_resolved": true
+      },
+      "empty": {
+        "hidden": {
+          "code": 1,
+          "counts": {
+            "failed": 1,
+            "passed": 1
+          },
+          "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n___________________ test_no_command_result_callback[False-1] ___________________\ntests/test_chain.py:104: in test_no_command_result_callback\n    assert result.output == expect\nE   AssertionError: assert '' == '1'\nE     - 1\n=========================== short test summary info ============================\nFAILED tests/test_chain.py::test_no_command_result_callback[False-1] - Assert...\n1 failed, 1 passed in 0.02s\n",
+          "seconds": 0.3189
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 15
+          },
+          "output": "...............                                                          [100%]\n15 passed in 0.04s\n",
+          "seconds": 0.324
+        },
+        "resolved": false
+      },
+      "empty_failed_nodes": [
+        "tests/test_chain.py::test_no_command_result_callback[False-1]"
+      ],
+      "fix": "7d3a871eb71694e99438254686c139122bc4be64",
+      "gold_red_nodes": [
+        [
+          "tests/test_chain.py::test_no_command_result_callback[False-1]"
+        ],
+        [
+          "tests/test_chain.py::test_no_command_result_callback[False-1]"
+        ]
+      ],
+      "hidden_nodes": [
+        "tests/test_chain.py::test_no_command_result_callback"
+      ],
+      "id": "click-09",
+      "oracle": {
+        "hidden": {
+          "code": 0,
+          "counts": {
+            "passed": 2
+          },
+          "output": "..                                                                       [100%]\n2 passed in 0.01s\n",
+          "seconds": 0.3084
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 15
+          },
+          "output": "...............                                                          [100%]\n15 passed in 0.04s\n",
+          "seconds": 0.3703
+        },
+        "resolved": true
+      },
+      "parent": "bf9da4838986af3bc09a1b16974d154c61dcbe3f",
+      "passed": true,
+      "patch_digests": {
+        "source.patch": "ecb92d4aa65c2daf99feb385dd3daa22da1384afe53ab9d0dcdca816096e2177",
+        "tests.patch": "8843d07b12f753a534389a101d4e98b30a5cce7e5fbca8dea10f1670e632401c"
+      },
+      "public_nodes": [
+        "tests/test_basic.py::test_basic_functionality",
+        "tests/test_basic.py::test_basic_group",
+        "tests/test_basic.py::test_int_option",
+        "tests/test_basic.py::test_choice_option",
+        "tests/test_basic.py::test_required_option",
+        "tests/test_arguments.py::test_nargs_star",
+        "tests/test_arguments.py::test_file_args",
+        "tests/test_arguments.py::test_missing_arg",
+        "tests/test_parser.py::test_split_arg_string"
+      ],
+      "source_files": [
+        "src/click/core.py"
+      ]
+    },
+    {
+      "checks": {
+        "empty_hidden_counts": true,
+        "empty_public_green": true,
+        "empty_same_failing_nodes": true,
+        "empty_unresolved": true,
+        "oracle_hidden_counts": true,
+        "oracle_public_green": true,
+        "oracle_resolved": true
+      },
+      "empty": {
+        "hidden": {
+          "code": 1,
+          "counts": {
+            "failed": 1
+          },
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________ test_missing_required_flag __________________________\ntests/test_options.py:510: in test_missing_required_flag\n    assert result.exit_code == 2\nE   assert 0 == 2\nE    +  where 0 = <Result okay>.exit_code\n=========================== short test summary info ============================\nFAILED tests/test_options.py::test_missing_required_flag - assert 0 == 2\n1 failed in 0.05s\n",
+          "seconds": 0.3699
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 15
+          },
+          "output": "...............                                                          [100%]\n15 passed in 0.04s\n",
+          "seconds": 0.366
+        },
+        "resolved": false
+      },
+      "empty_failed_nodes": [
+        "tests/test_options.py::test_missing_required_flag"
+      ],
+      "fix": "40830087dd9e9023dbcf75befe0ca9056127a064",
+      "gold_red_nodes": [
+        [
+          "tests/test_options.py::test_missing_required_flag"
+        ],
+        [
+          "tests/test_options.py::test_missing_required_flag"
+        ]
+      ],
+      "hidden_nodes": [
+        "tests/test_options.py::test_missing_required_flag"
+      ],
+      "id": "click-10",
+      "oracle": {
+        "hidden": {
+          "code": 0,
+          "counts": {
+            "passed": 1
+          },
+          "output": ".                                                                        [100%]\n1 passed in 0.03s\n",
+          "seconds": 0.3137
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 15
+          },
+          "output": "...............                                                          [100%]\n15 passed in 0.04s\n",
+          "seconds": 0.368
+        },
+        "resolved": true
+      },
+      "parent": "422cb2064eed146dbe03ba3aed5be35daeb70414",
+      "passed": true,
+      "patch_digests": {
+        "source.patch": "b5430a44a03a904b2f5e74c10ee0f8d3054fc55668a8bb325493f4128274a12a",
+        "tests.patch": "41459eb4eebf16ec566b598d006a36e30bb2aa7d255657866dd699fa5b063ce6"
+      },
+      "public_nodes": [
+        "tests/test_basic.py::test_basic_functionality",
+        "tests/test_basic.py::test_basic_group",
+        "tests/test_basic.py::test_int_option",
+        "tests/test_basic.py::test_choice_option",
+        "tests/test_basic.py::test_required_option",
+        "tests/test_arguments.py::test_nargs_star",
+        "tests/test_arguments.py::test_file_args",
+        "tests/test_arguments.py::test_missing_arg",
+        "tests/test_parser.py::test_split_arg_string"
+      ],
+      "source_files": [
+        "src/click/core.py"
+      ]
+    },
+    {
+      "checks": {
+        "empty_hidden_counts": true,
+        "empty_public_green": true,
+        "empty_same_failing_nodes": true,
+        "empty_unresolved": true,
+        "oracle_hidden_counts": true,
+        "oracle_public_green": true,
+        "oracle_resolved": true
+      },
+      "empty": {
+        "hidden": {
+          "code": 1,
+          "counts": {
+            "failed": 1,
+            "passed": 10
+          },
+          "output": "........F..                                                              [100%]\n=================================== FAILURES ===================================\n________________ test_show_default_precedence[True-False-False] ________________\ntests/test_options.py:816: in test_show_default_precedence\n    assert (\"default:\" in help) is expect\nE   AssertionError: assert ('default:' in 'value  [default: 1]') is False\n=========================== short test summary info ============================\nFAILED tests/test_options.py::test_show_default_precedence[True-False-False]\n1 failed, 10 passed in 0.05s\n",
+          "seconds": 0.3534
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 15
+          },
+          "output": "...............                                                          [100%]\n15 passed in 0.04s\n",
+          "seconds": 0.3752
+        },
+        "resolved": false
+      },
+      "empty_failed_nodes": [
+        "tests/test_options.py::test_show_default_precedence[True-False-False]"
+      ],
+      "fix": "144f3701b23186ac8b2277d8f224fd7090366db5",
+      "gold_red_nodes": [
+        [
+          "tests/test_options.py::test_show_default_precedence[True-False-False]"
+        ],
+        [
+          "tests/test_options.py::test_show_default_precedence[True-False-False]"
+        ]
+      ],
+      "hidden_nodes": [
+        "tests/test_options.py::test_option_custom_class_reusable",
+        "tests/test_options.py::test_show_default_precedence"
+      ],
+      "id": "click-11",
+      "oracle": {
+        "hidden": {
+          "code": 0,
+          "counts": {
+            "passed": 11
+          },
+          "output": "...........                                                              [100%]\n11 passed in 0.04s\n",
+          "seconds": 0.3229
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 15
+          },
+          "output": "...............                                                          [100%]\n15 passed in 0.04s\n",
+          "seconds": 0.3569
+        },
+        "resolved": true
+      },
+      "parent": "08ecfd0e7c238a2444886d239de6d0e9d83530ec",
+      "passed": true,
+      "patch_digests": {
+        "source.patch": "c4b67ba7648354cc7ed384b6bcff877d3e077725bd9ce010cdc7816594d8e403",
+        "tests.patch": "cb13f0e143afcef4bb99f49e75f8ffd3823f4daba63142509d5d378853593712"
+      },
+      "public_nodes": [
+        "tests/test_basic.py::test_basic_functionality",
+        "tests/test_basic.py::test_basic_group",
+        "tests/test_basic.py::test_int_option",
+        "tests/test_basic.py::test_choice_option",
+        "tests/test_basic.py::test_required_option",
+        "tests/test_arguments.py::test_nargs_star",
+        "tests/test_arguments.py::test_file_args",
+        "tests/test_arguments.py::test_missing_arg",
+        "tests/test_parser.py::test_split_arg_string"
+      ],
+      "source_files": [
+        "src/click/core.py"
+      ]
+    },
+    {
+      "checks": {
+        "empty_hidden_counts": true,
+        "empty_public_green": true,
+        "empty_same_failing_nodes": true,
+        "empty_unresolved": true,
+        "oracle_hidden_counts": true,
+        "oracle_public_green": true,
+        "oracle_resolved": true
+      },
+      "empty": {
+        "hidden": {
+          "code": 1,
+          "counts": {
+            "failed": 1
+          },
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n___________________ test_other_command_invoke_with_defaults ____________________\ntests/test_commands.py:259: in test_other_command_invoke_with_defaults\n    assert result.return_value == (\"other-cmd\", 42, 15, ())\nE   AssertionError: assert ('other-cmd', 42, '15', None) == ('other-cmd', 42, 15, ())\nE     At index 2 diff: '15' != 15\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_commands.py::test_other_command_invoke_with_defaults - Asse...\n1 failed in 0.02s\n",
+          "seconds": 0.3138
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 13
+          },
+          "output": ".............                                                            [100%]\n13 passed in 0.04s\n",
+          "seconds": 0.3548
+        },
+        "resolved": false
+      },
+      "empty_failed_nodes": [
+        "tests/test_commands.py::test_other_command_invoke_with_defaults"
+      ],
+      "fix": "662a30e4ee3fee7e92edc56a2cd03bbf3200dc4b",
+      "gold_red_nodes": [
+        [
+          "tests/test_commands.py::test_other_command_invoke_with_defaults"
+        ],
+        [
+          "tests/test_commands.py::test_other_command_invoke_with_defaults"
+        ]
+      ],
+      "hidden_nodes": [
+        "tests/test_commands.py::test_other_command_invoke_with_defaults"
+      ],
+      "id": "click-12",
+      "oracle": {
+        "hidden": {
+          "code": 0,
+          "counts": {
+            "passed": 1
+          },
+          "output": ".                                                                        [100%]\n1 passed in 0.01s\n",
+          "seconds": 0.3182
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 13
+          },
+          "output": ".............                                                            [100%]\n13 passed in 0.04s\n",
+          "seconds": 0.3708
+        },
+        "resolved": true
+      },
+      "parent": "3dde6c51c5015b7eba552348488c2f7bcaa16c69",
+      "passed": true,
+      "patch_digests": {
+        "source.patch": "6bd4b08bef739c3b6c65a78d860078848857a8c848027073cc44a8bac107106f",
+        "tests.patch": "1719905ef037ed69a886b01812ffb4eb6a0c47d3f0dbddcd339388eb071753fa"
+      },
+      "public_nodes": [
+        "tests/test_basic.py::test_basic_functionality",
+        "tests/test_basic.py::test_basic_group",
+        "tests/test_basic.py::test_int_option",
+        "tests/test_basic.py::test_choice_option",
+        "tests/test_basic.py::test_required_option",
+        "tests/test_arguments.py::test_nargs_star",
+        "tests/test_arguments.py::test_file_args",
+        "tests/test_arguments.py::test_missing_arg",
+        "tests/test_parser.py::test_split_arg_string"
+      ],
+      "source_files": [
+        "src/click/core.py"
+      ]
+    },
+    {
+      "checks": {
+        "empty_hidden_counts": true,
+        "empty_public_green": true,
+        "empty_same_failing_nodes": true,
+        "empty_unresolved": true,
+        "oracle_hidden_counts": true,
+        "oracle_public_green": true,
+        "oracle_resolved": true
+      },
+      "empty": {
+        "hidden": {
+          "code": 1,
+          "counts": {
+            "failed": 1
+          },
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________ test_nargs_envvar_only_if_values_empty ____________________\ntests/test_arguments.py:204: in test_nargs_envvar_only_if_values_empty\n    assert result.return_value == (\"a\", \"b\")\nE   AssertionError: assert () == ('a', 'b')\nE     Right contains 2 more items, first extra item: 'a'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_arguments.py::test_nargs_envvar_only_if_values_empty - Asse...\n1 failed in 0.03s\n",
+          "seconds": 0.3149
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 13
+          },
+          "output": ".............                                                            [100%]\n13 passed in 0.04s\n",
+          "seconds": 0.3699
+        },
+        "resolved": false
+      },
+      "empty_failed_nodes": [
+        "tests/test_arguments.py::test_nargs_envvar_only_if_values_empty"
+      ],
+      "fix": "83af9bb52ef2d6865fb2d4543e45b59fd7108f0a",
+      "gold_red_nodes": [
+        [
+          "tests/test_arguments.py::test_nargs_envvar_only_if_values_empty"
+        ],
+        [
+          "tests/test_arguments.py::test_nargs_envvar_only_if_values_empty"
+        ]
+      ],
+      "hidden_nodes": [
+        "tests/test_arguments.py::test_nargs_envvar_only_if_values_empty"
+      ],
+      "id": "click-13",
+      "oracle": {
+        "hidden": {
+          "code": 0,
+          "counts": {
+            "passed": 1
+          },
+          "output": ".                                                                        [100%]\n1 passed in 0.01s\n",
+          "seconds": 0.3141
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 13
+          },
+          "output": ".............                                                            [100%]\n13 passed in 0.04s\n",
+          "seconds": 0.3671
+        },
+        "resolved": true
+      },
+      "parent": "6c9179c93435853bd7bd6fde2b0609641fb2df5c",
+      "passed": true,
+      "patch_digests": {
+        "source.patch": "619c7276ec2a84fe37d5d437da371172409e9dea2207d83669f882eba4c1a78e",
+        "tests.patch": "72dc868cd2fe1ab513523a8b1b705c93d1794d694cd4fe3796642394630f75e9"
+      },
+      "public_nodes": [
+        "tests/test_basic.py::test_basic_functionality",
+        "tests/test_basic.py::test_basic_group",
+        "tests/test_basic.py::test_int_option",
+        "tests/test_basic.py::test_choice_option",
+        "tests/test_basic.py::test_required_option",
+        "tests/test_arguments.py::test_nargs_star",
+        "tests/test_arguments.py::test_file_args",
+        "tests/test_arguments.py::test_missing_arg",
+        "tests/test_parser.py::test_split_arg_string"
+      ],
+      "source_files": [
+        "src/click/parser.py"
+      ]
+    },
+    {
+      "checks": {
+        "empty_hidden_counts": true,
+        "empty_public_green": true,
+        "empty_same_failing_nodes": true,
+        "empty_unresolved": true,
+        "oracle_hidden_counts": true,
+        "oracle_public_green": true,
+        "oracle_resolved": true
+      },
+      "empty": {
+        "hidden": {
+          "code": 1,
+          "counts": {
+            "failed": 1
+          },
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________ TestInheritance.test_invalid_required _____________________\ntests/test_inheritance.py:314: in test_invalid_required\n    t.render(t=\"block\")\nsrc/jinja2/environment.py:1301: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:936: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<template>:1: in top-level template code\n    ???\nsrc/jinja2/environment.py:617: in _parse\n    return Parser(self, source, name, filename).parse()\nsrc/jinja2/parser.py:1030: in parse\n    result = nodes.Template(self.subparse(), lineno=1)\nsrc/jinja2/parser.py:1013: in subparse\n    rv = self.parse_statement()\nsrc/jinja2/parser.py:175: in parse_statement\n    return f()  # type: ignore\nsrc/jinja2/parser.py:314: in parse_block\n    if node.required and not all(\nsrc/jinja2/parser.py:317: in <genexpr>\n    for child in body.nodes  # type: ignore\nE   AttributeError: 'Block' object has no attribute 'nodes'\n=========================== short test summary info ============================\nFAILED tests/test_inheritance.py::TestInheritance::test_invalid_required - At...\n1 failed in 0.05s\n",
+          "seconds": 0.3849
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 12
+          },
+          "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+          "seconds": 0.4362
+        },
+        "resolved": false
+      },
+      "empty_failed_nodes": [
+        "tests/test_inheritance.py::TestInheritance::test_invalid_required"
+      ],
+      "fix": "051df10c7b95b735ee53eeb1e9c8de1eb48ead14",
+      "gold_red_nodes": [
+        [
+          "tests/test_inheritance.py::TestInheritance::test_invalid_required"
+        ],
+        [
+          "tests/test_inheritance.py::TestInheritance::test_invalid_required"
+        ]
+      ],
+      "hidden_nodes": [
+        "tests/test_inheritance.py::TestInheritance::test_invalid_required"
+      ],
+      "id": "jinja-01",
+      "oracle": {
+        "hidden": {
+          "code": 0,
+          "counts": {
+            "passed": 1
+          },
+          "output": ".                                                                        [100%]\n1 passed in 0.01s\n",
+          "seconds": 0.3094
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 12
+          },
+          "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+          "seconds": 0.4256
+        },
+        "resolved": true
+      },
+      "parent": "37f5b058ee4aaa01994ae4d378fc015bde484933",
+      "passed": true,
+      "patch_digests": {
+        "source.patch": "1e9ba9bbc5168b2d024e56fda9d0ff0d338a5af7ef997417e09969a7121de98d",
+        "tests.patch": "44242b9035f9495fa0bcde208130b30ac98bbd8af1b7cddef4b79ad6df16ba54"
+      },
+      "public_nodes": [
+        "tests/test_filters.py::TestFilter::test_filter_calling",
+        "tests/test_filters.py::TestFilter::test_capitalize",
+        "tests/test_filters.py::TestFilter::test_default",
+        "tests/test_filters.py::TestFilter::test_batch",
+        "tests/test_filters.py::TestFilter::test_format",
+        "tests/test_filters.py::TestFilter::test_join",
+        "tests/test_filters.py::TestFilter::test_length",
+        "tests/test_inheritance.py::TestInheritance::test_layout",
+        "tests/test_inheritance.py::TestInheritance::test_super",
+        "tests/test_lexnparse.py::TestTokenStream::test_iter",
+        "tests/test_lexnparse.py::TestLexer::test_comments",
+        "tests/test_lexnparse.py::TestParser::test_balancing"
+      ],
+      "source_files": [
+        "src/jinja2/parser.py"
+      ]
+    },
+    {
+      "checks": {
+        "empty_hidden_counts": true,
+        "empty_public_green": true,
+        "empty_same_failing_nodes": true,
+        "empty_unresolved": true,
+        "oracle_hidden_counts": true,
+        "oracle_public_green": true,
+        "oracle_resolved": true
+      },
+      "empty": {
+        "hidden": {
+          "code": 1,
+          "counts": {
+            "failed": 2
+          },
+          "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_______________ TestInternationalization.test_nested_trans_error _______________\ntests/test_ext.py:476: in test_nested_trans_error\n    assert \"trans blocks can't be nested\" in str(excinfo.value)\nE   assert \"trans blocks can't be nested\" in 'control structures in translatable sections are not allowed'\nE    +  where 'control structures in translatable sections are not allowed' = str(TemplateSyntaxError('control structures in translatable sections are not allowed'))\nE    +    where TemplateSyntaxError('control structures in translatable sections are not allowed') = <ExceptionInfo TemplateSyntaxError('control structures in translatable sections are not allowed') tblen=5>.value\n_______________ TestInternationalization.test_trans_block_error ________________\ntests/test_ext.py:482: in test_trans_block_error\n    assert \"saw `wibble`\" in str(excinfo.value)\nE   AssertionError: assert 'saw `wibble`' in 'control structures in translatable sections are not allowed'\nE    +  where 'control structures in translatable sections are not allowed' = str(TemplateSyntaxError('control structures in translatable sections are not allowed'))\nE    +    where TemplateSyntaxError('control structures in translatable sections are not allowed') = <ExceptionInfo TemplateSyntaxError('control structures in translatable sections are not allowed') tblen=5>.value\n=========================== short test summary info ============================\nFAILED tests/test_ext.py::TestInternationalization::test_nested_trans_error\nFAILED tests/test_ext.py::TestInternationalization::test_trans_block_error - ...\n2 failed in 0.04s\n",
+          "seconds": 0.3751
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 12
+          },
+          "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+          "seconds": 0.423
+        },
+        "resolved": false
+      },
+      "empty_failed_nodes": [
+        "tests/test_ext.py::TestInternationalization::test_nested_trans_error",
+        "tests/test_ext.py::TestInternationalization::test_trans_block_error"
+      ],
+      "fix": "19a55db3b411343309f2faaffaedbb089e841895",
+      "gold_red_nodes": [
+        [
+          "tests/test_ext.py::TestInternationalization::test_nested_trans_error",
+          "tests/test_ext.py::TestInternationalization::test_trans_block_error"
+        ],
+        [
+          "tests/test_ext.py::TestInternationalization::test_nested_trans_error",
+          "tests/test_ext.py::TestInternationalization::test_trans_block_error"
+        ]
+      ],
+      "hidden_nodes": [
+        "tests/test_ext.py::TestInternationalization::test_nested_trans_error",
+        "tests/test_ext.py::TestInternationalization::test_trans_block_error"
+      ],
+      "id": "jinja-02",
+      "oracle": {
+        "hidden": {
+          "code": 0,
+          "counts": {
+            "passed": 2
+          },
+          "output": "..                                                                       [100%]\n2 passed in 0.02s\n",
+          "seconds": 0.3673
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 12
+          },
+          "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+          "seconds": 0.4384
+        },
+        "resolved": true
+      },
+      "parent": "716795349a41d4983a9a4771f7d883c96ea17be7",
+      "passed": true,
+      "patch_digests": {
+        "source.patch": "12811a6c185d5faaad1e22ac8f9862b5001b7cc59b71050401bd427fed2cea68",
+        "tests.patch": "2a0791d4e257086648cf4c8a4f66fa4f510394127ed277452bb686aefade7cb4"
+      },
+      "public_nodes": [
+        "tests/test_filters.py::TestFilter::test_filter_calling",
+        "tests/test_filters.py::TestFilter::test_capitalize",
+        "tests/test_filters.py::TestFilter::test_default",
+        "tests/test_filters.py::TestFilter::test_batch",
+        "tests/test_filters.py::TestFilter::test_format",
+        "tests/test_filters.py::TestFilter::test_join",
+        "tests/test_filters.py::TestFilter::test_length",
+        "tests/test_inheritance.py::TestInheritance::test_layout",
+        "tests/test_inheritance.py::TestInheritance::test_super",
+        "tests/test_lexnparse.py::TestTokenStream::test_iter",
+        "tests/test_lexnparse.py::TestLexer::test_comments",
+        "tests/test_lexnparse.py::TestParser::test_balancing"
+      ],
+      "source_files": [
+        "src/jinja2/ext.py"
+      ]
+    },
+    {
+      "checks": {
+        "empty_hidden_counts": true,
+        "empty_public_green": true,
+        "empty_same_failing_nodes": true,
+        "empty_unresolved": true,
+        "oracle_hidden_counts": true,
+        "oracle_public_green": true,
+        "oracle_resolved": true
+      },
+      "empty": {
+        "hidden": {
+          "code": 1,
+          "counts": {
+            "failed": 1
+          },
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________________________ test_environment _______________________________\ntests/test_pickle.py:5: in test_environment\n    env = pickle.loads(pickle.dumps(env))\nE   _pickle.PicklingError: Can't pickle <function sync_do_first at 0x107dcda60>: it's not the same object as jinja2.filters.sync_do_first\n=========================== short test summary info ============================\nFAILED tests/test_pickle.py::test_environment - _pickle.PicklingError: Can't ...\n1 failed in 0.01s\n",
+          "seconds": 0.3117
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 12
+          },
+          "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+          "seconds": 0.4251
+        },
+        "resolved": false
+      },
+      "empty_failed_nodes": [
+        "tests/test_pickle.py::test_environment"
+      ],
+      "fix": "ac3ac6c965462935f2d1c041ed9e28c1926bdfcc",
+      "gold_red_nodes": [
+        [
+          "tests/test_pickle.py::test_environment"
+        ],
+        [
+          "tests/test_pickle.py::test_environment"
+        ]
+      ],
+      "hidden_nodes": [
+        "tests/test_pickle.py::test_environment"
+      ],
+      "id": "jinja-03",
+      "oracle": {
+        "hidden": {
+          "code": 0,
+          "counts": {
+            "passed": 1
+          },
+          "output": ".                                                                        [100%]\n1 passed in 0.00s\n",
+          "seconds": 0.3167
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 12
+          },
+          "output": "............                                                             [100%]\n12 passed in 0.08s\n",
+          "seconds": 0.4254
+        },
+        "resolved": true
+      },
+      "parent": "09907ef37891be76ab0a1a3dc1a3f7df667db959",
+      "passed": true,
+      "patch_digests": {
+        "source.patch": "da01b7f621aac0327075f420d66f608c81f13c87961b944e0d9d28fc2a445e12",
+        "tests.patch": "8b9964cd837a0d916ac08ed1100f8102f7604795b0671a979505b34a63c4e435"
+      },
+      "public_nodes": [
+        "tests/test_filters.py::TestFilter::test_filter_calling",
+        "tests/test_filters.py::TestFilter::test_capitalize",
+        "tests/test_filters.py::TestFilter::test_default",
+        "tests/test_filters.py::TestFilter::test_batch",
+        "tests/test_filters.py::TestFilter::test_format",
+        "tests/test_filters.py::TestFilter::test_join",
+        "tests/test_filters.py::TestFilter::test_length",
+        "tests/test_inheritance.py::TestInheritance::test_layout",
+        "tests/test_inheritance.py::TestInheritance::test_super",
+        "tests/test_lexnparse.py::TestTokenStream::test_iter",
+        "tests/test_lexnparse.py::TestLexer::test_comments",
+        "tests/test_lexnparse.py::TestParser::test_balancing"
+      ],
+      "source_files": [
+        "src/jinja2/async_utils.py"
+      ]
+    },
+    {
+      "checks": {
+        "empty_hidden_counts": true,
+        "empty_public_green": true,
+        "empty_same_failing_nodes": true,
+        "empty_unresolved": true,
+        "oracle_hidden_counts": true,
+        "oracle_public_green": true,
+        "oracle_resolved": true
+      },
+      "empty": {
+        "hidden": {
+          "code": 1,
+          "counts": {
+            "failed": 1
+          },
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________________ test_template_hash ______________________________\ntests/test_nodes.py:3: in test_template_hash\n    hash(template)\nsrc/jinja2/nodes.py:245: in __hash__\n    return hash(tuple(self.iter_fields()))\nE   TypeError: unhashable type: 'list'\n=========================== short test summary info ============================\nFAILED tests/test_nodes.py::test_template_hash - TypeError: unhashable type: ...\n1 failed in 0.02s\n",
+          "seconds": 0.3151
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 12
+          },
+          "output": "............                                                             [100%]\n12 passed in 0.08s\n",
+          "seconds": 0.4359
+        },
+        "resolved": false
+      },
+      "empty_failed_nodes": [
+        "tests/test_nodes.py::test_template_hash"
+      ],
+      "fix": "9b96b4817a61d7f114de088cfe729a4625c820bc",
+      "gold_red_nodes": [
+        [
+          "tests/test_nodes.py::test_template_hash"
+        ],
+        [
+          "tests/test_nodes.py::test_template_hash"
+        ]
+      ],
+      "hidden_nodes": [
+        "tests/test_nodes.py::test_template_hash"
+      ],
+      "id": "jinja-04",
+      "oracle": {
+        "hidden": {
+          "code": 0,
+          "counts": {
+            "passed": 1
+          },
+          "output": ".                                                                        [100%]\n1 passed in 0.00s\n",
+          "seconds": 0.3044
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 12
+          },
+          "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+          "seconds": 0.4258
+        },
+        "resolved": true
+      },
+      "parent": "c0130ea7dd138201cf448f6d9a54341deba843ee",
+      "passed": true,
+      "patch_digests": {
+        "source.patch": "e52f06cc6cb9de7437d6f7030ef3a2e5234d0c2424c9fcb64afd082e2d5135db",
+        "tests.patch": "0d9e114e3cefd2dfaa6fc087fe458fbe89b885db746a49c887f3660a3a552e18"
+      },
+      "public_nodes": [
+        "tests/test_filters.py::TestFilter::test_filter_calling",
+        "tests/test_filters.py::TestFilter::test_capitalize",
+        "tests/test_filters.py::TestFilter::test_default",
+        "tests/test_filters.py::TestFilter::test_batch",
+        "tests/test_filters.py::TestFilter::test_format",
+        "tests/test_filters.py::TestFilter::test_join",
+        "tests/test_filters.py::TestFilter::test_length",
+        "tests/test_inheritance.py::TestInheritance::test_layout",
+        "tests/test_inheritance.py::TestInheritance::test_super",
+        "tests/test_lexnparse.py::TestTokenStream::test_iter",
+        "tests/test_lexnparse.py::TestLexer::test_comments",
+        "tests/test_lexnparse.py::TestParser::test_balancing"
+      ],
+      "source_files": [
+        "src/jinja2/nodes.py"
+      ]
+    },
+    {
+      "checks": {
+        "empty_hidden_counts": true,
+        "empty_public_green": true,
+        "empty_same_failing_nodes": true,
+        "empty_unresolved": true,
+        "oracle_hidden_counts": true,
+        "oracle_public_green": true,
+        "oracle_resolved": true
+      },
+      "empty": {
+        "hidden": {
+          "code": 1,
+          "counts": {
+            "failed": 3,
+            "passed": 3
+          },
+          "output": "FFF...                                                                   [100%]\n=================================== FAILURES ===================================\n__________________ TestAsyncImports.test_import_with_globals ___________________\ntests/test_async.py:196: in test_import_with_globals\n    assert t.render() == \"[42|23]\"\nE   AssertionError: assert '[|23]' == '[42|23]'\nE     - [42|23]\nE     ?  --\nE     + [|23]\n______________ TestAsyncImports.test_import_with_globals_override ______________\ntests/test_async.py:206: in test_import_with_globals_override\n    assert t.render() == \"[42|23]\"\nE   AssertionError: assert '[|23]' == '[42|23]'\nE     - [42|23]\nE     ?  --\nE     + [|23]\n________________ TestAsyncImports.test_from_import_with_globals ________________\ntests/test_async.py:213: in test_from_import_with_globals\n    assert t.render() == \"[42|23]\"\nE   AssertionError: assert '[|23]' == '[42|23]'\nE     - [42|23]\nE     ?  --\nE     + [|23]\n=========================== short test summary info ============================\nFAILED tests/test_async.py::TestAsyncImports::test_import_with_globals - Asse...\nFAILED tests/test_async.py::TestAsyncImports::test_import_with_globals_override\nFAILED tests/test_async.py::TestAsyncImports::test_from_import_with_globals\n3 failed, 3 passed in 0.09s\n",
+          "seconds": 0.4377
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 12
+          },
+          "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+          "seconds": 0.4178
+        },
+        "resolved": false
+      },
+      "empty_failed_nodes": [
+        "tests/test_async.py::TestAsyncImports::test_from_import_with_globals",
+        "tests/test_async.py::TestAsyncImports::test_import_with_globals",
+        "tests/test_async.py::TestAsyncImports::test_import_with_globals_override"
+      ],
+      "fix": "baff54fe1d7b74c9fa8adb9d1324a77b8a2640ad",
+      "gold_red_nodes": [
+        [
+          "tests/test_async.py::TestAsyncImports::test_from_import_with_globals",
+          "tests/test_async.py::TestAsyncImports::test_import_with_globals",
+          "tests/test_async.py::TestAsyncImports::test_import_with_globals_override"
+        ],
+        [
+          "tests/test_async.py::TestAsyncImports::test_from_import_with_globals",
+          "tests/test_async.py::TestAsyncImports::test_import_with_globals",
+          "tests/test_async.py::TestAsyncImports::test_import_with_globals_override"
+        ]
+      ],
+      "hidden_nodes": [
+        "tests/test_async.py::TestAsyncImports::test_import_with_globals",
+        "tests/test_async.py::TestAsyncImports::test_import_with_globals_override",
+        "tests/test_async.py::TestAsyncImports::test_from_import_with_globals",
+        "tests/test_imports.py::TestImports::test_import_with_globals",
+        "tests/test_imports.py::TestImports::test_import_with_globals_override",
+        "tests/test_imports.py::TestImports::test_from_import_with_globals"
+      ],
+      "id": "jinja-05",
+      "oracle": {
+        "hidden": {
+          "code": 0,
+          "counts": {
+            "passed": 6
+          },
+          "output": "......                                                                   [100%]\n6 passed in 0.06s\n",
+          "seconds": 0.3759
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 12
+          },
+          "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+          "seconds": 0.4241
+        },
+        "resolved": true
+      },
+      "parent": "fb9cac66e94f5acb68828aae0b1cd5bbfedf191f",
+      "passed": true,
+      "patch_digests": {
+        "source.patch": "b23bc34d77bc3124546892638aa3e20a817353494abccbe62328a769e2b2f986",
+        "tests.patch": "a9c4dca61945f277a6dda89f66ff00ea2a60f250ab36b34929c6bbeb7f45af85"
+      },
+      "public_nodes": [
+        "tests/test_filters.py::TestFilter::test_filter_calling",
+        "tests/test_filters.py::TestFilter::test_capitalize",
+        "tests/test_filters.py::TestFilter::test_default",
+        "tests/test_filters.py::TestFilter::test_batch",
+        "tests/test_filters.py::TestFilter::test_format",
+        "tests/test_filters.py::TestFilter::test_join",
+        "tests/test_filters.py::TestFilter::test_length",
+        "tests/test_inheritance.py::TestInheritance::test_layout",
+        "tests/test_inheritance.py::TestInheritance::test_super",
+        "tests/test_lexnparse.py::TestTokenStream::test_iter",
+        "tests/test_lexnparse.py::TestLexer::test_comments",
+        "tests/test_lexnparse.py::TestParser::test_balancing"
+      ],
+      "source_files": [
+        "src/jinja2/compiler.py"
+      ]
+    },
+    {
+      "checks": {
+        "empty_hidden_counts": true,
+        "empty_public_green": true,
+        "empty_same_failing_nodes": true,
+        "empty_unresolved": true,
+        "oracle_hidden_counts": true,
+        "oracle_public_green": true,
+        "oracle_resolved": true
+      },
+      "empty": {
+        "hidden": {
+          "code": 1,
+          "counts": {
+            "failed": 1,
+            "passed": 1
+          },
+          "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n_____________________ TestUndefined.test_default_undefined _____________________\ntests/test_api.py:319: in test_default_undefined\n    assert env.from_string(\"{{ 'foo' in missing }}\").render() == \"False\"\nsrc/jinja2/environment.py:1304: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:925: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<template>:1: in top-level template code\n    ???\nE   jinja2.exceptions.UndefinedError: 'missing' is undefined\n=========================== short test summary info ============================\nFAILED tests/test_api.py::TestUndefined::test_default_undefined - jinja2.exce...\n1 failed, 1 passed in 0.05s\n",
+          "seconds": 0.3853
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 12
+          },
+          "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+          "seconds": 0.4334
+        },
+        "resolved": false
+      },
+      "empty_failed_nodes": [
+        "tests/test_api.py::TestUndefined::test_default_undefined"
+      ],
+      "fix": "d5f49f5cc135f1a78704dba7db8212be2388b50e",
+      "gold_red_nodes": [
+        [
+          "tests/test_api.py::TestUndefined::test_default_undefined"
+        ],
+        [
+          "tests/test_api.py::TestUndefined::test_default_undefined"
+        ]
+      ],
+      "hidden_nodes": [
+        "tests/test_api.py::TestUndefined::test_default_undefined",
+        "tests/test_api.py::TestUndefined::test_strict_undefined"
+      ],
+      "id": "jinja-06",
+      "oracle": {
+        "hidden": {
+          "code": 0,
+          "counts": {
+            "passed": 2
+          },
+          "output": "..                                                                       [100%]\n2 passed in 0.02s\n",
+          "seconds": 0.3791
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 12
+          },
+          "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+          "seconds": 0.4258
+        },
+        "resolved": true
+      },
+      "parent": "189132094135d4c84414404c3b388500d35dc49e",
+      "passed": true,
+      "patch_digests": {
+        "source.patch": "cbca10c33f613245c498f12f820f713fbf7149fca6843551520d3a8e269bcf34",
+        "tests.patch": "a8a286b30bfe61473049871de7d7da6ee08c7ffd1d241c8ccbf95a72edce2544"
+      },
+      "public_nodes": [
+        "tests/test_filters.py::TestFilter::test_filter_calling",
+        "tests/test_filters.py::TestFilter::test_capitalize",
+        "tests/test_filters.py::TestFilter::test_default",
+        "tests/test_filters.py::TestFilter::test_batch",
+        "tests/test_filters.py::TestFilter::test_format",
+        "tests/test_filters.py::TestFilter::test_join",
+        "tests/test_filters.py::TestFilter::test_length",
+        "tests/test_inheritance.py::TestInheritance::test_layout",
+        "tests/test_inheritance.py::TestInheritance::test_super",
+        "tests/test_lexnparse.py::TestTokenStream::test_iter",
+        "tests/test_lexnparse.py::TestLexer::test_comments",
+        "tests/test_lexnparse.py::TestParser::test_balancing"
+      ],
+      "source_files": [
+        "src/jinja2/runtime.py"
+      ]
+    },
+    {
+      "checks": {
+        "empty_hidden_counts": true,
+        "empty_public_green": true,
+        "empty_same_failing_nodes": true,
+        "empty_unresolved": true,
+        "oracle_hidden_counts": true,
+        "oracle_public_green": true,
+        "oracle_resolved": true
+      },
+      "empty": {
+        "hidden": {
+          "code": 1,
+          "counts": {
+            "failed": 2
+          },
+          "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n__________________________ test_filters_deterministic __________________________\ntests/test_compile.py:17: in test_filters_deterministic\n    assert found == expect\nE   assert [\"filters['fi...lter1']\", ...] == [\"filters['fi...lter5']\", ...]\nE     At index 0 diff: \"filters['filter5']\" != \"filters['filter0']\"\nE     Use -v to get more diff\n__________________ test_import_as_with_context_deterministic ___________________\ntests/test_compile.py:28: in test_import_as_with_context_deterministic\n    assert found == expect\nE   assert [\"'bar1': \", ...bar0': \", ...] == [\"'bar0': \", ...bar5': \", ...]\nE     At index 0 diff: \"'bar1': \" != \"'bar0': \"\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_compile.py::test_filters_deterministic - assert [\"filters['...\nFAILED tests/test_compile.py::test_import_as_with_context_deterministic - ass...\n2 failed in 0.02s\n",
+          "seconds": 0.3571
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 12
+          },
+          "output": "............                                                             [100%]\n12 passed in 0.08s\n",
+          "seconds": 0.4318
+        },
+        "resolved": false
+      },
+      "empty_failed_nodes": [
+        "tests/test_compile.py::test_filters_deterministic",
+        "tests/test_compile.py::test_import_as_with_context_deterministic"
+      ],
+      "fix": "4c703ec44dc74b25ba4f1fb7b87bf9106313ffcf",
+      "gold_red_nodes": [
+        [
+          "tests/test_compile.py::test_filters_deterministic",
+          "tests/test_compile.py::test_import_as_with_context_deterministic"
+        ],
+        [
+          "tests/test_compile.py::test_filters_deterministic",
+          "tests/test_compile.py::test_import_as_with_context_deterministic"
+        ]
+      ],
+      "hidden_nodes": [
+        "tests/test_compile.py::test_filters_deterministic",
+        "tests/test_compile.py::test_import_as_with_context_deterministic"
+      ],
+      "id": "jinja-07",
+      "oracle": {
+        "hidden": {
+          "code": 0,
+          "counts": {
+            "passed": 2
+          },
+          "output": "..                                                                       [100%]\n2 passed in 0.01s\n",
+          "seconds": 0.3637
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 12
+          },
+          "output": "............                                                             [100%]\n12 passed in 0.08s\n",
+          "seconds": 0.4183
+        },
+        "resolved": true
+      },
+      "parent": "02071b3e5933560f070e3a898f8aa82622d2001e",
+      "passed": true,
+      "patch_digests": {
+        "source.patch": "a0dd76fb71ec7cea9277dddc03a66013c0abf4fd36960a695cbd230ffbec9d65",
+        "tests.patch": "f657ccf829c765b642297f1c68360d7eb584efb42386f8da85891ed0e6ddd42f"
+      },
+      "public_nodes": [
+        "tests/test_filters.py::TestFilter::test_filter_calling",
+        "tests/test_filters.py::TestFilter::test_capitalize",
+        "tests/test_filters.py::TestFilter::test_default",
+        "tests/test_filters.py::TestFilter::test_batch",
+        "tests/test_filters.py::TestFilter::test_format",
+        "tests/test_filters.py::TestFilter::test_join",
+        "tests/test_filters.py::TestFilter::test_length",
+        "tests/test_inheritance.py::TestInheritance::test_layout",
+        "tests/test_inheritance.py::TestInheritance::test_super",
+        "tests/test_lexnparse.py::TestTokenStream::test_iter",
+        "tests/test_lexnparse.py::TestLexer::test_comments",
+        "tests/test_lexnparse.py::TestParser::test_balancing"
+      ],
+      "source_files": [
+        "src/jinja2/compiler.py",
+        "src/jinja2/idtracking.py"
+      ]
+    },
+    {
+      "checks": {
+        "empty_hidden_counts": true,
+        "empty_public_green": true,
+        "empty_same_failing_nodes": true,
+        "empty_unresolved": true,
+        "oracle_hidden_counts": true,
+        "oracle_public_green": true,
+        "oracle_resolved": true
+      },
+      "empty": {
+        "hidden": {
+          "code": 1,
+          "counts": {
+            "failed": 1
+          },
+          "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_______________________ TestBug.test_nested_loop_scoping _______________________\ntests/test_regression.py:750: in test_nested_loop_scoping\n    tmpl = env.from_string(\nsrc/jinja2/environment.py:1092: in from_string\n    return cls.from_code(self, self.compile(source), gs, None)\nsrc/jinja2/environment.py:750: in compile\n    source = self._generate(source, name, filename, defer_init=defer_init)\nsrc/jinja2/environment.py:678: in _generate\n    return generate(  # type: ignore\nsrc/jinja2/compiler.py:117: in generate\n    generator.visit(node)\nsrc/jinja2/visitor.py:40: in visit\n    return f(node, *args, **kwargs)\nsrc/jinja2/compiler.py:888: in visit_Template\n    self.blockvisit(node.body, frame)\nsrc/jinja2/compiler.py:449: in blockvisit\n    self.visit(node, frame)\nsrc/jinja2/visitor.py:40: in visit\n    return f(node, *args, **kwargs)\nsrc/jinja2/compiler.py:1582: in visit_AssignBlock\n    self.pop_assign_tracking(frame)\nsrc/jinja2/compiler.py:813: in pop_assign_tracking\n    ref = frame.symbols.ref(name)\nsrc/jinja2/idtracking.py:80: in ref\n    raise AssertionError(\nE   AssertionError: Tried to resolve a name to a reference that was unknown to the frame ('x')\n=========================== short test summary info ============================\nFAILED tests/test_regression.py::TestBug::test_nested_loop_scoping - Assertio...\n1 failed in 0.08s\n",
+          "seconds": 0.4368
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 12
+          },
+          "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+          "seconds": 0.4307
+        },
+        "resolved": false
+      },
+      "empty_failed_nodes": [
+        "tests/test_regression.py::TestBug::test_nested_loop_scoping"
+      ],
+      "fix": "f3bc9c6a915badd3871eb1bc5aae5421d2f6496d",
+      "gold_red_nodes": [
+        [
+          "tests/test_regression.py::TestBug::test_nested_loop_scoping"
+        ],
+        [
+          "tests/test_regression.py::TestBug::test_nested_loop_scoping"
+        ]
+      ],
+      "hidden_nodes": [
+        "tests/test_regression.py::TestBug::test_nested_loop_scoping"
+      ],
+      "id": "jinja-08",
+      "oracle": {
+        "hidden": {
+          "code": 0,
+          "counts": {
+            "passed": 1
+          },
+          "output": ".                                                                        [100%]\n1 passed in 0.02s\n",
+          "seconds": 0.3673
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 12
+          },
+          "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+          "seconds": 0.4398
+        },
+        "resolved": true
+      },
+      "parent": "1037184acd368f2d99241a8677a80854e19d2e1b",
+      "passed": true,
+      "patch_digests": {
+        "source.patch": "514c570de1acfb8a2df9e75b73a0c884fa20ef2767396cd77f7a831a4f7a6733",
+        "tests.patch": "e35a7341c3210b33636adb829335f45f97364089111fb03c4c27cde1be6df5c1"
+      },
+      "public_nodes": [
+        "tests/test_filters.py::TestFilter::test_filter_calling",
+        "tests/test_filters.py::TestFilter::test_capitalize",
+        "tests/test_filters.py::TestFilter::test_default",
+        "tests/test_filters.py::TestFilter::test_batch",
+        "tests/test_filters.py::TestFilter::test_format",
+        "tests/test_filters.py::TestFilter::test_join",
+        "tests/test_filters.py::TestFilter::test_length",
+        "tests/test_inheritance.py::TestInheritance::test_layout",
+        "tests/test_inheritance.py::TestInheritance::test_super",
+        "tests/test_lexnparse.py::TestTokenStream::test_iter",
+        "tests/test_lexnparse.py::TestLexer::test_comments",
+        "tests/test_lexnparse.py::TestParser::test_balancing"
+      ],
+      "source_files": [
+        "src/jinja2/compiler.py"
+      ]
+    },
+    {
+      "checks": {
+        "empty_hidden_counts": true,
+        "empty_public_green": true,
+        "empty_same_failing_nodes": true,
+        "empty_unresolved": true,
+        "oracle_hidden_counts": true,
+        "oracle_public_green": true,
+        "oracle_resolved": true
+      },
+      "empty": {
+        "hidden": {
+          "code": 1,
+          "counts": {
+            "failed": 2
+          },
+          "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n________________________ test_unicode_whitespace[\\x0c] _________________________\ntests/test_regression.py:754: in test_unicode_whitespace\n    assert tmpl.render() == content\nE   AssertionError: assert 'Lorem ipsum\\n\\n\\nMore text' == 'Lorem ipsum\\n\\x0c\\nMore text'\nE       Lorem ipsum\nE     - \f\nE     + \nE       \nE       More text\n________________________ test_unicode_whitespace[\\x85] _________________________\ntests/test_regression.py:754: in test_unicode_whitespace\n    assert tmpl.render() == content\nE   AssertionError: assert 'Lorem ipsum\\n\\n\\nMore text' == 'Lorem ipsum\\n\\x85\\nMore text'\nE       Lorem ipsum\nE     - \nE     + \nE       \nE       More text\n=========================== short test summary info ============================\nFAILED tests/test_regression.py::test_unicode_whitespace[\\x0c] - AssertionErr...\nFAILED tests/test_regression.py::test_unicode_whitespace[\\x85] - AssertionErr...\n2 failed in 0.03s\n",
+          "seconds": 0.3669
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 12
+          },
+          "output": "............                                                             [100%]\n12 passed in 0.08s\n",
+          "seconds": 0.4125
+        },
+        "resolved": false
+      },
+      "empty_failed_nodes": [
+        "tests/test_regression.py::test_unicode_whitespace[\\x0c]",
+        "tests/test_regression.py::test_unicode_whitespace[\\x85]"
+      ],
+      "fix": "9dae67bcc8dbc389e0ceef12f1fa04352ef75b8e",
+      "gold_red_nodes": [
+        [
+          "tests/test_regression.py::test_unicode_whitespace[\\x0c]",
+          "tests/test_regression.py::test_unicode_whitespace[\\x85]"
+        ],
+        [
+          "tests/test_regression.py::test_unicode_whitespace[\\x0c]",
+          "tests/test_regression.py::test_unicode_whitespace[\\x85]"
+        ]
+      ],
+      "hidden_nodes": [
+        "tests/test_regression.py::test_unicode_whitespace"
+      ],
+      "id": "jinja-09",
+      "oracle": {
+        "hidden": {
+          "code": 0,
+          "counts": {
+            "passed": 2
+          },
+          "output": "..                                                                       [100%]\n2 passed in 0.02s\n",
+          "seconds": 0.3674
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 12
+          },
+          "output": "............                                                             [100%]\n12 passed in 0.08s\n",
+          "seconds": 0.4229
+        },
+        "resolved": true
+      },
+      "parent": "59de6fbde98de6719758b773a77f0559756756b5",
+      "passed": true,
+      "patch_digests": {
+        "source.patch": "e33ed3eaed06244f8dcd9748fd253d5dee986846e08d6822c5bdd5b5ace9a25f",
+        "tests.patch": "daec5b9a506fb5c6eaca21ca08aa3d6ada1c62203ae47d0640ddbc01bd7cbe7c"
+      },
+      "public_nodes": [
+        "tests/test_filters.py::TestFilter::test_filter_calling",
+        "tests/test_filters.py::TestFilter::test_capitalize",
+        "tests/test_filters.py::TestFilter::test_default",
+        "tests/test_filters.py::TestFilter::test_batch",
+        "tests/test_filters.py::TestFilter::test_format",
+        "tests/test_filters.py::TestFilter::test_join",
+        "tests/test_filters.py::TestFilter::test_length",
+        "tests/test_inheritance.py::TestInheritance::test_layout",
+        "tests/test_inheritance.py::TestInheritance::test_super",
+        "tests/test_lexnparse.py::TestTokenStream::test_iter",
+        "tests/test_lexnparse.py::TestLexer::test_comments",
+        "tests/test_lexnparse.py::TestParser::test_balancing"
+      ],
+      "source_files": [
+        "src/jinja2/lexer.py"
+      ]
+    },
+    {
+      "checks": {
+        "empty_hidden_counts": true,
+        "empty_public_green": true,
+        "empty_same_failing_nodes": true,
+        "empty_unresolved": true,
+        "oracle_hidden_counts": true,
+        "oracle_public_green": true,
+        "oracle_resolved": true
+      },
+      "empty": {
+        "hidden": {
+          "code": 1,
+          "counts": {
+            "failed": 2
+          },
+          "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n_________________________ TestBug.test_cached_extends __________________________\ntests/test_regression.py:730: in test_cached_extends\n    assert tmpl.render() == \"42\"\nE   AssertionError: assert '' == '42'\nE     - 42\n_________________________ TestBug.test_cached_includes _________________________\ntests/test_regression.py:746: in test_cached_includes\n    assert tmpl.render() == \"42\"\nE   AssertionError: assert '' == '42'\nE     - 42\n=========================== short test summary info ============================\nFAILED tests/test_regression.py::TestBug::test_cached_extends - AssertionErro...\nFAILED tests/test_regression.py::TestBug::test_cached_includes - AssertionErr...\n2 failed in 0.04s\n",
+          "seconds": 0.3672
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 12
+          },
+          "output": "............                                                             [100%]\n12 passed in 0.08s\n",
+          "seconds": 0.4184
+        },
+        "resolved": false
+      },
+      "empty_failed_nodes": [
+        "tests/test_regression.py::TestBug::test_cached_extends",
+        "tests/test_regression.py::TestBug::test_cached_includes"
+      ],
+      "fix": "49d5f9788c32033d624ce443f1830871a0c79675",
+      "gold_red_nodes": [
+        [
+          "tests/test_regression.py::TestBug::test_cached_extends",
+          "tests/test_regression.py::TestBug::test_cached_includes"
+        ],
+        [
+          "tests/test_regression.py::TestBug::test_cached_extends",
+          "tests/test_regression.py::TestBug::test_cached_includes"
+        ]
+      ],
+      "hidden_nodes": [
+        "tests/test_regression.py::TestBug::test_cached_extends",
+        "tests/test_regression.py::TestBug::test_cached_includes"
+      ],
+      "id": "jinja-10",
+      "oracle": {
+        "hidden": {
+          "code": 0,
+          "counts": {
+            "passed": 2
+          },
+          "output": "..                                                                       [100%]\n2 passed in 0.02s\n",
+          "seconds": 0.3606
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 12
+          },
+          "output": "............                                                             [100%]\n12 passed in 0.08s\n",
+          "seconds": 0.4275
+        },
+        "resolved": true
+      },
+      "parent": "f71f5ebab2e76c5ee6f5f705a2703f3891e762bc",
+      "passed": true,
+      "patch_digests": {
+        "source.patch": "03bb57d9ac8fd78472a712b20fff9809b782504b23f3456e48e16a70cd542982",
+        "tests.patch": "ff4010b12a33fbb86931bce4dd44fcbe7137e2447750a38218f767f63ebca658"
+      },
+      "public_nodes": [
+        "tests/test_filters.py::TestFilter::test_filter_calling",
+        "tests/test_filters.py::TestFilter::test_capitalize",
+        "tests/test_filters.py::TestFilter::test_default",
+        "tests/test_filters.py::TestFilter::test_batch",
+        "tests/test_filters.py::TestFilter::test_format",
+        "tests/test_filters.py::TestFilter::test_join",
+        "tests/test_filters.py::TestFilter::test_length",
+        "tests/test_inheritance.py::TestInheritance::test_layout",
+        "tests/test_inheritance.py::TestInheritance::test_super",
+        "tests/test_lexnparse.py::TestTokenStream::test_iter",
+        "tests/test_lexnparse.py::TestLexer::test_comments",
+        "tests/test_lexnparse.py::TestParser::test_balancing"
+      ],
+      "source_files": [
+        "src/jinja2/environment.py"
+      ]
+    },
+    {
+      "checks": {
+        "empty_hidden_counts": true,
+        "empty_public_green": true,
+        "empty_same_failing_nodes": true,
+        "empty_unresolved": true,
+        "oracle_hidden_counts": true,
+        "oracle_public_green": true,
+        "oracle_resolved": true
+      },
+      "empty": {
+        "hidden": {
+          "code": 1,
+          "counts": {
+            "failed": 3
+          },
+          "output": "FFF                                                                      [100%]\n=================================== FAILURES ===================================\n___________________________ test_custom_async_filter ___________________________\ntests/test_asyncfilters.py:235: in test_custom_async_filter\n    assert out == \"static dynamic\"\nE   AssertionError: assert '<coroutine o...13c0> dynamic' == 'static dynamic'\nE     - static dynamic\nE     + <coroutine object test_custom_async_filter.<locals>.customfilter at 0x106a513c0> dynamic\n________________ test_custom_async_iteratable_filter[<lambda>0] ________________\ntests/test_asyncfilters.py:253: in test_custom_async_iteratable_filter\n    assert out == \"0,1,2 .. 3,4,5\"\nE   AssertionError: assert '0,1,2 .. <co... 0x106b780c0>' == '0,1,2 .. 3,4,5'\nE     - 0,1,2 .. 3,4,5\nE     + 0,1,2 .. <coroutine object test_custom_async_iteratable_filter.<locals>.customfilter at 0x106b780c0>\n________________ test_custom_async_iteratable_filter[<lambda>1] ________________\ntests/test_asyncfilters.py:253: in test_custom_async_iteratable_filter\n    assert out == \"0,1,2 .. 3,4,5\"\nE   AssertionError: assert '0,1,2 .. <co... 0x106b78640>' == '0,1,2 .. 3,4,5'\nE     - 0,1,2 .. 3,4,5\nE     + 0,1,2 .. <coroutine object test_custom_async_iteratable_filter.<locals>.customfilter at 0x106b78640>\n=============================== warnings summary ===============================\ntests/test_asyncfilters.py::test_custom_async_filter\n  src/jinja2/compiler.py:1317: RuntimeWarning: coroutine 'test_custom_async_filter.<locals>.customfilter' was never awaited\n    const = self._output_child_to_const(child, frame, finalize)\n  Enable tracemalloc to get traceback where the object was allocated.\n  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.\n\ntests/test_asyncfilters.py::test_custom_async_iteratable_filter[<lambda>0]\ntests/test_asyncfilters.py::test_custom_async_iteratable_filter[<lambda>1]\n  src/jinja2/compiler.py:1317: RuntimeWarning: coroutine 'test_custom_async_iteratable_filter.<locals>.customfilter' was never awaited\n    const = self._output_child_to_const(child, frame, finalize)\n  Enable tracemalloc to get traceback where the object was allocated.\n  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED tests/test_asyncfilters.py::test_custom_async_filter - AssertionError:...\nFAILED tests/test_asyncfilters.py::test_custom_async_iteratable_filter[<lambda>0]\nFAILED tests/test_asyncfilters.py::test_custom_async_iteratable_filter[<lambda>1]\n3 failed, 3 warnings in 0.06s\n",
+          "seconds": 0.3641
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 12
+          },
+          "output": "............                                                             [100%]\n12 passed in 0.08s\n",
+          "seconds": 0.4336
+        },
+        "resolved": false
+      },
+      "empty_failed_nodes": [
+        "tests/test_asyncfilters.py::test_custom_async_filter",
+        "tests/test_asyncfilters.py::test_custom_async_iteratable_filter[<lambda>0]",
+        "tests/test_asyncfilters.py::test_custom_async_iteratable_filter[<lambda>1]"
+      ],
+      "fix": "e1d0131a7fda35029f48cac994e1635025f95461",
+      "gold_red_nodes": [
+        [
+          "tests/test_asyncfilters.py::test_custom_async_filter",
+          "tests/test_asyncfilters.py::test_custom_async_iteratable_filter[<lambda>0]",
+          "tests/test_asyncfilters.py::test_custom_async_iteratable_filter[<lambda>1]"
+        ],
+        [
+          "tests/test_asyncfilters.py::test_custom_async_filter",
+          "tests/test_asyncfilters.py::test_custom_async_iteratable_filter[<lambda>0]",
+          "tests/test_asyncfilters.py::test_custom_async_iteratable_filter[<lambda>1]"
+        ]
+      ],
+      "hidden_nodes": [
+        "tests/test_asyncfilters.py::test_custom_async_filter",
+        "tests/test_asyncfilters.py::test_custom_async_iteratable_filter"
+      ],
+      "id": "jinja-11",
+      "oracle": {
+        "hidden": {
+          "code": 0,
+          "counts": {
+            "passed": 3
+          },
+          "output": "...                                                                      [100%]\n3 passed in 0.04s\n",
+          "seconds": 0.3624
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 12
+          },
+          "output": "............                                                             [100%]\n12 passed in 0.08s\n",
+          "seconds": 0.4264
+        },
+        "resolved": true
+      },
+      "parent": "27c65757b26bb5012df1a5ccab1340cd7d52f139",
+      "passed": true,
+      "patch_digests": {
+        "source.patch": "affd2fb548896f48ccd9db5e12daa9800a4a2d2dd701692e9664480bcb15274e",
+        "tests.patch": "bba06dc21462ed08c82857b3a6da78253daf25c169de6197e47660a5d14f1441"
+      },
+      "public_nodes": [
+        "tests/test_filters.py::TestFilter::test_filter_calling",
+        "tests/test_filters.py::TestFilter::test_capitalize",
+        "tests/test_filters.py::TestFilter::test_default",
+        "tests/test_filters.py::TestFilter::test_batch",
+        "tests/test_filters.py::TestFilter::test_format",
+        "tests/test_filters.py::TestFilter::test_join",
+        "tests/test_filters.py::TestFilter::test_length",
+        "tests/test_inheritance.py::TestInheritance::test_layout",
+        "tests/test_inheritance.py::TestInheritance::test_super",
+        "tests/test_lexnparse.py::TestTokenStream::test_iter",
+        "tests/test_lexnparse.py::TestLexer::test_comments",
+        "tests/test_lexnparse.py::TestParser::test_balancing"
+      ],
+      "source_files": [
+        "src/jinja2/nodes.py"
+      ]
+    },
+    {
+      "checks": {
+        "empty_hidden_counts": true,
+        "empty_public_green": true,
+        "empty_same_failing_nodes": true,
+        "empty_unresolved": true,
+        "oracle_hidden_counts": true,
+        "oracle_public_green": true,
+        "oracle_resolved": true
+      },
+      "empty": {
+        "hidden": {
+          "code": 1,
+          "counts": {
+            "failed": 2
+          },
+          "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n__________________________ test_getitem_after_filter ___________________________\ntests/test_async.py:651: in test_getitem_after_filter\n    out = t.render(a=range(3))\nsrc/jinja2/environment.py:1281: in render\n    return loop.run_until_complete(self.render_async(*args, **kwargs))\n/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py:642: in run_until_complete\n    return future.result()\nsrc/jinja2/environment.py:1314: in render_async\n    return self.environment.handle_exception()\nsrc/jinja2/environment.py:926: in handle_exception\n    raise rewrite_traceback_stack(source=source)\nsrc/jinja2/environment.py:1311: in <listcomp>\n    [n async for n in self.root_render_func(ctx)]  # type: ignore\n<template>:1: in top-level template code\n    ???\nE   TypeError: 'coroutine' object is not subscriptable\n___________________________ test_getitem_after_call ____________________________\ntests/test_async.py:659: in test_getitem_after_call\n    out = t.render(a=range(3))\nsrc/jinja2/environment.py:1281: in render\n    return loop.run_until_complete(self.render_async(*args, **kwargs))\n/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/asyncio/base_events.py:642: in run_until_complete\n    return future.result()\nsrc/jinja2/environment.py:1314: in render_async\n    return self.environment.handle_exception()\nsrc/jinja2/environment.py:926: in handle_exception\n    raise rewrite_traceback_stack(source=source)\nsrc/jinja2/environment.py:1311: in <listcomp>\n    [n async for n in self.root_render_func(ctx)]  # type: ignore\n<template>:1: in top-level template code\n    ???\nE   TypeError: 'coroutine' object is not subscriptable\n=============================== warnings summary ===============================\ntests/test_async.py::test_getitem_after_filter\n  <template>:18: RuntimeWarning: coroutine 'auto_await' was never awaited\n  Enable tracemalloc to get traceback where the object was allocated.\n  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.\n\ntests/test_async.py::test_getitem_after_call\n  <template>:13: RuntimeWarning: coroutine 'auto_await' was never awaited\n  Enable tracemalloc to get traceback where the object was allocated.\n  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n=========================== short test summary info ============================\nFAILED tests/test_async.py::test_getitem_after_filter - TypeError: 'coroutine...\nFAILED tests/test_async.py::test_getitem_after_call - TypeError: 'coroutine' ...\n2 failed, 2 warnings in 0.12s\n",
+          "seconds": 0.4314
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 12
+          },
+          "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+          "seconds": 0.4251
+        },
+        "resolved": false
+      },
+      "empty_failed_nodes": [
+        "tests/test_async.py::test_getitem_after_call",
+        "tests/test_async.py::test_getitem_after_filter"
+      ],
+      "fix": "a150ff749a0347c41e8e353c2ce2063e8f84ab42",
+      "gold_red_nodes": [
+        [
+          "tests/test_async.py::test_getitem_after_call",
+          "tests/test_async.py::test_getitem_after_filter"
+        ],
+        [
+          "tests/test_async.py::test_getitem_after_call",
+          "tests/test_async.py::test_getitem_after_filter"
+        ]
+      ],
+      "hidden_nodes": [
+        "tests/test_async.py::test_getitem_after_filter",
+        "tests/test_async.py::test_getitem_after_call"
+      ],
+      "id": "jinja-12",
+      "oracle": {
+        "hidden": {
+          "code": 0,
+          "counts": {
+            "passed": 2
+          },
+          "output": "..                                                                       [100%]\n2 passed in 0.05s\n",
+          "seconds": 0.3913
+        },
+        "public": {
+          "code": 0,
+          "counts": {
+            "passed": 12
+          },
+          "output": "............                                                             [100%]\n12 passed in 0.08s\n",
+          "seconds": 0.3823
+        },
+        "resolved": true
+      },
+      "parent": "a819eb37bd182a4e668ab2299f303630df0d7973",
+      "passed": true,
+      "patch_digests": {
+        "source.patch": "5d9e83e699672c63920e9508798edbb9bb4fc2cbc2d75138b1b22daaf468d960",
+        "tests.patch": "909e53e24cdb2cdd993aae11b726783fc5981ff54e2ad4f3026f4218301a06f7"
+      },
+      "public_nodes": [
+        "tests/test_filters.py::TestFilter::test_filter_calling",
+        "tests/test_filters.py::TestFilter::test_capitalize",
+        "tests/test_filters.py::TestFilter::test_default",
+        "tests/test_filters.py::TestFilter::test_batch",
+        "tests/test_filters.py::TestFilter::test_format",
+        "tests/test_filters.py::TestFilter::test_join",
+        "tests/test_filters.py::TestFilter::test_length",
+        "tests/test_inheritance.py::TestInheritance::test_layout",
+        "tests/test_inheritance.py::TestInheritance::test_super",
+        "tests/test_lexnparse.py::TestTokenStream::test_iter",
+        "tests/test_lexnparse.py::TestLexer::test_comments",
+        "tests/test_lexnparse.py::TestParser::test_balancing"
+      ],
+      "source_files": [
+        "src/jinja2/compiler.py"
+      ]
+    }
+  ],
+  "passed": true,
+  "protocol_sha256": "caf3c9c5510d7ef00a822796d9d422ce3e367cd6293069a7b4412a67aff6b158",
+  "summary": {
+    "cases": 25,
+    "empty_resolved": 0,
+    "oracle_resolved": 25,
+    "verified_pairs": 25
+  }
+}

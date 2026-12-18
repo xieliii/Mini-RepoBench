@@ -1,0 +1,70 @@
+{
+  "arm": "coder-v3c",
+  "behavior": {
+    "first_edit_step": 5,
+    "first_green_step": null,
+    "first_write_step": 3,
+    "green": false,
+    "path": "tests/test_agent_repro.py",
+    "red": true,
+    "red_nodes": [
+      "tests/test_agent_repro.py::test_command_help_with_empty_text"
+    ],
+    "red_step": 3,
+    "red_total": 1,
+    "test_sha256": "68842204a9070d0e79dce68ef3d2d1bf1cbc9c6dae3b43f7128008d17ca1b9a1"
+  },
+  "case": "click-06",
+  "elapsed_seconds": 139.7547902080114,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_truncating_docstring_no_help _______________________\ntests/test_formatting.py:311: in test_truncating_docstring_no_help\n    assert result.output.splitlines() == [\nE   AssertionError: assert ['Usage: cli ...ge and exit.'] == ['Usage: cli ...ge and exit.']\nE     At index 2 diff: '' != 'Options:'\nE     Left contains 2 more items, first extra item: 'Options:'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_formatting.py::test_truncating_docstring_no_help - Assertio...\n1 failed in 0.02s\n",
+      "seconds": 0.3702
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 15
+      },
+      "output": "...............                                                          [100%]\n15 passed in 0.09s\n",
+      "seconds": 0.4412
+    },
+    "resolved": false
+  },
+  "proposed_test_sha256": "68842204a9070d0e79dce68ef3d2d1bf1cbc9c6dae3b43f7128008d17ca1b9a1",
+  "started_utc": "2026-12-02T11:33:05.844555+00:00",
+  "submission_sha256": "11dc0311d919c76ecbee6acd71b79c20b9be6e25a7281667e63045702e81f9ca",
+  "summary": {
+    "behavior": {
+      "first_edit_step": 5,
+      "first_green_step": null,
+      "first_write_step": 3,
+      "green": false,
+      "path": "tests/test_agent_repro.py",
+      "red": true,
+      "red_nodes": [
+        "tests/test_agent_repro.py::test_command_help_with_empty_text"
+      ],
+      "red_step": 3,
+      "red_total": 1,
+      "test_sha256": "68842204a9070d0e79dce68ef3d2d1bf1cbc9c6dae3b43f7128008d17ca1b9a1"
+    },
+    "changed_paths": [
+      "src/click/core.py"
+    ],
+    "gate_checks": 4,
+    "input_tokens": 92799,
+    "output_tokens": 914,
+    "reflection_count": 2,
+    "seconds": 138.7758,
+    "status": "step_limit",
+    "tokens": 93713,
+    "turns": 24
+  },
+  "trajectory_sha256": "7afbbec02e6ddc2e22cda878cb877b8e8850cc01fcde2dd89670524d3e852ab6"
+}

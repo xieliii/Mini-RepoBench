@@ -1,0 +1,19 @@
+diff --git a/src/jinja2/parser.py b/src/jinja2/parser.py
+index 12703a9..7146f79 100644
+--- a/src/jinja2/parser.py
++++ b/src/jinja2/parser.py
+@@ -108,10 +108,10 @@ class Parser:
+ 
+         if currently_looking:
+             if name is not None and name in expected:
+-                message.append(
+-                    "You probably made a nesting mistake. Jinja is expecting this tag,"
+-                    f" but currently looking for {currently_looking}."
+-                )
++
++                    message.append(
++                        "You probably made a nesting mistake. Jinja does not support nested translation blocks."
++                    )
+             else:
+                 message.append(
+                     f"Jinja was looking for the following tags: {currently_looking}."

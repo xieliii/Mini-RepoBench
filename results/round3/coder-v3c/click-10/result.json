@@ -1,0 +1,70 @@
+{
+  "arm": "coder-v3c",
+  "behavior": {
+    "first_edit_step": 6,
+    "first_green_step": null,
+    "first_write_step": 4,
+    "green": false,
+    "path": "tests/test_agent_repro.py",
+    "red": true,
+    "red_nodes": [
+      "tests/test_agent_repro.py::test_required_flag"
+    ],
+    "red_step": 4,
+    "red_total": 1,
+    "test_sha256": "133557d91245c2426a578a8951c16ad19b6575bbda6c334720ee3856d73780e0"
+  },
+  "case": "click-10",
+  "elapsed_seconds": 126.38363579200814,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n__________________________ test_missing_required_flag __________________________\ntests/test_options.py:510: in test_missing_required_flag\n    assert result.exit_code == 2\nE   assert 0 == 2\nE    +  where 0 = <Result okay>.exit_code\n=========================== short test summary info ============================\nFAILED tests/test_options.py::test_missing_required_flag - assert 0 == 2\n1 failed in 0.06s\n",
+      "seconds": 0.4004
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 15
+      },
+      "output": "...............                                                          [100%]\n15 passed in 0.06s\n",
+      "seconds": 0.4579
+    },
+    "resolved": false
+  },
+  "proposed_test_sha256": "133557d91245c2426a578a8951c16ad19b6575bbda6c334720ee3856d73780e0",
+  "started_utc": "2026-12-02T11:41:44.232766+00:00",
+  "submission_sha256": "90bc9797108e359f8dfb3359ab501a006f6470253a2e6bde99a1434e214e2b23",
+  "summary": {
+    "behavior": {
+      "first_edit_step": 6,
+      "first_green_step": null,
+      "first_write_step": 4,
+      "green": false,
+      "path": "tests/test_agent_repro.py",
+      "red": true,
+      "red_nodes": [
+        "tests/test_agent_repro.py::test_required_flag"
+      ],
+      "red_step": 4,
+      "red_total": 1,
+      "test_sha256": "133557d91245c2426a578a8951c16ad19b6575bbda6c334720ee3856d73780e0"
+    },
+    "changed_paths": [
+      "src/click/core.py"
+    ],
+    "gate_checks": 1,
+    "input_tokens": 88019,
+    "output_tokens": 613,
+    "reflection_count": 0,
+    "seconds": 125.3428,
+    "status": "token_limit",
+    "tokens": 88632,
+    "turns": 18
+  },
+  "trajectory_sha256": "59dea5eb78c972853750f97fb7692a97c10f26e749bc58d556a3215a976f59de"
+}

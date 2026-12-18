@@ -1,0 +1,64 @@
+{
+  "arm": "coder-v3c",
+  "behavior": {
+    "first_edit_step": null,
+    "first_green_step": null,
+    "first_write_step": null,
+    "green": false,
+    "path": "tests/test_agent_repro.py",
+    "red": false,
+    "red_nodes": [],
+    "red_step": null,
+    "red_total": 0,
+    "test_sha256": null
+  },
+  "case": "click-08",
+  "elapsed_seconds": 115.48857204103842,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_paramtype_no_name ____________________________\ntests/test_info_dict.py:275: in test_paramtype_no_name\n    assert TestType().to_info_dict()[\"name\"] == \"TestType\"\nsrc/click/types.py:66: in to_info_dict\n    return {\"param_type\": param_type, \"name\": self.name}\nE   AttributeError: 'TestType' object has no attribute 'name'\n=========================== short test summary info ============================\nFAILED tests/test_info_dict.py::test_paramtype_no_name - AttributeError: 'Tes...\n1 failed in 0.02s\n",
+      "seconds": 0.3157
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 15
+      },
+      "output": "...............                                                          [100%]\n15 passed in 0.05s\n",
+      "seconds": 0.3576
+    },
+    "resolved": false
+  },
+  "proposed_test_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "started_utc": "2026-12-02T11:37:43.015444+00:00",
+  "submission_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "summary": {
+    "behavior": {
+      "first_edit_step": null,
+      "first_green_step": null,
+      "first_write_step": null,
+      "green": false,
+      "path": "tests/test_agent_repro.py",
+      "red": false,
+      "red_nodes": [],
+      "red_step": null,
+      "red_total": 0,
+      "test_sha256": null
+    },
+    "changed_paths": [],
+    "gate_checks": 2,
+    "input_tokens": 80173,
+    "output_tokens": 806,
+    "reflection_count": 5,
+    "seconds": 114.6626,
+    "status": "step_limit",
+    "tokens": 80979,
+    "turns": 24
+  },
+  "trajectory_sha256": "f40a959fb723c9548d470698b61f29c54e7e71c0568428eb59a4810d78977b63"
+}

@@ -1,0 +1,65 @@
+{
+  "arm": "coder-v3c",
+  "behavior": {
+    "first_edit_step": null,
+    "first_green_step": null,
+    "first_write_step": 5,
+    "green": false,
+    "path": "tests/test_agent_repro.py",
+    "red": false,
+    "red_nodes": [],
+    "red_step": null,
+    "red_total": 0,
+    "test_sha256": "93cfaa5c9191087238b5dad8a671360d41552047583803d1b2121095ff6a5980"
+  },
+  "case": "jinja-05",
+  "elapsed_seconds": 156.42893112497404,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 3,
+        "passed": 3
+      },
+      "output": "FFF...                                                                   [100%]\n=================================== FAILURES ===================================\n__________________ TestAsyncImports.test_import_with_globals ___________________\ntests/test_async.py:196: in test_import_with_globals\n    assert t.render() == \"[42|23]\"\nE   AssertionError: assert '[|23]' == '[42|23]'\nE     - [42|23]\nE     ?  --\nE     + [|23]\n______________ TestAsyncImports.test_import_with_globals_override ______________\ntests/test_async.py:206: in test_import_with_globals_override\n    assert t.render() == \"[42|23]\"\nE   AssertionError: assert '[|23]' == '[42|23]'\nE     - [42|23]\nE     ?  --\nE     + [|23]\n________________ TestAsyncImports.test_from_import_with_globals ________________\ntests/test_async.py:213: in test_from_import_with_globals\n    assert t.render() == \"[42|23]\"\nE   AssertionError: assert '[|23]' == '[42|23]'\nE     - [42|23]\nE     ?  --\nE     + [|23]\n=========================== short test summary info ============================\nFAILED tests/test_async.py::TestAsyncImports::test_import_with_globals - Asse...\nFAILED tests/test_async.py::TestAsyncImports::test_import_with_globals_override\nFAILED tests/test_async.py::TestAsyncImports::test_from_import_with_globals\n3 failed, 3 passed in 0.10s\n",
+      "seconds": 0.4204
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 12
+      },
+      "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+      "seconds": 0.4763
+    },
+    "resolved": false
+  },
+  "proposed_test_sha256": "93cfaa5c9191087238b5dad8a671360d41552047583803d1b2121095ff6a5980",
+  "started_utc": "2026-12-02T11:58:36.245333+00:00",
+  "submission_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "summary": {
+    "behavior": {
+      "first_edit_step": null,
+      "first_green_step": null,
+      "first_write_step": 5,
+      "green": false,
+      "path": "tests/test_agent_repro.py",
+      "red": false,
+      "red_nodes": [],
+      "red_step": null,
+      "red_total": 0,
+      "test_sha256": "93cfaa5c9191087238b5dad8a671360d41552047583803d1b2121095ff6a5980"
+    },
+    "changed_paths": [],
+    "gate_checks": 0,
+    "input_tokens": 93916,
+    "output_tokens": 1332,
+    "reflection_count": 5,
+    "seconds": 155.3926,
+    "status": "token_limit",
+    "tokens": 95248,
+    "turns": 20
+  },
+  "trajectory_sha256": "a95ea535cb6f4dea32d32b94bbba8487a2f25832f9647757302d4a06bf7f47c9"
+}

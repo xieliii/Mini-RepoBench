@@ -1,0 +1,13 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index 77a536a..ac0c7e7 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -739,7 +739,7 @@ class Context:
+ 
+             for param in other_cmd.params:
+                 if param.name not in kwargs and param.expose_value:
+-                    kwargs[param.name] = param.get_default(ctx)  # type: ignore
++                    kwargs[param.name] = param.type.convert(param.get_default(ctx), param, ctx)
+ 
+             # Track all kwargs as params, so that forward() will pass
+             # them on in subsequent calls.

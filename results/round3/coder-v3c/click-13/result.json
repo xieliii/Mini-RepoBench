@@ -1,0 +1,64 @@
+{
+  "arm": "coder-v3c",
+  "behavior": {
+    "first_edit_step": null,
+    "first_green_step": null,
+    "first_write_step": null,
+    "green": false,
+    "path": "tests/test_agent_repro.py",
+    "red": false,
+    "red_nodes": [],
+    "red_step": null,
+    "red_total": 0,
+    "test_sha256": null
+  },
+  "case": "click-13",
+  "elapsed_seconds": 111.17604641703656,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1
+      },
+      "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________ test_nargs_envvar_only_if_values_empty ____________________\ntests/test_arguments.py:204: in test_nargs_envvar_only_if_values_empty\n    assert result.return_value == (\"a\", \"b\")\nE   AssertionError: assert () == ('a', 'b')\nE     Right contains 2 more items, first extra item: 'a'\nE     Use -v to get more diff\n=========================== short test summary info ============================\nFAILED tests/test_arguments.py::test_nargs_envvar_only_if_values_empty - Asse...\n1 failed in 0.03s\n",
+      "seconds": 0.3807
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 13
+      },
+      "output": ".............                                                            [100%]\n13 passed in 0.05s\n",
+      "seconds": 0.3834
+    },
+    "resolved": false
+  },
+  "proposed_test_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "started_utc": "2026-12-02T11:48:04.964112+00:00",
+  "submission_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "summary": {
+    "behavior": {
+      "first_edit_step": null,
+      "first_green_step": null,
+      "first_write_step": null,
+      "green": false,
+      "path": "tests/test_agent_repro.py",
+      "red": false,
+      "red_nodes": [],
+      "red_step": null,
+      "red_total": 0,
+      "test_sha256": null
+    },
+    "changed_paths": [],
+    "gate_checks": 0,
+    "input_tokens": 85532,
+    "output_tokens": 382,
+    "reflection_count": 0,
+    "seconds": 110.2547,
+    "status": "token_limit",
+    "tokens": 85914,
+    "turns": 15
+  },
+  "trajectory_sha256": "c1262b673c9f57c98b1c017070645438b481ffc3451a040fc105b00c86f22880"
+}

@@ -2,7 +2,7 @@
 
 在同一个历史缺陷上分别运行三套 Coding Agent Harness，观察工具反馈如何改变模型的定位、编辑和交卷行为。模型在本机推理，pytest 在独立的文件系统和网络访问边界内运行。题目来自 Pallets 的 Click 和 Jinja，仓库附带历史数据、标准修复、黄金校验记录、逐轮对话与提交补丁。
 
-[两阶段实验报告](EXPERIMENT_REPORT.md) · [题库索引](corpus/manifest.json) · [第一轮归档](results/reference/analysis.md) · [第二轮配对结果](results/round2/analysis.md)
+[三阶段实验报告](EXPERIMENT_REPORT.md) · [题库索引](corpus/manifest.json) · [第一轮归档](results/reference/analysis.md) · [第二轮配对结果](results/round2/analysis.md) · [第三轮逐题对照](results/round3/analysis.md)
 
 ## 复现
 
@@ -51,6 +51,22 @@
 | 从原始记录重算八组配对指标，写出 `summary.json` 与 `analysis.md` | `./scripts/round2.sh report results/round2` |
 | 重放模型工具调用、逐轮复算输入 token、用同一裁判重新评分 | `BENCH_OFFLINE=1 ./scripts/round2.sh audit results/round2` |
 | 用空补丁与上游修复对照校准裁判，写出 `controls.json` | `BENCH_OFFLINE=1 ./scripts/round2.sh controls results/round2` |
+
+## 第三轮 · 先复现题面，再修改源码
+
+第三轮沿用第二轮的 25 个父版本、Qwen2.5-Coder-14B-Instruct-4bit、贪心解码和 V2-C 的全部基础工具。每题仍限 24 步、累计 96,000 token、单次输出 640 token。逐题对照取自只读归档 `results/round2/coder-v2c/`。需要包含第二轮归档提交 `1324ba5` 的 Git 历史、上文的 Apple Silicon 推理环境和锁定的 14B 模型。
+
+```bash
+./scripts/round3.sh run
+```
+
+默认新实验写入 `results/round3/replications/local/`，缓存齐备时可设置 `BENCH_OFFLINE=1`。按题面生成的测试在父版本上稳定失败后即锁定，允许模型编辑源码。公开门禁同时检查候选源码和同一份自写测试。外部裁判仍只接收源码补丁，独立运行公开冒烟与隐藏回归。每题归档实际写出的测试草稿、轨迹、补丁和裁判结果，空的 `authored_regression.py` 表示没有非空测试文本。中途耗尽预算也会评分。
+
+| 复核正式归档 | 命令 |
+| --- | --- |
+| 重放全部动作和自写测试，逐轮重算输入 token，复判提交 | `BENCH_OFFLINE=1 ./scripts/round3.sh audit results/round3` |
+| 以空补丁、上游修复校准同一个外部裁判 | `BENCH_OFFLINE=1 ./scripts/round3.sh controls results/round3` |
+| 从证据重算 25 对结果 | `./scripts/round3.sh report results/round3` |
 
 ## 读一条实验记录
 

@@ -1,0 +1,65 @@
+{
+  "arm": "coder-v3c",
+  "behavior": {
+    "first_edit_step": null,
+    "first_green_step": null,
+    "first_write_step": 2,
+    "green": false,
+    "path": "tests/test_agent_repro.py",
+    "red": false,
+    "red_nodes": [],
+    "red_step": null,
+    "red_total": 0,
+    "test_sha256": "f5e133fbc14386d591d54c35cd8b3e863e83e6dcc729f6f006bfa2c2a0a0c1f6"
+  },
+  "case": "click-07",
+  "elapsed_seconds": 137.41411570896162,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1,
+        "passed": 1
+      },
+      "output": ".F                                                                       [100%]\n=================================== FAILURES ===================================\n________________________ test_empty_envvar[AUTO_MYPATH] ________________________\ntests/test_options.py:164: in test_empty_envvar\n    assert result.exception is None\nE   assert SystemExit(2) is None\nE    +  where SystemExit(2) = <Result SystemExit(2)>.exception\n=========================== short test summary info ============================\nFAILED tests/test_options.py::test_empty_envvar[AUTO_MYPATH] - assert SystemE...\n1 failed, 1 passed in 0.05s\n",
+      "seconds": 0.3861
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 15
+      },
+      "output": "...............                                                          [100%]\n15 passed in 0.05s\n",
+      "seconds": 0.4199
+    },
+    "resolved": false
+  },
+  "proposed_test_sha256": "f5e133fbc14386d591d54c35cd8b3e863e83e6dcc729f6f006bfa2c2a0a0c1f6",
+  "started_utc": "2026-12-02T11:35:25.600483+00:00",
+  "submission_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "summary": {
+    "behavior": {
+      "first_edit_step": null,
+      "first_green_step": null,
+      "first_write_step": 2,
+      "green": false,
+      "path": "tests/test_agent_repro.py",
+      "red": false,
+      "red_nodes": [],
+      "red_step": null,
+      "red_total": 0,
+      "test_sha256": "f5e133fbc14386d591d54c35cd8b3e863e83e6dcc729f6f006bfa2c2a0a0c1f6"
+    },
+    "changed_paths": [],
+    "gate_checks": 0,
+    "input_tokens": 87855,
+    "output_tokens": 1066,
+    "reflection_count": 7,
+    "seconds": 136.4505,
+    "status": "token_limit",
+    "tokens": 88921,
+    "turns": 21
+  },
+  "trajectory_sha256": "c5bd1c18a6c7f236ca8f5d8f1629ae0e42f5c7c3ca05794fb3686c3f3fa02b0f"
+}

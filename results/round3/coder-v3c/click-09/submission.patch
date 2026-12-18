@@ -1,0 +1,13 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index 9ba738b..b8e5a09 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -1630,7 +1630,7 @@ class MultiCommand(Command):
+                 # for chained groups.
+                 with ctx:
+                     super().invoke(ctx)
+-                    return _process_result([] if self.chain else None)
++                    return _process_result(ctx.invoke(self._result_callback, None, **ctx.params))
+             ctx.fail(_("Missing command."))
+ 
+         # Fetch args back out

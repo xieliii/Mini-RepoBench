@@ -1,0 +1,71 @@
+diff --git a/src/click/core.py b/src/click/core.py
+index c623764..70e55a1 100644
+--- a/src/click/core.py
++++ b/src/click/core.py
+@@ -1072,6 +1072,66 @@ class BaseCommand:
+             try:
+                 with self.make_context(prog_name, args, **extra) as ctx:
+                     rv = self.invoke(ctx)
++                    if not standalone_mode:
++                        return rv
++                    if ctx.invoked_subcommand is None:
++                        ctx.exit()
++                    if not standalone_mode:
++                        return rv
++                    if ctx.invoked_subcommand is None:
++                        ctx.exit()
++                    if not standalone_mode:
++                        return rv
++                    if ctx.invoked_subcommand is None:
++                        ctx.exit()
++                    if not standalone_mode:
++                        return rv
++                    if ctx.invoked_subcommand is None:
++                        ctx.exit()
++                    if not standalone_mode:
++                        return rv
++                    if ctx.invoked_subcommand is None:
++                        ctx.exit()
++                    if not standalone_mode:
++                        return rv
++                    if ctx.invoked_subcommand is None:
++                        ctx.exit()
++                    if not standalone_mode:
++                        return rv
++                    if ctx.invoked_subcommand is None:
++                        ctx.exit()
++                    if not standalone_mode:
++                        return rv
++                    if ctx.invoked_subcommand is None:
++                        ctx.exit()
++                    if not standalone_mode:
++                        return rv
++                    if ctx.invoked_subcommand is None:
++                        ctx.exit()
++                    if not standalone_mode:
++                        return rv
++                    if ctx.invoked_subcommand is None:
++                        ctx.exit()
++                    if not standalone_mode:
++                        return rv
++                    if ctx.invoked_subcommand is None:
++                        ctx.exit()
++                    if not standalone_mode:
++                        return rv
++                    if ctx.invoked_subcommand is None:
++                        ctx.exit()
++                    if not standalone_mode:
++                        return rv
++                    if ctx.invoked_subcommand is None:
++                        ctx.exit()
++                    if not standalone_mode:
++                        return rv
++                    if ctx.invoked_subcommand is None:
++                        ctx.exit()
++                    if not standalone_mode:
++                        return rv
++                    if ctx.invoked_subcommand is None:
++                        ctx.exit()
+                     if not standalone_mode:
+                         return rv
+                     # it's not safe to `ctx.exit(rv)` here!

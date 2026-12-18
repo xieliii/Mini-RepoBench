@@ -1,0 +1,69 @@
+{
+  "arm": "coder-v3c",
+  "behavior": {
+    "first_edit_step": 9,
+    "first_green_step": null,
+    "first_write_step": 4,
+    "green": false,
+    "path": "tests/test_agent_repro.py",
+    "red": true,
+    "red_nodes": [
+      "tests/test_agent_repro.py::test_membership_check"
+    ],
+    "red_step": 7,
+    "red_total": 1,
+    "test_sha256": "b1598361ad0880c13e9a42d72691516d01139eed6b24b53270f81a1b41bc69b5"
+  },
+  "case": "jinja-06",
+  "elapsed_seconds": 129.7264019579743,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 1,
+        "passed": 1
+      },
+      "output": "F.                                                                       [100%]\n=================================== FAILURES ===================================\n_____________________ TestUndefined.test_default_undefined _____________________\ntests/test_api.py:319: in test_default_undefined\n    assert env.from_string(\"{{ 'foo' in missing }}\").render() == \"False\"\nsrc/jinja2/environment.py:1304: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:925: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<template>:1: in top-level template code\n    ???\nE   jinja2.exceptions.UndefinedError: 'missing' is undefined\n=========================== short test summary info ============================\nFAILED tests/test_api.py::TestUndefined::test_default_undefined - jinja2.exce...\n1 failed, 1 passed in 0.05s\n",
+      "seconds": 0.4195
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 12
+      },
+      "output": "............                                                             [100%]\n12 passed in 0.09s\n",
+      "seconds": 0.4985
+    },
+    "resolved": false
+  },
+  "proposed_test_sha256": "b1598361ad0880c13e9a42d72691516d01139eed6b24b53270f81a1b41bc69b5",
+  "started_utc": "2026-12-02T12:01:12.675264+00:00",
+  "submission_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "summary": {
+    "behavior": {
+      "first_edit_step": 9,
+      "first_green_step": null,
+      "first_write_step": 4,
+      "green": false,
+      "path": "tests/test_agent_repro.py",
+      "red": true,
+      "red_nodes": [
+        "tests/test_agent_repro.py::test_membership_check"
+      ],
+      "red_step": 7,
+      "red_total": 1,
+      "test_sha256": "b1598361ad0880c13e9a42d72691516d01139eed6b24b53270f81a1b41bc69b5"
+    },
+    "changed_paths": [],
+    "gate_checks": 9,
+    "input_tokens": 89360,
+    "output_tokens": 825,
+    "reflection_count": 4,
+    "seconds": 128.6681,
+    "status": "token_limit",
+    "tokens": 90185,
+    "turns": 23
+  },
+  "trajectory_sha256": "76ba2b003138b970cb2b29824932c3cd81bad5c8a26acb1f164dadaafa9cd95b"
+}

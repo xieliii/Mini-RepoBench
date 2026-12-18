@@ -1,0 +1,70 @@
+{
+  "arm": "coder-v3c",
+  "behavior": {
+    "first_edit_step": 5,
+    "first_green_step": null,
+    "first_write_step": 3,
+    "green": false,
+    "path": "tests/test_agent_repro.py",
+    "red": true,
+    "red_nodes": [
+      "tests/test_agent_repro.py::test_group_without_subcommand"
+    ],
+    "red_step": 3,
+    "red_total": 1,
+    "test_sha256": "7df2ad8a2070216ebee6e11cce6838c102241aa145279b5c9b42119a766ae6e2"
+  },
+  "case": "click-09",
+  "elapsed_seconds": 125.72733987495303,
+  "group": "C",
+  "judge": {
+    "hidden": {
+      "code": 1,
+      "counts": {
+        "failed": 2
+      },
+      "output": "FF                                                                       [100%]\n=================================== FAILURES ===================================\n___________________ test_no_command_result_callback[False-1] ___________________\ntests/test_chain.py:104: in test_no_command_result_callback\n    assert result.output == expect\nE   AssertionError: assert '' == '1'\nE     - 1\n___________________ test_no_command_result_callback[True-[]] ___________________\ntests/test_chain.py:104: in test_no_command_result_callback\n    assert result.output == expect\nE   AssertionError: assert '' == '[]'\nE     - []\n=========================== short test summary info ============================\nFAILED tests/test_chain.py::test_no_command_result_callback[False-1] - Assert...\nFAILED tests/test_chain.py::test_no_command_result_callback[True-[]] - Assert...\n2 failed in 0.02s\n",
+      "seconds": 0.3169
+    },
+    "public": {
+      "code": 0,
+      "counts": {
+        "passed": 15
+      },
+      "output": "...............                                                          [100%]\n15 passed in 0.05s\n",
+      "seconds": 0.3711
+    },
+    "resolved": false
+  },
+  "proposed_test_sha256": "7df2ad8a2070216ebee6e11cce6838c102241aa145279b5c9b42119a766ae6e2",
+  "started_utc": "2026-12-02T11:39:38.504660+00:00",
+  "submission_sha256": "79b182eb6dedce29807c2a333a9d01578245b5dc03e81d50f9e6c5df82eca3a1",
+  "summary": {
+    "behavior": {
+      "first_edit_step": 5,
+      "first_green_step": null,
+      "first_write_step": 3,
+      "green": false,
+      "path": "tests/test_agent_repro.py",
+      "red": true,
+      "red_nodes": [
+        "tests/test_agent_repro.py::test_group_without_subcommand"
+      ],
+      "red_step": 3,
+      "red_total": 1,
+      "test_sha256": "7df2ad8a2070216ebee6e11cce6838c102241aa145279b5c9b42119a766ae6e2"
+    },
+    "changed_paths": [
+      "src/click/core.py"
+    ],
+    "gate_checks": 8,
+    "input_tokens": 88677,
+    "output_tokens": 719,
+    "reflection_count": 0,
+    "seconds": 124.8686,
+    "status": "token_limit",
+    "tokens": 89396,
+    "turns": 20
+  },
+  "trajectory_sha256": "cb96d6cf75d12f6df484d03308b101b8b00fe8ee33927c697cf89dbfe834f7ea"
+}

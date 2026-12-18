@@ -1,0 +1,1567 @@
+{
+  "archives": {
+    "reference": {
+      "files": 230,
+      "tree": "cae398a73b8c44394d26e4c82c2a76770e799533"
+    },
+    "round2": {
+      "files": 608,
+      "tree": "efce81a61f9807ec93868802a0f6ac937bc2012f"
+    }
+  },
+  "arm": "coder-v3c",
+  "baseline_arm": "coder-v2c",
+  "baseline_audit_sha256": "c317d2b70518d0a85775b06c774997d40dd85e789977526dfd3227ed97963ed3",
+  "baseline_requests_retokenized": 349,
+  "baseline_submissions_rejudged": 25,
+  "baseline_traces_replayed": 25,
+  "cases": [
+    {
+      "baseline_replay": {
+        "case": "click-01",
+        "passed": true,
+        "requests": 22,
+        "resolved": false,
+        "result_sha256": "18cb6e3114a40c23ec45e82c149e719bf4497ff6c45d5dde6913424e39034f6d"
+      },
+      "case": "click-01",
+      "own_test": {
+        "baseline_patch": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_custom_help_option_precedence ______________________\nsrc/click/core.py:1084: in main\n    ctx.exit()\nsrc/click/core.py:691: in exit\n    raise Exit(code)\nE   click.exceptions.Exit: 0\n\nDuring handling of the above exception, another exception occurred:\ntests/test_agent_repro.py:13: in test_custom_help_option_precedence\n    result = cli(['--custom-help', '--other-option', 'value'])\nsrc/click/core.py:1153: in __call__\n    return self.main(*args, **kwargs)\nsrc/click/core.py:1102: in main\n    sys.exit(e.exit_code)\nE   SystemExit: 0\n----------------------------- Captured stdout call -----------------------------\nCustom help triggered\nOther option value: value\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_custom_help_option_precedence - System...\n1 failed in 0.04s\n",
+            "seconds": 0.3725
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_custom_help_option_precedence ______________________\nsrc/click/core.py:1084: in main\n    ctx.exit()\nsrc/click/core.py:691: in exit\n    raise Exit(code)\nE   click.exceptions.Exit: 0\n\nDuring handling of the above exception, another exception occurred:\ntests/test_agent_repro.py:13: in test_custom_help_option_precedence\n    result = cli(['--custom-help', '--other-option', 'value'])\nsrc/click/core.py:1153: in __call__\n    return self.main(*args, **kwargs)\nsrc/click/core.py:1102: in main\n    sys.exit(e.exit_code)\nE   SystemExit: 0\n----------------------------- Captured stdout call -----------------------------\nCustom help triggered\nOther option value: value\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_custom_help_option_precedence - System...\n1 failed in 0.04s\n",
+            "seconds": 0.3184
+          }
+        ],
+        "candidate": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_custom_help_option_precedence ______________________\nsrc/click/core.py:1078: in main\n    ctx.exit()\nsrc/click/core.py:691: in exit\n    raise Exit(code)\nE   click.exceptions.Exit: 0\n\nDuring handling of the above exception, another exception occurred:\ntests/test_agent_repro.py:13: in test_custom_help_option_precedence\n    result = cli(['--custom-help', '--other-option', 'value'])\nsrc/click/core.py:1213: in __call__\n    return self.main(*args, **kwargs)\nsrc/click/core.py:1162: in main\n    sys.exit(e.exit_code)\nE   SystemExit: 0\n----------------------------- Captured stdout call -----------------------------\nCustom help triggered\nOther option value: value\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_custom_help_option_precedence - System...\n1 failed in 0.04s\n",
+            "seconds": 0.3738
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_custom_help_option_precedence ______________________\nsrc/click/core.py:1078: in main\n    ctx.exit()\nsrc/click/core.py:691: in exit\n    raise Exit(code)\nE   click.exceptions.Exit: 0\n\nDuring handling of the above exception, another exception occurred:\ntests/test_agent_repro.py:13: in test_custom_help_option_precedence\n    result = cli(['--custom-help', '--other-option', 'value'])\nsrc/click/core.py:1213: in __call__\n    return self.main(*args, **kwargs)\nsrc/click/core.py:1162: in main\n    sys.exit(e.exit_code)\nE   SystemExit: 0\n----------------------------- Captured stdout call -----------------------------\nCustom help triggered\nOther option value: value\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_custom_help_option_precedence - System...\n1 failed in 0.04s\n",
+            "seconds": 0.3537
+          }
+        ],
+        "locked": true,
+        "oracle": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_custom_help_option_precedence ______________________\nsrc/click/core.py:1092: in main\n    ctx.exit()\nsrc/click/core.py:699: in exit\n    raise Exit(code)\nE   click.exceptions.Exit: 0\n\nDuring handling of the above exception, another exception occurred:\ntests/test_agent_repro.py:13: in test_custom_help_option_precedence\n    result = cli(['--custom-help', '--other-option', 'value'])\nsrc/click/core.py:1161: in __call__\n    return self.main(*args, **kwargs)\nsrc/click/core.py:1110: in main\n    sys.exit(e.exit_code)\nE   SystemExit: 0\n----------------------------- Captured stdout call -----------------------------\nCustom help triggered\nOther option value: value\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_custom_help_option_precedence - System...\n1 failed in 0.04s\n",
+            "seconds": 0.3728
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_custom_help_option_precedence ______________________\nsrc/click/core.py:1092: in main\n    ctx.exit()\nsrc/click/core.py:699: in exit\n    raise Exit(code)\nE   click.exceptions.Exit: 0\n\nDuring handling of the above exception, another exception occurred:\ntests/test_agent_repro.py:13: in test_custom_help_option_precedence\n    result = cli(['--custom-help', '--other-option', 'value'])\nsrc/click/core.py:1161: in __call__\n    return self.main(*args, **kwargs)\nsrc/click/core.py:1110: in main\n    sys.exit(e.exit_code)\nE   SystemExit: 0\n----------------------------- Captured stdout call -----------------------------\nCustom help triggered\nOther option value: value\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_custom_help_option_precedence - System...\n1 failed in 0.04s\n",
+            "seconds": 0.3182
+          }
+        ],
+        "parent": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_custom_help_option_precedence ______________________\nsrc/click/core.py:1084: in main\n    ctx.exit()\nsrc/click/core.py:691: in exit\n    raise Exit(code)\nE   click.exceptions.Exit: 0\n\nDuring handling of the above exception, another exception occurred:\ntests/test_agent_repro.py:13: in test_custom_help_option_precedence\n    result = cli(['--custom-help', '--other-option', 'value'])\nsrc/click/core.py:1153: in __call__\n    return self.main(*args, **kwargs)\nsrc/click/core.py:1102: in main\n    sys.exit(e.exit_code)\nE   SystemExit: 0\n----------------------------- Captured stdout call -----------------------------\nCustom help triggered\nOther option value: value\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_custom_help_option_precedence - System...\n1 failed in 0.04s\n",
+            "seconds": 0.3718
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_custom_help_option_precedence ______________________\nsrc/click/core.py:1084: in main\n    ctx.exit()\nsrc/click/core.py:691: in exit\n    raise Exit(code)\nE   click.exceptions.Exit: 0\n\nDuring handling of the above exception, another exception occurred:\ntests/test_agent_repro.py:13: in test_custom_help_option_precedence\n    result = cli(['--custom-help', '--other-option', 'value'])\nsrc/click/core.py:1153: in __call__\n    return self.main(*args, **kwargs)\nsrc/click/core.py:1102: in main\n    sys.exit(e.exit_code)\nE   SystemExit: 0\n----------------------------- Captured stdout call -----------------------------\nCustom help triggered\nOther option value: value\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_custom_help_option_precedence - System...\n1 failed in 0.04s\n",
+            "seconds": 0.3673
+          }
+        ],
+        "stable_candidate_green": false,
+        "stable_oracle_green": false,
+        "stable_parent_red": true,
+        "v2_patch_failure_nodes": [
+          "tests/test_agent_repro.py::test_custom_help_option_precedence"
+        ],
+        "v2_patch_outcome": "stable_behavior_failure"
+      },
+      "passed": true,
+      "requests": 17,
+      "resolved": false,
+      "result_sha256": "51cb80501884c061ad5845ecc8438243d1eb793ea8a940d800cdf84fac182d71"
+    },
+    {
+      "baseline_replay": {
+        "case": "click-02",
+        "passed": true,
+        "requests": 24,
+        "resolved": false,
+        "result_sha256": "78dbbe79361e055e9b507e03d2e3a197e5edf44887cf35aaaf879d7118abbe91"
+      },
+      "case": "click-02",
+      "own_test": {
+        "baseline_patch": [],
+        "candidate": [],
+        "locked": false,
+        "oracle": [],
+        "parent": [],
+        "stable_candidate_green": false,
+        "stable_oracle_green": false,
+        "stable_parent_red": false,
+        "v2_patch_failure_nodes": [],
+        "v2_patch_outcome": "unmeasured"
+      },
+      "passed": true,
+      "requests": 23,
+      "resolved": false,
+      "result_sha256": "532e1736009c7c763adc65721a0c82ceadcff51494d0d47ce76a11f6264391a1"
+    },
+    {
+      "baseline_replay": {
+        "case": "click-03",
+        "passed": true,
+        "requests": 3,
+        "resolved": false,
+        "result_sha256": "b18808a647637cde47e2ceb9baa0e65e587d7abe2c025eefd47c2dd8441bd5cf"
+      },
+      "case": "click-03",
+      "own_test": {
+        "baseline_patch": [],
+        "candidate": [],
+        "locked": false,
+        "oracle": [],
+        "parent": [],
+        "stable_candidate_green": false,
+        "stable_oracle_green": false,
+        "stable_parent_red": false,
+        "v2_patch_failure_nodes": [],
+        "v2_patch_outcome": "unmeasured"
+      },
+      "passed": true,
+      "requests": 24,
+      "resolved": false,
+      "result_sha256": "a96602215b13e6be9fa34f4b1790d9d2d2b1e490d51edf633c159e66182a1e7f"
+    },
+    {
+      "baseline_replay": {
+        "case": "click-04",
+        "passed": true,
+        "requests": 24,
+        "resolved": false,
+        "result_sha256": "b83af6c273302d09e7fee25a5864b4b4e36764118b24baa140afbb51c5bded78"
+      },
+      "case": "click-04",
+      "own_test": {
+        "baseline_patch": [
+          {
+            "code": 4,
+            "counts": {},
+            "output": "/Users/shirley/Documents/ChatGPT/开源/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: SyntaxError: unmatched ')' (exceptions.py, line 125) (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:3: in <module>\n    from click.testing import CliRunner\nsrc/click/__init__.py:8: in <module>\n    from .core import Argument as Argument\nsrc/click/core.py:16: in <module>\n    from . import types\nsrc/click/types.py:11: in <module>\n    from .exceptions import BadParameter\nE     File \"src/click/exceptions.py\", line 125\nE       )\nE       ^\nE   SyntaxError: unmatched ')'\n",
+            "seconds": 0.3048
+          },
+          {
+            "code": 4,
+            "counts": {},
+            "output": "/Users/shirley/Documents/ChatGPT/开源/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: SyntaxError: unmatched ')' (exceptions.py, line 125) (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:3: in <module>\n    from click.testing import CliRunner\nsrc/click/__init__.py:8: in <module>\n    from .core import Argument as Argument\nsrc/click/core.py:16: in <module>\n    from . import types\nsrc/click/types.py:11: in <module>\n    from .exceptions import BadParameter\nE     File \"src/click/exceptions.py\", line 125\nE       )\nE       ^\nE   SyntaxError: unmatched ')'\n",
+            "seconds": 0.3229
+          }
+        ],
+        "candidate": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________ test_invalid_path_single_line _________________________\nsrc/click/core.py:1084: in main\n    ctx.exit()\nsrc/click/core.py:691: in exit\n    raise Exit(code)\nE   click.exceptions.Exit: 0\n\nDuring handling of the above exception, another exception occurred:\ntests/test_agent_repro.py:11: in test_invalid_path_single_line\n    cli(['invalid/path'])\nsrc/click/core.py:1154: in __call__\n    return self.main(*args, **kwargs)\nsrc/click/core.py:1103: in main\n    sys.exit(e.exit_code)\nE   SystemExit: 0\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_invalid_path_single_line - SystemExit: 0\n1 failed in 0.04s\n",
+            "seconds": 0.3641
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________ test_invalid_path_single_line _________________________\nsrc/click/core.py:1084: in main\n    ctx.exit()\nsrc/click/core.py:691: in exit\n    raise Exit(code)\nE   click.exceptions.Exit: 0\n\nDuring handling of the above exception, another exception occurred:\ntests/test_agent_repro.py:11: in test_invalid_path_single_line\n    cli(['invalid/path'])\nsrc/click/core.py:1154: in __call__\n    return self.main(*args, **kwargs)\nsrc/click/core.py:1103: in main\n    sys.exit(e.exit_code)\nE   SystemExit: 0\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_invalid_path_single_line - SystemExit: 0\n1 failed in 0.04s\n",
+            "seconds": 0.3708
+          }
+        ],
+        "locked": true,
+        "oracle": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________ test_invalid_path_single_line _________________________\nsrc/click/core.py:1084: in main\n    ctx.exit()\nsrc/click/core.py:691: in exit\n    raise Exit(code)\nE   click.exceptions.Exit: 0\n\nDuring handling of the above exception, another exception occurred:\ntests/test_agent_repro.py:11: in test_invalid_path_single_line\n    cli(['invalid/path'])\nsrc/click/core.py:1153: in __call__\n    return self.main(*args, **kwargs)\nsrc/click/core.py:1102: in main\n    sys.exit(e.exit_code)\nE   SystemExit: 0\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_invalid_path_single_line - SystemExit: 0\n1 failed in 0.04s\n",
+            "seconds": 0.3706
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________ test_invalid_path_single_line _________________________\nsrc/click/core.py:1084: in main\n    ctx.exit()\nsrc/click/core.py:691: in exit\n    raise Exit(code)\nE   click.exceptions.Exit: 0\n\nDuring handling of the above exception, another exception occurred:\ntests/test_agent_repro.py:11: in test_invalid_path_single_line\n    cli(['invalid/path'])\nsrc/click/core.py:1153: in __call__\n    return self.main(*args, **kwargs)\nsrc/click/core.py:1102: in main\n    sys.exit(e.exit_code)\nE   SystemExit: 0\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_invalid_path_single_line - SystemExit: 0\n1 failed in 0.04s\n",
+            "seconds": 0.3195
+          }
+        ],
+        "parent": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________ test_invalid_path_single_line _________________________\nsrc/click/core.py:1084: in main\n    ctx.exit()\nsrc/click/core.py:691: in exit\n    raise Exit(code)\nE   click.exceptions.Exit: 0\n\nDuring handling of the above exception, another exception occurred:\ntests/test_agent_repro.py:11: in test_invalid_path_single_line\n    cli(['invalid/path'])\nsrc/click/core.py:1153: in __call__\n    return self.main(*args, **kwargs)\nsrc/click/core.py:1102: in main\n    sys.exit(e.exit_code)\nE   SystemExit: 0\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_invalid_path_single_line - SystemExit: 0\n1 failed in 0.04s\n",
+            "seconds": 0.3601
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________ test_invalid_path_single_line _________________________\nsrc/click/core.py:1084: in main\n    ctx.exit()\nsrc/click/core.py:691: in exit\n    raise Exit(code)\nE   click.exceptions.Exit: 0\n\nDuring handling of the above exception, another exception occurred:\ntests/test_agent_repro.py:11: in test_invalid_path_single_line\n    cli(['invalid/path'])\nsrc/click/core.py:1153: in __call__\n    return self.main(*args, **kwargs)\nsrc/click/core.py:1102: in main\n    sys.exit(e.exit_code)\nE   SystemExit: 0\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_invalid_path_single_line - SystemExit: 0\n1 failed in 0.04s\n",
+            "seconds": 0.3241
+          }
+        ],
+        "stable_candidate_green": false,
+        "stable_oracle_green": false,
+        "stable_parent_red": true,
+        "v2_patch_failure_nodes": [],
+        "v2_patch_outcome": "inconclusive"
+      },
+      "passed": true,
+      "requests": 22,
+      "resolved": false,
+      "result_sha256": "e4152d1fcc6a7a1b772eaa678d1bb15bf07a5b68042b63e9d5a9ef1c51b86b3e"
+    },
+    {
+      "baseline_replay": {
+        "case": "click-05",
+        "passed": true,
+        "requests": 24,
+        "resolved": false,
+        "result_sha256": "dbd0c695be9393639b2fba8d18f1774698018a8cd9cb9ef965b9e102839f6cb0"
+      },
+      "case": "click-05",
+      "own_test": {
+        "baseline_patch": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_abort_exception_context _________________________\ntests/test_agent_repro.py:11: in test_abort_exception_context\n    result = click.testing.CliRunner().invoke(cli, [], catch_exceptions=True)\nE   Failed: DID NOT RAISE <class 'click.exceptions.Abort'>\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_abort_exception_context - Failed: DID ...\n1 failed in 0.01s\n",
+            "seconds": 0.3127
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_abort_exception_context _________________________\ntests/test_agent_repro.py:11: in test_abort_exception_context\n    result = click.testing.CliRunner().invoke(cli, [], catch_exceptions=True)\nE   Failed: DID NOT RAISE <class 'click.exceptions.Abort'>\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_abort_exception_context - Failed: DID ...\n1 failed in 0.01s\n",
+            "seconds": 0.317
+          }
+        ],
+        "candidate": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_abort_exception_context _________________________\ntests/test_agent_repro.py:11: in test_abort_exception_context\n    result = click.testing.CliRunner().invoke(cli, [], catch_exceptions=True)\nE   Failed: DID NOT RAISE <class 'click.exceptions.Abort'>\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_abort_exception_context - Failed: DID ...\n1 failed in 0.01s\n",
+            "seconds": 0.3161
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_abort_exception_context _________________________\ntests/test_agent_repro.py:11: in test_abort_exception_context\n    result = click.testing.CliRunner().invoke(cli, [], catch_exceptions=True)\nE   Failed: DID NOT RAISE <class 'click.exceptions.Abort'>\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_abort_exception_context - Failed: DID ...\n1 failed in 0.01s\n",
+            "seconds": 0.3116
+          }
+        ],
+        "locked": true,
+        "oracle": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_abort_exception_context _________________________\ntests/test_agent_repro.py:11: in test_abort_exception_context\n    result = click.testing.CliRunner().invoke(cli, [], catch_exceptions=True)\nE   Failed: DID NOT RAISE <class 'click.exceptions.Abort'>\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_abort_exception_context - Failed: DID ...\n1 failed in 0.01s\n",
+            "seconds": 0.3132
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_abort_exception_context _________________________\ntests/test_agent_repro.py:11: in test_abort_exception_context\n    result = click.testing.CliRunner().invoke(cli, [], catch_exceptions=True)\nE   Failed: DID NOT RAISE <class 'click.exceptions.Abort'>\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_abort_exception_context - Failed: DID ...\n1 failed in 0.01s\n",
+            "seconds": 0.312
+          }
+        ],
+        "parent": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_abort_exception_context _________________________\ntests/test_agent_repro.py:11: in test_abort_exception_context\n    result = click.testing.CliRunner().invoke(cli, [], catch_exceptions=True)\nE   Failed: DID NOT RAISE <class 'click.exceptions.Abort'>\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_abort_exception_context - Failed: DID ...\n1 failed in 0.01s\n",
+            "seconds": 0.326
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_abort_exception_context _________________________\ntests/test_agent_repro.py:11: in test_abort_exception_context\n    result = click.testing.CliRunner().invoke(cli, [], catch_exceptions=True)\nE   Failed: DID NOT RAISE <class 'click.exceptions.Abort'>\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_abort_exception_context - Failed: DID ...\n1 failed in 0.01s\n",
+            "seconds": 0.3212
+          }
+        ],
+        "stable_candidate_green": false,
+        "stable_oracle_green": false,
+        "stable_parent_red": true,
+        "v2_patch_failure_nodes": [
+          "tests/test_agent_repro.py::test_abort_exception_context"
+        ],
+        "v2_patch_outcome": "stable_behavior_failure"
+      },
+      "passed": true,
+      "requests": 24,
+      "resolved": false,
+      "result_sha256": "671213f57640d1ca073b6428be687df942143ed3e8276e7030d5e859bd807a03"
+    },
+    {
+      "baseline_replay": {
+        "case": "click-06",
+        "passed": true,
+        "requests": 3,
+        "resolved": false,
+        "result_sha256": "d1760d90d5958a60e92aec97a5b04438d12e6707c76674904d057032976e0b48"
+      },
+      "case": "click-06",
+      "own_test": {
+        "baseline_patch": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_command_help_with_empty_text _______________________\ntests/test_agent_repro.py:15: in test_command_help_with_empty_text\n    assert '\\n\\n' not in result.output\nE   AssertionError: assert '\\n\\n' not in 'Usage: my-c... and exit.\\n'\nE     '\\n\\n' is contained here:\nE       Usage: my-command [OPTIONS]\nE       \nE         This is a command with empty help text.\nE       \nE       Options:\nE         --help  Show this message and exit.\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_command_help_with_empty_text - Asserti...\n1 failed in 0.01s\n",
+            "seconds": 0.3073
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_command_help_with_empty_text _______________________\ntests/test_agent_repro.py:15: in test_command_help_with_empty_text\n    assert '\\n\\n' not in result.output\nE   AssertionError: assert '\\n\\n' not in 'Usage: my-c... and exit.\\n'\nE     '\\n\\n' is contained here:\nE       Usage: my-command [OPTIONS]\nE       \nE         This is a command with empty help text.\nE       \nE       Options:\nE         --help  Show this message and exit.\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_command_help_with_empty_text - Asserti...\n1 failed in 0.01s\n",
+            "seconds": 0.3054
+          }
+        ],
+        "candidate": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_command_help_with_empty_text _______________________\ntests/test_agent_repro.py:15: in test_command_help_with_empty_text\n    assert '\\n\\n' not in result.output\nE   AssertionError: assert '\\n\\n' not in 'Usage: my-c... and exit.\\n'\nE     '\\n\\n' is contained here:\nE       Usage: my-command [OPTIONS]\nE       \nE         This is a command with empty help text.\nE       \nE       Options:\nE         --help  Show this message and exit.\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_command_help_with_empty_text - Asserti...\n1 failed in 0.01s\n",
+            "seconds": 0.3093
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_command_help_with_empty_text _______________________\ntests/test_agent_repro.py:15: in test_command_help_with_empty_text\n    assert '\\n\\n' not in result.output\nE   AssertionError: assert '\\n\\n' not in 'Usage: my-c... and exit.\\n'\nE     '\\n\\n' is contained here:\nE       Usage: my-command [OPTIONS]\nE       \nE         This is a command with empty help text.\nE       \nE       Options:\nE         --help  Show this message and exit.\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_command_help_with_empty_text - Asserti...\n1 failed in 0.01s\n",
+            "seconds": 0.3191
+          }
+        ],
+        "locked": true,
+        "oracle": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_command_help_with_empty_text _______________________\ntests/test_agent_repro.py:15: in test_command_help_with_empty_text\n    assert '\\n\\n' not in result.output\nE   AssertionError: assert '\\n\\n' not in 'Usage: my-c... and exit.\\n'\nE     '\\n\\n' is contained here:\nE       Usage: my-command [OPTIONS]\nE       \nE         This is a command with empty help text.\nE       \nE       Options:\nE         --help  Show this message and exit.\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_command_help_with_empty_text - Asserti...\n1 failed in 0.01s\n",
+            "seconds": 0.3073
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_command_help_with_empty_text _______________________\ntests/test_agent_repro.py:15: in test_command_help_with_empty_text\n    assert '\\n\\n' not in result.output\nE   AssertionError: assert '\\n\\n' not in 'Usage: my-c... and exit.\\n'\nE     '\\n\\n' is contained here:\nE       Usage: my-command [OPTIONS]\nE       \nE         This is a command with empty help text.\nE       \nE       Options:\nE         --help  Show this message and exit.\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_command_help_with_empty_text - Asserti...\n1 failed in 0.01s\n",
+            "seconds": 0.3003
+          }
+        ],
+        "parent": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_command_help_with_empty_text _______________________\ntests/test_agent_repro.py:15: in test_command_help_with_empty_text\n    assert '\\n\\n' not in result.output\nE   AssertionError: assert '\\n\\n' not in 'Usage: my-c... and exit.\\n'\nE     '\\n\\n' is contained here:\nE       Usage: my-command [OPTIONS]\nE       \nE         This is a command with empty help text.\nE       \nE       Options:\nE         --help  Show this message and exit.\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_command_help_with_empty_text - Asserti...\n1 failed in 0.01s\n",
+            "seconds": 0.3138
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________ test_command_help_with_empty_text _______________________\ntests/test_agent_repro.py:15: in test_command_help_with_empty_text\n    assert '\\n\\n' not in result.output\nE   AssertionError: assert '\\n\\n' not in 'Usage: my-c... and exit.\\n'\nE     '\\n\\n' is contained here:\nE       Usage: my-command [OPTIONS]\nE       \nE         This is a command with empty help text.\nE       \nE       Options:\nE         --help  Show this message and exit.\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_command_help_with_empty_text - Asserti...\n1 failed in 0.01s\n",
+            "seconds": 0.3079
+          }
+        ],
+        "stable_candidate_green": false,
+        "stable_oracle_green": false,
+        "stable_parent_red": true,
+        "v2_patch_failure_nodes": [
+          "tests/test_agent_repro.py::test_command_help_with_empty_text"
+        ],
+        "v2_patch_outcome": "stable_behavior_failure"
+      },
+      "passed": true,
+      "requests": 24,
+      "resolved": false,
+      "result_sha256": "6a41e3294c8f14f22651322a1f78201ea3e7fee2e97fd2f5818515b297346522"
+    },
+    {
+      "baseline_replay": {
+        "case": "click-07",
+        "passed": true,
+        "requests": 6,
+        "resolved": false,
+        "result_sha256": "540516165e70381980bc1285c9b09cc555365584dfba8159a6157164234d76be"
+      },
+      "case": "click-07",
+      "own_test": {
+        "baseline_patch": [],
+        "candidate": [],
+        "locked": false,
+        "oracle": [],
+        "parent": [],
+        "stable_candidate_green": false,
+        "stable_oracle_green": false,
+        "stable_parent_red": false,
+        "v2_patch_failure_nodes": [],
+        "v2_patch_outcome": "unmeasured"
+      },
+      "passed": true,
+      "requests": 21,
+      "resolved": false,
+      "result_sha256": "55e37e13d756fa17967be49b5ae2a72fbed33fd3f496987f527d0611c6a046d7"
+    },
+    {
+      "baseline_replay": {
+        "case": "click-08",
+        "passed": true,
+        "requests": 20,
+        "resolved": false,
+        "result_sha256": "674df3936d4e589e3788b8028b40562c37fabe78ba1a9b6a8c9ca21d8c6d0b4b"
+      },
+      "case": "click-08",
+      "own_test": {
+        "baseline_patch": [],
+        "candidate": [],
+        "locked": false,
+        "oracle": [],
+        "parent": [],
+        "stable_candidate_green": false,
+        "stable_oracle_green": false,
+        "stable_parent_red": false,
+        "v2_patch_failure_nodes": [],
+        "v2_patch_outcome": "unmeasured"
+      },
+      "passed": true,
+      "requests": 24,
+      "resolved": false,
+      "result_sha256": "cf48a6ffd99bd6b6913a515783aaed61b380a1a126463cc597546347b5723dc4"
+    },
+    {
+      "baseline_replay": {
+        "case": "click-09",
+        "passed": true,
+        "requests": 4,
+        "resolved": false,
+        "result_sha256": "bd5c420ccaa3dfa0155461ee3bfdbf76d8cdcd43ae6ff2529c15122837e677ea"
+      },
+      "case": "click-09",
+      "own_test": {
+        "baseline_patch": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________ test_group_without_subcommand _________________________\ntests/test_agent_repro.py:16: in test_group_without_subcommand\n    assert result.exit_code == 0\nE   assert 2 == 0\nE    +  where 2 = <Result SystemExit(2)>.exit_code\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_group_without_subcommand - assert 2 == 0\n1 failed in 0.01s\n",
+            "seconds": 0.3185
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________ test_group_without_subcommand _________________________\ntests/test_agent_repro.py:16: in test_group_without_subcommand\n    assert result.exit_code == 0\nE   assert 2 == 0\nE    +  where 2 = <Result SystemExit(2)>.exit_code\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_group_without_subcommand - assert 2 == 0\n1 failed in 0.01s\n",
+            "seconds": 0.325
+          }
+        ],
+        "candidate": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________ test_group_without_subcommand _________________________\ntests/test_agent_repro.py:16: in test_group_without_subcommand\n    assert result.exit_code == 0\nE   assert 2 == 0\nE    +  where 2 = <Result SystemExit(2)>.exit_code\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_group_without_subcommand - assert 2 == 0\n1 failed in 0.01s\n",
+            "seconds": 0.3605
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________ test_group_without_subcommand _________________________\ntests/test_agent_repro.py:16: in test_group_without_subcommand\n    assert result.exit_code == 0\nE   assert 2 == 0\nE    +  where 2 = <Result SystemExit(2)>.exit_code\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_group_without_subcommand - assert 2 == 0\n1 failed in 0.01s\n",
+            "seconds": 0.3201
+          }
+        ],
+        "locked": true,
+        "oracle": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________ test_group_without_subcommand _________________________\ntests/test_agent_repro.py:16: in test_group_without_subcommand\n    assert result.exit_code == 0\nE   assert 2 == 0\nE    +  where 2 = <Result SystemExit(2)>.exit_code\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_group_without_subcommand - assert 2 == 0\n1 failed in 0.01s\n",
+            "seconds": 0.3139
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________ test_group_without_subcommand _________________________\ntests/test_agent_repro.py:16: in test_group_without_subcommand\n    assert result.exit_code == 0\nE   assert 2 == 0\nE    +  where 2 = <Result SystemExit(2)>.exit_code\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_group_without_subcommand - assert 2 == 0\n1 failed in 0.01s\n",
+            "seconds": 0.3253
+          }
+        ],
+        "parent": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________ test_group_without_subcommand _________________________\ntests/test_agent_repro.py:16: in test_group_without_subcommand\n    assert result.exit_code == 0\nE   assert 2 == 0\nE    +  where 2 = <Result SystemExit(2)>.exit_code\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_group_without_subcommand - assert 2 == 0\n1 failed in 0.01s\n",
+            "seconds": 0.3087
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________ test_group_without_subcommand _________________________\ntests/test_agent_repro.py:16: in test_group_without_subcommand\n    assert result.exit_code == 0\nE   assert 2 == 0\nE    +  where 2 = <Result SystemExit(2)>.exit_code\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_group_without_subcommand - assert 2 == 0\n1 failed in 0.02s\n",
+            "seconds": 0.3558
+          }
+        ],
+        "stable_candidate_green": false,
+        "stable_oracle_green": false,
+        "stable_parent_red": true,
+        "v2_patch_failure_nodes": [
+          "tests/test_agent_repro.py::test_group_without_subcommand"
+        ],
+        "v2_patch_outcome": "stable_behavior_failure"
+      },
+      "passed": true,
+      "requests": 20,
+      "resolved": false,
+      "result_sha256": "3a1de53c2c34fc289a22d20afafe1597b8ce19d5514dc18e8d73fa362b5f32ba"
+    },
+    {
+      "baseline_replay": {
+        "case": "click-10",
+        "passed": true,
+        "requests": 4,
+        "resolved": false,
+        "result_sha256": "f928e98cbeaa8f4bfe83b1b6cbffd378fcd8531aea281ee28a04e26f0d88efb8"
+      },
+      "case": "click-10",
+      "own_test": {
+        "baseline_patch": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________________ test_required_flag ______________________________\nsrc/click/parser.py:514: in _process_opts\n    self._match_long_opt(norm_long_opt, explicit_value, state)\nsrc/click/parser.py:398: in _match_long_opt\n    raise NoSuchOption(opt, possibilities=possibilities, ctx=self.ctx)\nE   click.exceptions.NoSuchOption: No such option: -c\n\nDuring handling of the above exception, another exception occurred:\nsrc/click/core.py:1052: in main\n    with self.make_context(prog_name, args, **extra) as ctx:\nsrc/click/core.py:918: in make_context\n    self.parse_args(ctx, args)\nsrc/click/core.py:1384: in parse_args\n    opts, args, param_order = parser.parse_args(args=args)\nsrc/click/parser.py:337: in parse_args\n    self._process_args_for_options(state)\nsrc/click/parser.py:364: in _process_args_for_options\n    self._process_opts(arg, state)\nsrc/click/parser.py:523: in _process_opts\n    self._match_short_opt(arg, state)\nsrc/click/parser.py:436: in _match_short_opt\n    raise NoSuchOption(opt, ctx=self.ctx)\nE   click.exceptions.NoSuchOption: No such option: -c\n\nDuring handling of the above exception, another exception occurred:\ntests/test_agent_repro.py:11: in test_required_flag\n    cli()\nsrc/click/core.py:1128: in __call__\n    return self.main(*args, **kwargs)\nsrc/click/core.py:1071: in main\n    sys.exit(e.exit_code)\nE   SystemExit: 2\n----------------------------- Captured stderr call -----------------------------\nUsage: python -m pytest [OPTIONS]\nTry 'python -m pytest --help' for help.\n\nError: No such option: -c\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_required_flag - SystemExit: 2\n1 failed in 0.05s\n",
+            "seconds": 0.3587
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________________ test_required_flag ______________________________\nsrc/click/parser.py:514: in _process_opts\n    self._match_long_opt(norm_long_opt, explicit_value, state)\nsrc/click/parser.py:398: in _match_long_opt\n    raise NoSuchOption(opt, possibilities=possibilities, ctx=self.ctx)\nE   click.exceptions.NoSuchOption: No such option: -c\n\nDuring handling of the above exception, another exception occurred:\nsrc/click/core.py:1052: in main\n    with self.make_context(prog_name, args, **extra) as ctx:\nsrc/click/core.py:918: in make_context\n    self.parse_args(ctx, args)\nsrc/click/core.py:1384: in parse_args\n    opts, args, param_order = parser.parse_args(args=args)\nsrc/click/parser.py:337: in parse_args\n    self._process_args_for_options(state)\nsrc/click/parser.py:364: in _process_args_for_options\n    self._process_opts(arg, state)\nsrc/click/parser.py:523: in _process_opts\n    self._match_short_opt(arg, state)\nsrc/click/parser.py:436: in _match_short_opt\n    raise NoSuchOption(opt, ctx=self.ctx)\nE   click.exceptions.NoSuchOption: No such option: -c\n\nDuring handling of the above exception, another exception occurred:\ntests/test_agent_repro.py:11: in test_required_flag\n    cli()\nsrc/click/core.py:1128: in __call__\n    return self.main(*args, **kwargs)\nsrc/click/core.py:1071: in main\n    sys.exit(e.exit_code)\nE   SystemExit: 2\n----------------------------- Captured stderr call -----------------------------\nUsage: python -m pytest [OPTIONS]\nTry 'python -m pytest --help' for help.\n\nError: No such option: -c\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_required_flag - SystemExit: 2\n1 failed in 0.05s\n",
+            "seconds": 0.3801
+          }
+        ],
+        "candidate": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________________ test_required_flag ______________________________\nsrc/click/parser.py:514: in _process_opts\n    self._match_long_opt(norm_long_opt, explicit_value, state)\nsrc/click/parser.py:398: in _match_long_opt\n    raise NoSuchOption(opt, possibilities=possibilities, ctx=self.ctx)\nE   click.exceptions.NoSuchOption: No such option: -c\n\nDuring handling of the above exception, another exception occurred:\nsrc/click/core.py:1052: in main\n    with self.make_context(prog_name, args, **extra) as ctx:\nsrc/click/core.py:918: in make_context\n    self.parse_args(ctx, args)\nsrc/click/core.py:1384: in parse_args\n    opts, args, param_order = parser.parse_args(args=args)\nsrc/click/parser.py:337: in parse_args\n    self._process_args_for_options(state)\nsrc/click/parser.py:364: in _process_args_for_options\n    self._process_opts(arg, state)\nsrc/click/parser.py:523: in _process_opts\n    self._match_short_opt(arg, state)\nsrc/click/parser.py:436: in _match_short_opt\n    raise NoSuchOption(opt, ctx=self.ctx)\nE   click.exceptions.NoSuchOption: No such option: -c\n\nDuring handling of the above exception, another exception occurred:\ntests/test_agent_repro.py:11: in test_required_flag\n    cli()\nsrc/click/core.py:1128: in __call__\n    return self.main(*args, **kwargs)\nsrc/click/core.py:1071: in main\n    sys.exit(e.exit_code)\nE   SystemExit: 2\n----------------------------- Captured stderr call -----------------------------\nUsage: python -m pytest [OPTIONS]\nTry 'python -m pytest --help' for help.\n\nError: No such option: -c\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_required_flag - SystemExit: 2\n1 failed in 0.05s\n",
+            "seconds": 0.3723
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________________ test_required_flag ______________________________\nsrc/click/parser.py:514: in _process_opts\n    self._match_long_opt(norm_long_opt, explicit_value, state)\nsrc/click/parser.py:398: in _match_long_opt\n    raise NoSuchOption(opt, possibilities=possibilities, ctx=self.ctx)\nE   click.exceptions.NoSuchOption: No such option: -c\n\nDuring handling of the above exception, another exception occurred:\nsrc/click/core.py:1052: in main\n    with self.make_context(prog_name, args, **extra) as ctx:\nsrc/click/core.py:918: in make_context\n    self.parse_args(ctx, args)\nsrc/click/core.py:1384: in parse_args\n    opts, args, param_order = parser.parse_args(args=args)\nsrc/click/parser.py:337: in parse_args\n    self._process_args_for_options(state)\nsrc/click/parser.py:364: in _process_args_for_options\n    self._process_opts(arg, state)\nsrc/click/parser.py:523: in _process_opts\n    self._match_short_opt(arg, state)\nsrc/click/parser.py:436: in _match_short_opt\n    raise NoSuchOption(opt, ctx=self.ctx)\nE   click.exceptions.NoSuchOption: No such option: -c\n\nDuring handling of the above exception, another exception occurred:\ntests/test_agent_repro.py:11: in test_required_flag\n    cli()\nsrc/click/core.py:1128: in __call__\n    return self.main(*args, **kwargs)\nsrc/click/core.py:1071: in main\n    sys.exit(e.exit_code)\nE   SystemExit: 2\n----------------------------- Captured stderr call -----------------------------\nUsage: python -m pytest [OPTIONS]\nTry 'python -m pytest --help' for help.\n\nError: No such option: -c\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_required_flag - SystemExit: 2\n1 failed in 0.06s\n",
+            "seconds": 0.3791
+          }
+        ],
+        "locked": true,
+        "oracle": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________________ test_required_flag ______________________________\nsrc/click/parser.py:514: in _process_opts\n    self._match_long_opt(norm_long_opt, explicit_value, state)\nsrc/click/parser.py:398: in _match_long_opt\n    raise NoSuchOption(opt, possibilities=possibilities, ctx=self.ctx)\nE   click.exceptions.NoSuchOption: No such option: -c\n\nDuring handling of the above exception, another exception occurred:\nsrc/click/core.py:1052: in main\n    with self.make_context(prog_name, args, **extra) as ctx:\nsrc/click/core.py:918: in make_context\n    self.parse_args(ctx, args)\nsrc/click/core.py:1384: in parse_args\n    opts, args, param_order = parser.parse_args(args=args)\nsrc/click/parser.py:337: in parse_args\n    self._process_args_for_options(state)\nsrc/click/parser.py:364: in _process_args_for_options\n    self._process_opts(arg, state)\nsrc/click/parser.py:523: in _process_opts\n    self._match_short_opt(arg, state)\nsrc/click/parser.py:436: in _match_short_opt\n    raise NoSuchOption(opt, ctx=self.ctx)\nE   click.exceptions.NoSuchOption: No such option: -c\n\nDuring handling of the above exception, another exception occurred:\ntests/test_agent_repro.py:11: in test_required_flag\n    cli()\nsrc/click/core.py:1128: in __call__\n    return self.main(*args, **kwargs)\nsrc/click/core.py:1071: in main\n    sys.exit(e.exit_code)\nE   SystemExit: 2\n----------------------------- Captured stderr call -----------------------------\nUsage: python -m pytest [OPTIONS]\nTry 'python -m pytest --help' for help.\n\nError: No such option: -c\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_required_flag - SystemExit: 2\n1 failed in 0.05s\n",
+            "seconds": 0.3686
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________________ test_required_flag ______________________________\nsrc/click/parser.py:514: in _process_opts\n    self._match_long_opt(norm_long_opt, explicit_value, state)\nsrc/click/parser.py:398: in _match_long_opt\n    raise NoSuchOption(opt, possibilities=possibilities, ctx=self.ctx)\nE   click.exceptions.NoSuchOption: No such option: -c\n\nDuring handling of the above exception, another exception occurred:\nsrc/click/core.py:1052: in main\n    with self.make_context(prog_name, args, **extra) as ctx:\nsrc/click/core.py:918: in make_context\n    self.parse_args(ctx, args)\nsrc/click/core.py:1384: in parse_args\n    opts, args, param_order = parser.parse_args(args=args)\nsrc/click/parser.py:337: in parse_args\n    self._process_args_for_options(state)\nsrc/click/parser.py:364: in _process_args_for_options\n    self._process_opts(arg, state)\nsrc/click/parser.py:523: in _process_opts\n    self._match_short_opt(arg, state)\nsrc/click/parser.py:436: in _match_short_opt\n    raise NoSuchOption(opt, ctx=self.ctx)\nE   click.exceptions.NoSuchOption: No such option: -c\n\nDuring handling of the above exception, another exception occurred:\ntests/test_agent_repro.py:11: in test_required_flag\n    cli()\nsrc/click/core.py:1128: in __call__\n    return self.main(*args, **kwargs)\nsrc/click/core.py:1071: in main\n    sys.exit(e.exit_code)\nE   SystemExit: 2\n----------------------------- Captured stderr call -----------------------------\nUsage: python -m pytest [OPTIONS]\nTry 'python -m pytest --help' for help.\n\nError: No such option: -c\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_required_flag - SystemExit: 2\n1 failed in 0.05s\n",
+            "seconds": 0.373
+          }
+        ],
+        "parent": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________________ test_required_flag ______________________________\nsrc/click/parser.py:514: in _process_opts\n    self._match_long_opt(norm_long_opt, explicit_value, state)\nsrc/click/parser.py:398: in _match_long_opt\n    raise NoSuchOption(opt, possibilities=possibilities, ctx=self.ctx)\nE   click.exceptions.NoSuchOption: No such option: -c\n\nDuring handling of the above exception, another exception occurred:\nsrc/click/core.py:1052: in main\n    with self.make_context(prog_name, args, **extra) as ctx:\nsrc/click/core.py:918: in make_context\n    self.parse_args(ctx, args)\nsrc/click/core.py:1384: in parse_args\n    opts, args, param_order = parser.parse_args(args=args)\nsrc/click/parser.py:337: in parse_args\n    self._process_args_for_options(state)\nsrc/click/parser.py:364: in _process_args_for_options\n    self._process_opts(arg, state)\nsrc/click/parser.py:523: in _process_opts\n    self._match_short_opt(arg, state)\nsrc/click/parser.py:436: in _match_short_opt\n    raise NoSuchOption(opt, ctx=self.ctx)\nE   click.exceptions.NoSuchOption: No such option: -c\n\nDuring handling of the above exception, another exception occurred:\ntests/test_agent_repro.py:11: in test_required_flag\n    cli()\nsrc/click/core.py:1128: in __call__\n    return self.main(*args, **kwargs)\nsrc/click/core.py:1071: in main\n    sys.exit(e.exit_code)\nE   SystemExit: 2\n----------------------------- Captured stderr call -----------------------------\nUsage: python -m pytest [OPTIONS]\nTry 'python -m pytest --help' for help.\n\nError: No such option: -c\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_required_flag - SystemExit: 2\n1 failed in 0.05s\n",
+            "seconds": 0.3582
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________________ test_required_flag ______________________________\nsrc/click/parser.py:514: in _process_opts\n    self._match_long_opt(norm_long_opt, explicit_value, state)\nsrc/click/parser.py:398: in _match_long_opt\n    raise NoSuchOption(opt, possibilities=possibilities, ctx=self.ctx)\nE   click.exceptions.NoSuchOption: No such option: -c\n\nDuring handling of the above exception, another exception occurred:\nsrc/click/core.py:1052: in main\n    with self.make_context(prog_name, args, **extra) as ctx:\nsrc/click/core.py:918: in make_context\n    self.parse_args(ctx, args)\nsrc/click/core.py:1384: in parse_args\n    opts, args, param_order = parser.parse_args(args=args)\nsrc/click/parser.py:337: in parse_args\n    self._process_args_for_options(state)\nsrc/click/parser.py:364: in _process_args_for_options\n    self._process_opts(arg, state)\nsrc/click/parser.py:523: in _process_opts\n    self._match_short_opt(arg, state)\nsrc/click/parser.py:436: in _match_short_opt\n    raise NoSuchOption(opt, ctx=self.ctx)\nE   click.exceptions.NoSuchOption: No such option: -c\n\nDuring handling of the above exception, another exception occurred:\ntests/test_agent_repro.py:11: in test_required_flag\n    cli()\nsrc/click/core.py:1128: in __call__\n    return self.main(*args, **kwargs)\nsrc/click/core.py:1071: in main\n    sys.exit(e.exit_code)\nE   SystemExit: 2\n----------------------------- Captured stderr call -----------------------------\nUsage: python -m pytest [OPTIONS]\nTry 'python -m pytest --help' for help.\n\nError: No such option: -c\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_required_flag - SystemExit: 2\n1 failed in 0.06s\n",
+            "seconds": 0.3579
+          }
+        ],
+        "stable_candidate_green": false,
+        "stable_oracle_green": false,
+        "stable_parent_red": true,
+        "v2_patch_failure_nodes": [
+          "tests/test_agent_repro.py::test_required_flag"
+        ],
+        "v2_patch_outcome": "stable_behavior_failure"
+      },
+      "passed": true,
+      "requests": 18,
+      "resolved": false,
+      "result_sha256": "a524a3fa638aab81d678fd4c9d2fcb531afdb54b74a5bbdf1ceb31a90231584e"
+    },
+    {
+      "baseline_replay": {
+        "case": "click-11",
+        "passed": true,
+        "requests": 8,
+        "resolved": false,
+        "result_sha256": "c12d48383df1d927029e776590ea3078bf84caaf2b71a996bcf76165620e7800"
+      },
+      "case": "click-11",
+      "own_test": {
+        "baseline_patch": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_show_default_precedence _________________________\ntests/test_agent_repro.py:14: in test_show_default_precedence\n    assert '(default: default_value)' in result.output\nE   AssertionError: assert '(default: default_value)' in 'Usage: cli [OPTIONS]\\n\\nOptions:\\n  --opt TEXT  [default: default_value]\\n  --help      Show this message and exit.\\n'\nE    +  where 'Usage: cli [OPTIONS]\\n\\nOptions:\\n  --opt TEXT  [default: default_value]\\n  --help      Show this message and exit.\\n' = <Result okay>.output\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_show_default_precedence - AssertionErr...\n1 failed in 0.01s\n",
+            "seconds": 0.3216
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_show_default_precedence _________________________\ntests/test_agent_repro.py:14: in test_show_default_precedence\n    assert '(default: default_value)' in result.output\nE   AssertionError: assert '(default: default_value)' in 'Usage: cli [OPTIONS]\\n\\nOptions:\\n  --opt TEXT  [default: default_value]\\n  --help      Show this message and exit.\\n'\nE    +  where 'Usage: cli [OPTIONS]\\n\\nOptions:\\n  --opt TEXT  [default: default_value]\\n  --help      Show this message and exit.\\n' = <Result okay>.output\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_show_default_precedence - AssertionErr...\n1 failed in 0.01s\n",
+            "seconds": 0.3094
+          }
+        ],
+        "candidate": [
+          {
+            "code": 4,
+            "counts": {},
+            "output": "/Users/shirley/Documents/ChatGPT/开源/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: SyntaxError: unmatched ')' (core.py, line 2697) (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:6: in <module>\n    from click.testing import CliRunner\nsrc/click/__init__.py:7: in <module>\n    from .core import Argument as Argument\nE     File \"src/click/core.py\", line 2697\nE       ):\nE       ^\nE   SyntaxError: unmatched ')'\n",
+            "seconds": 0.3042
+          },
+          {
+            "code": 4,
+            "counts": {},
+            "output": "/Users/shirley/Documents/ChatGPT/开源/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: SyntaxError: unmatched ')' (core.py, line 2697) (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:6: in <module>\n    from click.testing import CliRunner\nsrc/click/__init__.py:7: in <module>\n    from .core import Argument as Argument\nE     File \"src/click/core.py\", line 2697\nE       ):\nE       ^\nE   SyntaxError: unmatched ')'\n",
+            "seconds": 0.309
+          }
+        ],
+        "locked": true,
+        "oracle": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_show_default_precedence _________________________\ntests/test_agent_repro.py:14: in test_show_default_precedence\n    assert '(default: default_value)' in result.output\nE   AssertionError: assert '(default: default_value)' in 'Usage: cli [OPTIONS]\\n\\nOptions:\\n  --opt TEXT  [default: default_value]\\n  --help      Show this message and exit.\\n'\nE    +  where 'Usage: cli [OPTIONS]\\n\\nOptions:\\n  --opt TEXT  [default: default_value]\\n  --help      Show this message and exit.\\n' = <Result okay>.output\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_show_default_precedence - AssertionErr...\n1 failed in 0.01s\n",
+            "seconds": 0.2974
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_show_default_precedence _________________________\ntests/test_agent_repro.py:14: in test_show_default_precedence\n    assert '(default: default_value)' in result.output\nE   AssertionError: assert '(default: default_value)' in 'Usage: cli [OPTIONS]\\n\\nOptions:\\n  --opt TEXT  [default: default_value]\\n  --help      Show this message and exit.\\n'\nE    +  where 'Usage: cli [OPTIONS]\\n\\nOptions:\\n  --opt TEXT  [default: default_value]\\n  --help      Show this message and exit.\\n' = <Result okay>.output\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_show_default_precedence - AssertionErr...\n1 failed in 0.01s\n",
+            "seconds": 0.303
+          }
+        ],
+        "parent": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_show_default_precedence _________________________\ntests/test_agent_repro.py:14: in test_show_default_precedence\n    assert '(default: default_value)' in result.output\nE   AssertionError: assert '(default: default_value)' in 'Usage: cli [OPTIONS]\\n\\nOptions:\\n  --opt TEXT  [default: default_value]\\n  --help      Show this message and exit.\\n'\nE    +  where 'Usage: cli [OPTIONS]\\n\\nOptions:\\n  --opt TEXT  [default: default_value]\\n  --help      Show this message and exit.\\n' = <Result okay>.output\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_show_default_precedence - AssertionErr...\n1 failed in 0.01s\n",
+            "seconds": 0.3053
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_show_default_precedence _________________________\ntests/test_agent_repro.py:14: in test_show_default_precedence\n    assert '(default: default_value)' in result.output\nE   AssertionError: assert '(default: default_value)' in 'Usage: cli [OPTIONS]\\n\\nOptions:\\n  --opt TEXT  [default: default_value]\\n  --help      Show this message and exit.\\n'\nE    +  where 'Usage: cli [OPTIONS]\\n\\nOptions:\\n  --opt TEXT  [default: default_value]\\n  --help      Show this message and exit.\\n' = <Result okay>.output\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_show_default_precedence - AssertionErr...\n1 failed in 0.01s\n",
+            "seconds": 0.3078
+          }
+        ],
+        "stable_candidate_green": false,
+        "stable_oracle_green": false,
+        "stable_parent_red": true,
+        "v2_patch_failure_nodes": [
+          "tests/test_agent_repro.py::test_show_default_precedence"
+        ],
+        "v2_patch_outcome": "stable_behavior_failure"
+      },
+      "passed": true,
+      "requests": 14,
+      "resolved": false,
+      "result_sha256": "8a79a1f4e74806be8527681830eee6f89e487fd27564594a7f218235e564f83b"
+    },
+    {
+      "baseline_replay": {
+        "case": "click-12",
+        "passed": true,
+        "requests": 7,
+        "resolved": false,
+        "result_sha256": "6715348cdb3bf16052e0a73b46f3dd75a57cbcbf56a59942b0dd6debb44f91ef"
+      },
+      "case": "click-12",
+      "own_test": {
+        "baseline_patch": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_result_callback_type_conversion _____________________\ntests/test_agent_repro.py:15: in test_result_callback_type_conversion\n    result = cli.main(['-i', '23'], standalone_mode=False)\nsrc/click/core.py:1051: in main\n    rv = self.invoke(ctx)\nsrc/click/core.py:1637: in invoke\n    ctx.fail(_(\"Missing command.\"))\nsrc/click/core.py:673: in fail\n    raise UsageError(message, self)\nE   click.exceptions.UsageError: Missing command.\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_result_callback_type_conversion - clic...\n1 failed in 0.04s\n",
+            "seconds": 0.3273
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_result_callback_type_conversion _____________________\ntests/test_agent_repro.py:15: in test_result_callback_type_conversion\n    result = cli.main(['-i', '23'], standalone_mode=False)\nsrc/click/core.py:1051: in main\n    rv = self.invoke(ctx)\nsrc/click/core.py:1637: in invoke\n    ctx.fail(_(\"Missing command.\"))\nsrc/click/core.py:673: in fail\n    raise UsageError(message, self)\nE   click.exceptions.UsageError: Missing command.\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_result_callback_type_conversion - clic...\n1 failed in 0.04s\n",
+            "seconds": 0.3604
+          }
+        ],
+        "candidate": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_result_callback_type_conversion _____________________\ntests/test_agent_repro.py:15: in test_result_callback_type_conversion\n    result = cli.main(['-i', '23'], standalone_mode=False)\nsrc/click/core.py:1051: in main\n    rv = self.invoke(ctx)\nsrc/click/core.py:1637: in invoke\n    ctx.fail(_(\"Missing command.\"))\nsrc/click/core.py:673: in fail\n    raise UsageError(message, self)\nE   click.exceptions.UsageError: Missing command.\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_result_callback_type_conversion - clic...\n1 failed in 0.03s\n",
+            "seconds": 0.3697
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_result_callback_type_conversion _____________________\ntests/test_agent_repro.py:15: in test_result_callback_type_conversion\n    result = cli.main(['-i', '23'], standalone_mode=False)\nsrc/click/core.py:1051: in main\n    rv = self.invoke(ctx)\nsrc/click/core.py:1637: in invoke\n    ctx.fail(_(\"Missing command.\"))\nsrc/click/core.py:673: in fail\n    raise UsageError(message, self)\nE   click.exceptions.UsageError: Missing command.\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_result_callback_type_conversion - clic...\n1 failed in 0.03s\n",
+            "seconds": 0.3659
+          }
+        ],
+        "locked": true,
+        "oracle": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_result_callback_type_conversion _____________________\ntests/test_agent_repro.py:15: in test_result_callback_type_conversion\n    result = cli.main(['-i', '23'], standalone_mode=False)\nsrc/click/core.py:1053: in main\n    rv = self.invoke(ctx)\nsrc/click/core.py:1639: in invoke\n    ctx.fail(_(\"Missing command.\"))\nsrc/click/core.py:673: in fail\n    raise UsageError(message, self)\nE   click.exceptions.UsageError: Missing command.\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_result_callback_type_conversion - clic...\n1 failed in 0.03s\n",
+            "seconds": 0.3164
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_result_callback_type_conversion _____________________\ntests/test_agent_repro.py:15: in test_result_callback_type_conversion\n    result = cli.main(['-i', '23'], standalone_mode=False)\nsrc/click/core.py:1053: in main\n    rv = self.invoke(ctx)\nsrc/click/core.py:1639: in invoke\n    ctx.fail(_(\"Missing command.\"))\nsrc/click/core.py:673: in fail\n    raise UsageError(message, self)\nE   click.exceptions.UsageError: Missing command.\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_result_callback_type_conversion - clic...\n1 failed in 0.04s\n",
+            "seconds": 0.3706
+          }
+        ],
+        "parent": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_result_callback_type_conversion _____________________\ntests/test_agent_repro.py:15: in test_result_callback_type_conversion\n    result = cli.main(['-i', '23'], standalone_mode=False)\nsrc/click/core.py:1051: in main\n    rv = self.invoke(ctx)\nsrc/click/core.py:1637: in invoke\n    ctx.fail(_(\"Missing command.\"))\nsrc/click/core.py:673: in fail\n    raise UsageError(message, self)\nE   click.exceptions.UsageError: Missing command.\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_result_callback_type_conversion - clic...\n1 failed in 0.03s\n",
+            "seconds": 0.3602
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_____________________ test_result_callback_type_conversion _____________________\ntests/test_agent_repro.py:15: in test_result_callback_type_conversion\n    result = cli.main(['-i', '23'], standalone_mode=False)\nsrc/click/core.py:1051: in main\n    rv = self.invoke(ctx)\nsrc/click/core.py:1637: in invoke\n    ctx.fail(_(\"Missing command.\"))\nsrc/click/core.py:673: in fail\n    raise UsageError(message, self)\nE   click.exceptions.UsageError: Missing command.\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_result_callback_type_conversion - clic...\n1 failed in 0.03s\n",
+            "seconds": 0.33
+          }
+        ],
+        "stable_candidate_green": false,
+        "stable_oracle_green": false,
+        "stable_parent_red": true,
+        "v2_patch_failure_nodes": [
+          "tests/test_agent_repro.py::test_result_callback_type_conversion"
+        ],
+        "v2_patch_outcome": "stable_behavior_failure"
+      },
+      "passed": true,
+      "requests": 16,
+      "resolved": false,
+      "result_sha256": "3f1da329eedd89b6337877aed7ef269badd3395d76e27f9c0ee884ae68dd3767"
+    },
+    {
+      "baseline_replay": {
+        "case": "click-13",
+        "passed": true,
+        "requests": 4,
+        "resolved": false,
+        "result_sha256": "3ec1361e3671790a69e9f4c015dcb13886a4411b5e3f365742550e7fbbeb8b92"
+      },
+      "case": "click-13",
+      "own_test": {
+        "baseline_patch": [],
+        "candidate": [],
+        "locked": false,
+        "oracle": [],
+        "parent": [],
+        "stable_candidate_green": false,
+        "stable_oracle_green": false,
+        "stable_parent_red": false,
+        "v2_patch_failure_nodes": [],
+        "v2_patch_outcome": "unmeasured"
+      },
+      "passed": true,
+      "requests": 15,
+      "resolved": false,
+      "result_sha256": "4dd4b18289177bc25fd843ae0c7776eeada1eaf3485ab7468953164e02cb6239"
+    },
+    {
+      "baseline_replay": {
+        "case": "jinja-01",
+        "passed": true,
+        "requests": 24,
+        "resolved": false,
+        "result_sha256": "6efe6e6efc96e8ea0c23296fd2ea955d734567471cb240ec8ac74b29b2ccd161"
+      },
+      "case": "jinja-01",
+      "own_test": {
+        "baseline_patch": [],
+        "candidate": [],
+        "locked": false,
+        "oracle": [],
+        "parent": [],
+        "stable_candidate_green": false,
+        "stable_oracle_green": false,
+        "stable_parent_red": false,
+        "v2_patch_failure_nodes": [],
+        "v2_patch_outcome": "unmeasured"
+      },
+      "passed": true,
+      "requests": 24,
+      "resolved": false,
+      "result_sha256": "1e3c98d0a91785c29fb32b5faea3f6f2af1a61ed8dfc98ec03a4696f6d84ad30"
+    },
+    {
+      "baseline_replay": {
+        "case": "jinja-02",
+        "passed": true,
+        "requests": 6,
+        "resolved": false,
+        "result_sha256": "2db5f92e3e5201aa92615dfee63a9139903716fba5e201d1c331a77bff380a56"
+      },
+      "case": "jinja-02",
+      "own_test": {
+        "baseline_patch": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________ test_nested_translation_blocks ________________________\ntests/test_agent_repro.py:15: in test_nested_translation_blocks\n    assert 'nesting mistake' in str(excinfo.value)\nE   assert 'nesting mistake' in \"Encountered unknown tag 'trans'.\"\nE    +  where \"Encountered unknown tag 'trans'.\" = str(TemplateSyntaxError(\"Encountered unknown tag 'trans'.\"))\nE    +    where TemplateSyntaxError(\"Encountered unknown tag 'trans'.\") = <ExceptionInfo TemplateSyntaxError(\"Encountered unknown tag 'trans'.\") tblen=5>.value\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_nested_translation_blocks - assert 'ne...\n1 failed in 0.01s\n",
+            "seconds": 0.3611
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________ test_nested_translation_blocks ________________________\ntests/test_agent_repro.py:15: in test_nested_translation_blocks\n    assert 'nesting mistake' in str(excinfo.value)\nE   assert 'nesting mistake' in \"Encountered unknown tag 'trans'.\"\nE    +  where \"Encountered unknown tag 'trans'.\" = str(TemplateSyntaxError(\"Encountered unknown tag 'trans'.\"))\nE    +    where TemplateSyntaxError(\"Encountered unknown tag 'trans'.\") = <ExceptionInfo TemplateSyntaxError(\"Encountered unknown tag 'trans'.\") tblen=5>.value\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_nested_translation_blocks - assert 'ne...\n1 failed in 0.01s\n",
+            "seconds": 0.3233
+          }
+        ],
+        "candidate": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________ test_nested_translation_blocks ________________________\ntests/test_agent_repro.py:15: in test_nested_translation_blocks\n    assert 'nesting mistake' in str(excinfo.value)\nE   assert 'nesting mistake' in \"Encountered unknown tag 'trans'.\"\nE    +  where \"Encountered unknown tag 'trans'.\" = str(TemplateSyntaxError(\"Encountered unknown tag 'trans'.\"))\nE    +    where TemplateSyntaxError(\"Encountered unknown tag 'trans'.\") = <ExceptionInfo TemplateSyntaxError(\"Encountered unknown tag 'trans'.\") tblen=5>.value\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_nested_translation_blocks - assert 'ne...\n1 failed in 0.01s\n",
+            "seconds": 0.3216
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________ test_nested_translation_blocks ________________________\ntests/test_agent_repro.py:15: in test_nested_translation_blocks\n    assert 'nesting mistake' in str(excinfo.value)\nE   assert 'nesting mistake' in \"Encountered unknown tag 'trans'.\"\nE    +  where \"Encountered unknown tag 'trans'.\" = str(TemplateSyntaxError(\"Encountered unknown tag 'trans'.\"))\nE    +    where TemplateSyntaxError(\"Encountered unknown tag 'trans'.\") = <ExceptionInfo TemplateSyntaxError(\"Encountered unknown tag 'trans'.\") tblen=5>.value\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_nested_translation_blocks - assert 'ne...\n1 failed in 0.01s\n",
+            "seconds": 0.3202
+          }
+        ],
+        "locked": true,
+        "oracle": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________ test_nested_translation_blocks ________________________\ntests/test_agent_repro.py:15: in test_nested_translation_blocks\n    assert 'nesting mistake' in str(excinfo.value)\nE   assert 'nesting mistake' in \"Encountered unknown tag 'trans'.\"\nE    +  where \"Encountered unknown tag 'trans'.\" = str(TemplateSyntaxError(\"Encountered unknown tag 'trans'.\"))\nE    +    where TemplateSyntaxError(\"Encountered unknown tag 'trans'.\") = <ExceptionInfo TemplateSyntaxError(\"Encountered unknown tag 'trans'.\") tblen=5>.value\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_nested_translation_blocks - assert 'ne...\n1 failed in 0.01s\n",
+            "seconds": 0.3251
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________ test_nested_translation_blocks ________________________\ntests/test_agent_repro.py:15: in test_nested_translation_blocks\n    assert 'nesting mistake' in str(excinfo.value)\nE   assert 'nesting mistake' in \"Encountered unknown tag 'trans'.\"\nE    +  where \"Encountered unknown tag 'trans'.\" = str(TemplateSyntaxError(\"Encountered unknown tag 'trans'.\"))\nE    +    where TemplateSyntaxError(\"Encountered unknown tag 'trans'.\") = <ExceptionInfo TemplateSyntaxError(\"Encountered unknown tag 'trans'.\") tblen=5>.value\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_nested_translation_blocks - assert 'ne...\n1 failed in 0.01s\n",
+            "seconds": 0.3255
+          }
+        ],
+        "parent": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________ test_nested_translation_blocks ________________________\ntests/test_agent_repro.py:15: in test_nested_translation_blocks\n    assert 'nesting mistake' in str(excinfo.value)\nE   assert 'nesting mistake' in \"Encountered unknown tag 'trans'.\"\nE    +  where \"Encountered unknown tag 'trans'.\" = str(TemplateSyntaxError(\"Encountered unknown tag 'trans'.\"))\nE    +    where TemplateSyntaxError(\"Encountered unknown tag 'trans'.\") = <ExceptionInfo TemplateSyntaxError(\"Encountered unknown tag 'trans'.\") tblen=5>.value\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_nested_translation_blocks - assert 'ne...\n1 failed in 0.01s\n",
+            "seconds": 0.3568
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n________________________ test_nested_translation_blocks ________________________\ntests/test_agent_repro.py:15: in test_nested_translation_blocks\n    assert 'nesting mistake' in str(excinfo.value)\nE   assert 'nesting mistake' in \"Encountered unknown tag 'trans'.\"\nE    +  where \"Encountered unknown tag 'trans'.\" = str(TemplateSyntaxError(\"Encountered unknown tag 'trans'.\"))\nE    +    where TemplateSyntaxError(\"Encountered unknown tag 'trans'.\") = <ExceptionInfo TemplateSyntaxError(\"Encountered unknown tag 'trans'.\") tblen=5>.value\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_nested_translation_blocks - assert 'ne...\n1 failed in 0.01s\n",
+            "seconds": 0.3595
+          }
+        ],
+        "stable_candidate_green": false,
+        "stable_oracle_green": false,
+        "stable_parent_red": true,
+        "v2_patch_failure_nodes": [
+          "tests/test_agent_repro.py::test_nested_translation_blocks"
+        ],
+        "v2_patch_outcome": "stable_behavior_failure"
+      },
+      "passed": true,
+      "requests": 19,
+      "resolved": false,
+      "result_sha256": "0e79e3c771dea7181aaa9a9d0a5ec00def7e711cd8a071d50423c52b2e553eef"
+    },
+    {
+      "baseline_replay": {
+        "case": "jinja-03",
+        "passed": true,
+        "requests": 24,
+        "resolved": false,
+        "result_sha256": "9d935fb1b808278baf67698912c12776199ccee2042c5e14ddd5146888711dcc"
+      },
+      "case": "jinja-03",
+      "own_test": {
+        "baseline_patch": [],
+        "candidate": [],
+        "locked": false,
+        "oracle": [],
+        "parent": [],
+        "stable_candidate_green": false,
+        "stable_oracle_green": false,
+        "stable_parent_red": false,
+        "v2_patch_failure_nodes": [],
+        "v2_patch_outcome": "unmeasured"
+      },
+      "passed": true,
+      "requests": 24,
+      "resolved": false,
+      "result_sha256": "c1e341bb0a2412eec286e5b3426ed38a55c98f6168a9fb6427029735a8f7a583"
+    },
+    {
+      "baseline_replay": {
+        "case": "jinja-04",
+        "passed": true,
+        "requests": 4,
+        "resolved": false,
+        "result_sha256": "0676e0af2beb90cfbce4726bcb39c322a56af552ba4d892f4ecf58dcb32f6104"
+      },
+      "case": "jinja-04",
+      "own_test": {
+        "baseline_patch": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________________ test_node_hashing _______________________________\ntests/test_agent_repro.py:5: in test_node_hashing\n    node = nodes.Node()\nsrc/jinja2/nodes.py:129: in __init__\n    raise TypeError(\"abstract nodes are not instantiable\")\nE   TypeError: abstract nodes are not instantiable\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_node_hashing - TypeError: abstract nod...\n1 failed in 0.02s\n",
+            "seconds": 0.3247
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________________ test_node_hashing _______________________________\ntests/test_agent_repro.py:5: in test_node_hashing\n    node = nodes.Node()\nsrc/jinja2/nodes.py:129: in __init__\n    raise TypeError(\"abstract nodes are not instantiable\")\nE   TypeError: abstract nodes are not instantiable\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_node_hashing - TypeError: abstract nod...\n1 failed in 0.02s\n",
+            "seconds": 0.314
+          }
+        ],
+        "candidate": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________________ test_node_hashing _______________________________\ntests/test_agent_repro.py:5: in test_node_hashing\n    node = nodes.Node()\nsrc/jinja2/nodes.py:129: in __init__\n    raise TypeError(\"abstract nodes are not instantiable\")\nE   TypeError: abstract nodes are not instantiable\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_node_hashing - TypeError: abstract nod...\n1 failed in 0.02s\n",
+            "seconds": 0.375
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________________ test_node_hashing _______________________________\ntests/test_agent_repro.py:5: in test_node_hashing\n    node = nodes.Node()\nsrc/jinja2/nodes.py:129: in __init__\n    raise TypeError(\"abstract nodes are not instantiable\")\nE   TypeError: abstract nodes are not instantiable\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_node_hashing - TypeError: abstract nod...\n1 failed in 0.02s\n",
+            "seconds": 0.3668
+          }
+        ],
+        "locked": true,
+        "oracle": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________________ test_node_hashing _______________________________\ntests/test_agent_repro.py:5: in test_node_hashing\n    node = nodes.Node()\nsrc/jinja2/nodes.py:129: in __init__\n    raise TypeError(\"abstract nodes are not instantiable\")\nE   TypeError: abstract nodes are not instantiable\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_node_hashing - TypeError: abstract nod...\n1 failed in 0.02s\n",
+            "seconds": 0.3198
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________________ test_node_hashing _______________________________\ntests/test_agent_repro.py:5: in test_node_hashing\n    node = nodes.Node()\nsrc/jinja2/nodes.py:129: in __init__\n    raise TypeError(\"abstract nodes are not instantiable\")\nE   TypeError: abstract nodes are not instantiable\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_node_hashing - TypeError: abstract nod...\n1 failed in 0.02s\n",
+            "seconds": 0.3224
+          }
+        ],
+        "parent": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________________ test_node_hashing _______________________________\ntests/test_agent_repro.py:5: in test_node_hashing\n    node = nodes.Node()\nsrc/jinja2/nodes.py:129: in __init__\n    raise TypeError(\"abstract nodes are not instantiable\")\nE   TypeError: abstract nodes are not instantiable\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_node_hashing - TypeError: abstract nod...\n1 failed in 0.02s\n",
+            "seconds": 0.3501
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n______________________________ test_node_hashing _______________________________\ntests/test_agent_repro.py:5: in test_node_hashing\n    node = nodes.Node()\nsrc/jinja2/nodes.py:129: in __init__\n    raise TypeError(\"abstract nodes are not instantiable\")\nE   TypeError: abstract nodes are not instantiable\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_node_hashing - TypeError: abstract nod...\n1 failed in 0.02s\n",
+            "seconds": 0.3702
+          }
+        ],
+        "stable_candidate_green": false,
+        "stable_oracle_green": false,
+        "stable_parent_red": true,
+        "v2_patch_failure_nodes": [
+          "tests/test_agent_repro.py::test_node_hashing"
+        ],
+        "v2_patch_outcome": "stable_behavior_failure"
+      },
+      "passed": true,
+      "requests": 21,
+      "resolved": false,
+      "result_sha256": "99d1d8379ff45c76fc96af8ee96fd8bcfb06be49bb17e7f449ff55591c98441e"
+    },
+    {
+      "baseline_replay": {
+        "case": "jinja-05",
+        "passed": true,
+        "requests": 7,
+        "resolved": false,
+        "result_sha256": "e646cd36db4b3a8407a6c34476139d55a2505751702a2aa163a6c2a8bbfd36df"
+      },
+      "case": "jinja-05",
+      "own_test": {
+        "baseline_patch": [],
+        "candidate": [],
+        "locked": false,
+        "oracle": [],
+        "parent": [],
+        "stable_candidate_green": false,
+        "stable_oracle_green": false,
+        "stable_parent_red": false,
+        "v2_patch_failure_nodes": [],
+        "v2_patch_outcome": "unmeasured"
+      },
+      "passed": true,
+      "requests": 20,
+      "resolved": false,
+      "result_sha256": "ada0667d8454f35d5fadb60919ec11a0f693acc7985b794e56c462c7bcff12f5"
+    },
+    {
+      "baseline_replay": {
+        "case": "jinja-06",
+        "passed": true,
+        "requests": 23,
+        "resolved": false,
+        "result_sha256": "36a45fe320ca2f9c7bd807db8ae461992dc6bbc41b432be9a914af8ee905b9b0"
+      },
+      "case": "jinja-06",
+      "own_test": {
+        "baseline_patch": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_membership_check _____________________________\ntests/test_agent_repro.py:7: in test_membership_check\n    result = template.render()\nsrc/jinja2/environment.py:1304: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:925: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<template>:1: in top-level template code\n    ???\nE   jinja2.exceptions.UndefinedError: 'missing' is undefined\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_membership_check - jinja2.exceptions.U...\n1 failed in 0.02s\n",
+            "seconds": 0.3567
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_membership_check _____________________________\ntests/test_agent_repro.py:7: in test_membership_check\n    result = template.render()\nsrc/jinja2/environment.py:1304: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:925: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<template>:1: in top-level template code\n    ???\nE   jinja2.exceptions.UndefinedError: 'missing' is undefined\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_membership_check - jinja2.exceptions.U...\n1 failed in 0.02s\n",
+            "seconds": 0.3672
+          }
+        ],
+        "candidate": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_membership_check _____________________________\ntests/test_agent_repro.py:7: in test_membership_check\n    result = template.render()\nsrc/jinja2/environment.py:1304: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:925: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<template>:1: in top-level template code\n    ???\nE   jinja2.exceptions.UndefinedError: 'missing' is undefined\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_membership_check - jinja2.exceptions.U...\n1 failed in 0.02s\n",
+            "seconds": 0.3764
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_membership_check _____________________________\ntests/test_agent_repro.py:7: in test_membership_check\n    result = template.render()\nsrc/jinja2/environment.py:1304: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:925: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<template>:1: in top-level template code\n    ???\nE   jinja2.exceptions.UndefinedError: 'missing' is undefined\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_membership_check - jinja2.exceptions.U...\n1 failed in 0.02s\n",
+            "seconds": 0.3688
+          }
+        ],
+        "locked": true,
+        "oracle": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_membership_check _____________________________\ntests/test_agent_repro.py:7: in test_membership_check\n    result = template.render()\nsrc/jinja2/environment.py:1304: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:925: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<template>:1: in top-level template code\n    ???\nE   jinja2.exceptions.UndefinedError: 'missing' is undefined\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_membership_check - jinja2.exceptions.U...\n1 failed in 0.02s\n",
+            "seconds": 0.3679
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_membership_check _____________________________\ntests/test_agent_repro.py:7: in test_membership_check\n    result = template.render()\nsrc/jinja2/environment.py:1304: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:925: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<template>:1: in top-level template code\n    ???\nE   jinja2.exceptions.UndefinedError: 'missing' is undefined\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_membership_check - jinja2.exceptions.U...\n1 failed in 0.02s\n",
+            "seconds": 0.3231
+          }
+        ],
+        "parent": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_membership_check _____________________________\ntests/test_agent_repro.py:7: in test_membership_check\n    result = template.render()\nsrc/jinja2/environment.py:1304: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:925: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<template>:1: in top-level template code\n    ???\nE   jinja2.exceptions.UndefinedError: 'missing' is undefined\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_membership_check - jinja2.exceptions.U...\n1 failed in 0.02s\n",
+            "seconds": 0.3674
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n____________________________ test_membership_check _____________________________\ntests/test_agent_repro.py:7: in test_membership_check\n    result = template.render()\nsrc/jinja2/environment.py:1304: in render\n    self.environment.handle_exception()\nsrc/jinja2/environment.py:925: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<template>:1: in top-level template code\n    ???\nE   jinja2.exceptions.UndefinedError: 'missing' is undefined\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_membership_check - jinja2.exceptions.U...\n1 failed in 0.02s\n",
+            "seconds": 0.3703
+          }
+        ],
+        "stable_candidate_green": false,
+        "stable_oracle_green": false,
+        "stable_parent_red": true,
+        "v2_patch_failure_nodes": [
+          "tests/test_agent_repro.py::test_membership_check"
+        ],
+        "v2_patch_outcome": "stable_behavior_failure"
+      },
+      "passed": true,
+      "requests": 23,
+      "resolved": false,
+      "result_sha256": "88d83233182c06b95bf5246046f13f9580dc31dc2e0c640fca7f51acef5fbb3d"
+    },
+    {
+      "baseline_replay": {
+        "case": "jinja-07",
+        "passed": true,
+        "requests": 15,
+        "resolved": false,
+        "result_sha256": "57cf14f2ba4f1c31f304740c158da5bf6dcd97dd7aaa40d3880ff1aa9f740af3"
+      },
+      "case": "jinja-07",
+      "own_test": {
+        "baseline_patch": [],
+        "candidate": [],
+        "locked": false,
+        "oracle": [],
+        "parent": [],
+        "stable_candidate_green": false,
+        "stable_oracle_green": false,
+        "stable_parent_red": false,
+        "v2_patch_failure_nodes": [],
+        "v2_patch_outcome": "unmeasured"
+      },
+      "passed": true,
+      "requests": 24,
+      "resolved": false,
+      "result_sha256": "32547a155fa785a9eb6bf9edcfe2f1cd525d8589c1d1094fdcf949b5c5b70c96"
+    },
+    {
+      "baseline_replay": {
+        "case": "jinja-08",
+        "passed": true,
+        "requests": 24,
+        "resolved": false,
+        "result_sha256": "f90ae82efaa56535f64ad670304e684703cbce6b9f6ae82b8c0049463c01e2d7"
+      },
+      "case": "jinja-08",
+      "own_test": {
+        "baseline_patch": [
+          {
+            "code": 4,
+            "counts": {},
+            "output": "/Users/shirley/Documents/ChatGPT/开源/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: IndentationError: unexpected indent (runtime.py, line 452) (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:5: in <module>\n    from jinja2 import loaders\nsrc/jinja2/__init__.py:8: in <module>\n    from .environment import Environment as Environment\nsrc/jinja2/environment.py:20: in <module>\n    from .defaults import BLOCK_END_STRING\nsrc/jinja2/defaults.py:3: in <module>\n    from .filters import FILTERS as DEFAULT_FILTERS  # noqa: F401\nsrc/jinja2/filters.py:21: in <module>\n    from .runtime import Undefined\nE     File \"src/jinja2/runtime.py\", line 452\nE       self.index0 = -1\nE   IndentationError: unexpected indent\n",
+            "seconds": 0.319
+          },
+          {
+            "code": 4,
+            "counts": {},
+            "output": "/Users/shirley/Documents/ChatGPT/开源/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: IndentationError: unexpected indent (runtime.py, line 452) (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:5: in <module>\n    from jinja2 import loaders\nsrc/jinja2/__init__.py:8: in <module>\n    from .environment import Environment as Environment\nsrc/jinja2/environment.py:20: in <module>\n    from .defaults import BLOCK_END_STRING\nsrc/jinja2/defaults.py:3: in <module>\n    from .filters import FILTERS as DEFAULT_FILTERS  # noqa: F401\nsrc/jinja2/filters.py:21: in <module>\n    from .runtime import Undefined\nE     File \"src/jinja2/runtime.py\", line 452\nE       self.index0 = -1\nE   IndentationError: unexpected indent\n",
+            "seconds": 0.3273
+          }
+        ],
+        "candidate": [
+          {
+            "code": 4,
+            "counts": {},
+            "output": "/Users/shirley/Documents/ChatGPT/开源/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: IndentationError: unexpected indent (runtime.py, line 452) (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:5: in <module>\n    from jinja2 import loaders\nsrc/jinja2/__init__.py:8: in <module>\n    from .environment import Environment as Environment\nsrc/jinja2/environment.py:20: in <module>\n    from .defaults import BLOCK_END_STRING\nsrc/jinja2/defaults.py:3: in <module>\n    from .filters import FILTERS as DEFAULT_FILTERS  # noqa: F401\nsrc/jinja2/filters.py:21: in <module>\n    from .runtime import Undefined\nE     File \"src/jinja2/runtime.py\", line 452\nE       self._local_vars = {}\nE   IndentationError: unexpected indent\n",
+            "seconds": 0.3165
+          },
+          {
+            "code": 4,
+            "counts": {},
+            "output": "/Users/shirley/Documents/ChatGPT/开源/.cache/venv/lib/python3.9/site-packages/_pytest/config/__init__.py:331: PluggyTeardownRaisedWarning: A plugin raised an exception during an old-style hookwrapper teardown.\nPlugin: helpconfig, Hook: pytest_cmdline_parse\nConftestImportFailure: IndentationError: unexpected indent (runtime.py, line 452) (from tests/conftest.py)\nFor more information see https://pluggy.readthedocs.io/en/stable/api_reference.html#pluggy.PluggyTeardownRaisedWarning\n  config = pluginmanager.hook.pytest_cmdline_parse(\nImportError while loading conftest 'tests/conftest.py'.\ntests/conftest.py:5: in <module>\n    from jinja2 import loaders\nsrc/jinja2/__init__.py:8: in <module>\n    from .environment import Environment as Environment\nsrc/jinja2/environment.py:20: in <module>\n    from .defaults import BLOCK_END_STRING\nsrc/jinja2/defaults.py:3: in <module>\n    from .filters import FILTERS as DEFAULT_FILTERS  # noqa: F401\nsrc/jinja2/filters.py:21: in <module>\n    from .runtime import Undefined\nE     File \"src/jinja2/runtime.py\", line 452\nE       self._local_vars = {}\nE   IndentationError: unexpected indent\n",
+            "seconds": 0.3148
+          }
+        ],
+        "locked": true,
+        "oracle": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_loop_variable_isolation _________________________\ntests/test_agent_repro.py:4: in test_loop_variable_isolation\n    template = jinja2.Template(\"{% for i in range(2) %}{{ x }}{% set x = i }}{% endfor %}\")\nsrc/jinja2/environment.py:1208: in __new__\n    return env.from_string(source, template_class=cls)\nsrc/jinja2/environment.py:1092: in from_string\n    return cls.from_code(self, self.compile(source), gs, None)\nsrc/jinja2/environment.py:757: in compile\n    self.handle_exception(source=source_hint)\nsrc/jinja2/environment.py:925: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<unknown>:1: in template\n    ???\nE   jinja2.exceptions.TemplateSyntaxError: unexpected '}'\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_loop_variable_isolation - jinja2.excep...\n1 failed in 0.03s\n",
+            "seconds": 0.3716
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_loop_variable_isolation _________________________\ntests/test_agent_repro.py:4: in test_loop_variable_isolation\n    template = jinja2.Template(\"{% for i in range(2) %}{{ x }}{% set x = i }}{% endfor %}\")\nsrc/jinja2/environment.py:1208: in __new__\n    return env.from_string(source, template_class=cls)\nsrc/jinja2/environment.py:1092: in from_string\n    return cls.from_code(self, self.compile(source), gs, None)\nsrc/jinja2/environment.py:757: in compile\n    self.handle_exception(source=source_hint)\nsrc/jinja2/environment.py:925: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<unknown>:1: in template\n    ???\nE   jinja2.exceptions.TemplateSyntaxError: unexpected '}'\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_loop_variable_isolation - jinja2.excep...\n1 failed in 0.03s\n",
+            "seconds": 0.3599
+          }
+        ],
+        "parent": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_loop_variable_isolation _________________________\ntests/test_agent_repro.py:4: in test_loop_variable_isolation\n    template = jinja2.Template(\"{% for i in range(2) %}{{ x }}{% set x = i }}{% endfor %}\")\nsrc/jinja2/environment.py:1208: in __new__\n    return env.from_string(source, template_class=cls)\nsrc/jinja2/environment.py:1092: in from_string\n    return cls.from_code(self, self.compile(source), gs, None)\nsrc/jinja2/environment.py:757: in compile\n    self.handle_exception(source=source_hint)\nsrc/jinja2/environment.py:925: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<unknown>:1: in template\n    ???\nE   jinja2.exceptions.TemplateSyntaxError: unexpected '}'\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_loop_variable_isolation - jinja2.excep...\n1 failed in 0.03s\n",
+            "seconds": 0.3618
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_loop_variable_isolation _________________________\ntests/test_agent_repro.py:4: in test_loop_variable_isolation\n    template = jinja2.Template(\"{% for i in range(2) %}{{ x }}{% set x = i }}{% endfor %}\")\nsrc/jinja2/environment.py:1208: in __new__\n    return env.from_string(source, template_class=cls)\nsrc/jinja2/environment.py:1092: in from_string\n    return cls.from_code(self, self.compile(source), gs, None)\nsrc/jinja2/environment.py:757: in compile\n    self.handle_exception(source=source_hint)\nsrc/jinja2/environment.py:925: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<unknown>:1: in template\n    ???\nE   jinja2.exceptions.TemplateSyntaxError: unexpected '}'\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_loop_variable_isolation - jinja2.excep...\n1 failed in 0.03s\n",
+            "seconds": 0.3604
+          }
+        ],
+        "stable_candidate_green": false,
+        "stable_oracle_green": false,
+        "stable_parent_red": true,
+        "v2_patch_failure_nodes": [],
+        "v2_patch_outcome": "inconclusive"
+      },
+      "passed": true,
+      "requests": 19,
+      "resolved": false,
+      "result_sha256": "bd86902e869ec4a13a00db12de0cca8a0d553db1e512f117d8f9f43f954bcc8e"
+    },
+    {
+      "baseline_replay": {
+        "case": "jinja-09",
+        "passed": true,
+        "requests": 24,
+        "resolved": false,
+        "result_sha256": "d870d30a900871d5fc0bd4164a5550496b63e969e23b78fda58086ed6bbc0a1b"
+      },
+      "case": "jinja-09",
+      "own_test": {
+        "baseline_patch": [],
+        "candidate": [],
+        "locked": false,
+        "oracle": [],
+        "parent": [],
+        "stable_candidate_green": false,
+        "stable_oracle_green": false,
+        "stable_parent_red": false,
+        "v2_patch_failure_nodes": [],
+        "v2_patch_outcome": "unmeasured"
+      },
+      "passed": true,
+      "requests": 20,
+      "resolved": false,
+      "result_sha256": "0df37e27f115e24b2c2f34d1b19d6d977c1adc1f5dae8a2ab40ce6d2894d8787"
+    },
+    {
+      "baseline_replay": {
+        "case": "jinja-10",
+        "passed": true,
+        "requests": 6,
+        "resolved": false,
+        "result_sha256": "39e2234f1a6a31388a904b4fad010536b450f6e0106e99d654e265aac382e003"
+      },
+      "case": "jinja-10",
+      "own_test": {
+        "baseline_patch": [],
+        "candidate": [],
+        "locked": false,
+        "oracle": [],
+        "parent": [],
+        "stable_candidate_green": false,
+        "stable_oracle_green": false,
+        "stable_parent_red": false,
+        "v2_patch_failure_nodes": [],
+        "v2_patch_outcome": "unmeasured"
+      },
+      "passed": true,
+      "requests": 19,
+      "resolved": false,
+      "result_sha256": "60329dc2f614dd25e3ceb420e7d430ff2d911925d86b8021b91d6bc87c0d7cd3"
+    },
+    {
+      "baseline_replay": {
+        "case": "jinja-11",
+        "passed": true,
+        "requests": 23,
+        "resolved": false,
+        "result_sha256": "149caa139ff12ced950fd1de086a441ed47ae1727852cb675523b07cbb27e341"
+      },
+      "case": "jinja-11",
+      "own_test": {
+        "baseline_patch": [],
+        "candidate": [],
+        "locked": false,
+        "oracle": [],
+        "parent": [],
+        "stable_candidate_green": false,
+        "stable_oracle_green": false,
+        "stable_parent_red": false,
+        "v2_patch_failure_nodes": [],
+        "v2_patch_outcome": "unmeasured"
+      },
+      "passed": true,
+      "requests": 16,
+      "resolved": false,
+      "result_sha256": "c2dac7001fb6cdb1c910cb4d6aa32699671c7983e6b8a7ad12570c65c0852875"
+    },
+    {
+      "baseline_replay": {
+        "case": "jinja-12",
+        "passed": true,
+        "requests": 16,
+        "resolved": false,
+        "result_sha256": "9d46845145aff34a361a0b19b617ea6cae17c09d28e6ae8247d2bb52a43ee25d"
+      },
+      "case": "jinja-12",
+      "own_test": {
+        "baseline_patch": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_async_filter_expression _________________________\ntests/test_agent_repro.py:7: in test_async_filter_expression\n    template = env.from_string('{{ (async (async (async 1 | add(2)) | add(3)) | add(4)) }}')\nsrc/jinja2/environment.py:1095: in from_string\n    return cls.from_code(self, self.compile(source), gs, None)\nsrc/jinja2/environment.py:758: in compile\n    self.handle_exception(source=source_hint)\nsrc/jinja2/environment.py:926: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<unknown>:1: in template\n    ???\nE   jinja2.exceptions.TemplateSyntaxError: expected token ',', got 'integer'\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_async_filter_expression - jinja2.excep...\n1 failed in 0.06s\n",
+            "seconds": 0.377
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_async_filter_expression _________________________\ntests/test_agent_repro.py:7: in test_async_filter_expression\n    template = env.from_string('{{ (async (async (async 1 | add(2)) | add(3)) | add(4)) }}')\nsrc/jinja2/environment.py:1095: in from_string\n    return cls.from_code(self, self.compile(source), gs, None)\nsrc/jinja2/environment.py:758: in compile\n    self.handle_exception(source=source_hint)\nsrc/jinja2/environment.py:926: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<unknown>:1: in template\n    ???\nE   jinja2.exceptions.TemplateSyntaxError: expected token ',', got 'integer'\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_async_filter_expression - jinja2.excep...\n1 failed in 0.06s\n",
+            "seconds": 0.3628
+          }
+        ],
+        "candidate": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_async_filter_expression _________________________\ntests/test_agent_repro.py:7: in test_async_filter_expression\n    template = env.from_string('{{ (async (async (async 1 | add(2)) | add(3)) | add(4)) }}')\nsrc/jinja2/environment.py:1095: in from_string\n    return cls.from_code(self, self.compile(source), gs, None)\nsrc/jinja2/environment.py:758: in compile\n    self.handle_exception(source=source_hint)\nsrc/jinja2/environment.py:926: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<unknown>:1: in template\n    ???\nE   jinja2.exceptions.TemplateSyntaxError: expected token ',', got 'integer'\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_async_filter_expression - jinja2.excep...\n1 failed in 0.06s\n",
+            "seconds": 0.3741
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_async_filter_expression _________________________\ntests/test_agent_repro.py:7: in test_async_filter_expression\n    template = env.from_string('{{ (async (async (async 1 | add(2)) | add(3)) | add(4)) }}')\nsrc/jinja2/environment.py:1095: in from_string\n    return cls.from_code(self, self.compile(source), gs, None)\nsrc/jinja2/environment.py:758: in compile\n    self.handle_exception(source=source_hint)\nsrc/jinja2/environment.py:926: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<unknown>:1: in template\n    ???\nE   jinja2.exceptions.TemplateSyntaxError: expected token ',', got 'integer'\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_async_filter_expression - jinja2.excep...\n1 failed in 0.06s\n",
+            "seconds": 0.3627
+          }
+        ],
+        "locked": true,
+        "oracle": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_async_filter_expression _________________________\ntests/test_agent_repro.py:7: in test_async_filter_expression\n    template = env.from_string('{{ (async (async (async 1 | add(2)) | add(3)) | add(4)) }}')\nsrc/jinja2/environment.py:1095: in from_string\n    return cls.from_code(self, self.compile(source), gs, None)\nsrc/jinja2/environment.py:758: in compile\n    self.handle_exception(source=source_hint)\nsrc/jinja2/environment.py:926: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<unknown>:1: in template\n    ???\nE   jinja2.exceptions.TemplateSyntaxError: expected token ',', got 'integer'\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_async_filter_expression - jinja2.excep...\n1 failed in 0.06s\n",
+            "seconds": 0.3639
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_async_filter_expression _________________________\ntests/test_agent_repro.py:7: in test_async_filter_expression\n    template = env.from_string('{{ (async (async (async 1 | add(2)) | add(3)) | add(4)) }}')\nsrc/jinja2/environment.py:1095: in from_string\n    return cls.from_code(self, self.compile(source), gs, None)\nsrc/jinja2/environment.py:758: in compile\n    self.handle_exception(source=source_hint)\nsrc/jinja2/environment.py:926: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<unknown>:1: in template\n    ???\nE   jinja2.exceptions.TemplateSyntaxError: expected token ',', got 'integer'\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_async_filter_expression - jinja2.excep...\n1 failed in 0.06s\n",
+            "seconds": 0.3657
+          }
+        ],
+        "parent": [
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_async_filter_expression _________________________\ntests/test_agent_repro.py:7: in test_async_filter_expression\n    template = env.from_string('{{ (async (async (async 1 | add(2)) | add(3)) | add(4)) }}')\nsrc/jinja2/environment.py:1095: in from_string\n    return cls.from_code(self, self.compile(source), gs, None)\nsrc/jinja2/environment.py:758: in compile\n    self.handle_exception(source=source_hint)\nsrc/jinja2/environment.py:926: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<unknown>:1: in template\n    ???\nE   jinja2.exceptions.TemplateSyntaxError: expected token ',', got 'integer'\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_async_filter_expression - jinja2.excep...\n1 failed in 0.06s\n",
+            "seconds": 0.3728
+          },
+          {
+            "code": 1,
+            "counts": {
+              "failed": 1
+            },
+            "output": "F                                                                        [100%]\n=================================== FAILURES ===================================\n_________________________ test_async_filter_expression _________________________\ntests/test_agent_repro.py:7: in test_async_filter_expression\n    template = env.from_string('{{ (async (async (async 1 | add(2)) | add(3)) | add(4)) }}')\nsrc/jinja2/environment.py:1095: in from_string\n    return cls.from_code(self, self.compile(source), gs, None)\nsrc/jinja2/environment.py:758: in compile\n    self.handle_exception(source=source_hint)\nsrc/jinja2/environment.py:926: in handle_exception\n    raise rewrite_traceback_stack(source=source)\n<unknown>:1: in template\n    ???\nE   jinja2.exceptions.TemplateSyntaxError: expected token ',', got 'integer'\n=========================== short test summary info ============================\nFAILED tests/test_agent_repro.py::test_async_filter_expression - jinja2.excep...\n1 failed in 0.06s\n",
+            "seconds": 0.4138
+          }
+        ],
+        "stable_candidate_green": false,
+        "stable_oracle_green": false,
+        "stable_parent_red": true,
+        "v2_patch_failure_nodes": [
+          "tests/test_agent_repro.py::test_async_filter_expression"
+        ],
+        "v2_patch_outcome": "stable_behavior_failure"
+      },
+      "passed": true,
+      "requests": 18,
+      "resolved": false,
+      "result_sha256": "30a749a54121773a4a08823b7a916ad9216afa35417b6c7d4bde90e4535e5dc8"
+    }
+  ],
+  "complete": true,
+  "passed": true,
+  "protocol_sha256": "caf3c9c5510d7ef00a822796d9d422ce3e367cd6293069a7b4412a67aff6b158",
+  "requests_reconstructed": 509,
+  "requests_retokenized": 509,
+  "submissions_rejudged": 25,
+  "traces_verified": 25
+}
